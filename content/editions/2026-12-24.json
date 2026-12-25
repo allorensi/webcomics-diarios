@@ -6,11 +6,31 @@
   "summary": "Cinco webcomics para Nochebuena: el estreno de hoy de El Roto, tres entregas del archivo de tus favoritos (Existential Comics, Oglaf y xkcd) y un descubrimiento sorpresa (The Perry Bible Fellowship). Cada tarjeta incluye la imagen, la traducción al castellano de cada diálogo y el análisis completo.",
   "checkedAt": "Comprobado el jueves 24 de diciembre de 2026 a las 08:45 CET en los feeds y páginas oficiales de cada serie.",
   "favoritesStatus": [
-    { "series": "El Roto", "publishedToday": true, "lastPublication": "«Estrellados», jueves 24/12/2026, 05:30 CET" },
-    { "series": "xkcd", "publishedToday": false, "lastPublication": "«Observatory» (#3341), miércoles 23/12/2026 (ya compartido ayer)" },
-    { "series": "Existential Comics", "publishedToday": false, "lastPublication": "«The Luddites» (#686), lunes 21/12/2026" },
-    { "series": "Oglaf", "publishedToday": false, "lastPublication": "«TSA 2026», domingo 20/12/2026 (actualiza los domingos)" },
-    { "series": "The Oatmeal", "publishedToday": false, "lastPublication": "«Scars», julio de 2026" }
+    {
+      "series": "El Roto",
+      "publishedToday": true,
+      "lastPublication": "«Estrellados», jueves 24/12/2026, 05:30 CET"
+    },
+    {
+      "series": "xkcd",
+      "publishedToday": false,
+      "lastPublication": "«Observatory» (#3341), miércoles 23/12/2026 (ya compartido ayer)"
+    },
+    {
+      "series": "Existential Comics",
+      "publishedToday": false,
+      "lastPublication": "«The Luddites» (#686), lunes 21/12/2026"
+    },
+    {
+      "series": "Oglaf",
+      "publishedToday": false,
+      "lastPublication": "«TSA 2026», domingo 20/12/2026 (actualiza los domingos)"
+    },
+    {
+      "series": "The Oatmeal",
+      "publishedToday": false,
+      "lastPublication": "«Scars», julio de 2026"
+    }
   ],
   "comics": [
     {
@@ -33,8 +53,14 @@
       "translation": {
         "intro": "El original está publicado directamente en castellano.",
         "lines": [
-          { "panel": "Texto superior", "text": "«HAN HECHO UN ERE, SÓLO QUEDO YO»." },
-          { "panel": "Firma", "text": "«EL ROTO»." }
+          {
+            "panel": "Texto superior",
+            "text": "«HAN HECHO UN ERE, SÓLO QUEDO YO»."
+          },
+          {
+            "panel": "Firma",
+            "text": "«EL ROTO»."
+          }
         ]
       },
       "analysis": {
@@ -43,7 +69,8 @@
         "loQueIntentaPlasmar": "Qué dice y qué intenta plasmar el artista: vaciar el portal y dejar solo al animal de carga, para que la Navidad no escape a la lógica del recorte.",
         "entreLineas": "El golpe maestro está en dos detalles. Primero, el título «Estrellados», que une la estrella de Belén con «quedarse estrellado» (arruinado, despedido, sin salida). Segundo, quién se queda trabajando tras un Expediente de Regulación de Empleo: precisamente el burro, el animal de carga que simboliza al trabajador sobrecargado que absorbe las tareas de todos los despedidos mientras la empresa recorta plantilla en nombre de la eficiencia. Ni siquiera la Navidad escapa a la lógica del recorte.",
         "quePiensaLaGente": "Las viñetas navideñas de El Roto suelen ser de las más comentadas del año en España porque desactivan el azúcar publicitario de diciembre de un solo trazo. Esta encaja de lleno en su estilo más celebratorio de la sobriedad: muy poca tinta, un único toque de amarillo en la estrella y una frase que provoca una sonrisa amarga instantánea porque todo el mundo reconoce al «burro que queda» en oficinas, fábricas y servicios públicos."
-      }
+      },
+      "tematica": "Sátira social"
     },
     {
       "id": "existential-686",
@@ -65,14 +92,45 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura).",
         "lines": [
-          { "panel": "Viñeta 1", "text": "(Sin texto. Un ludita enmascarado prende fuego con una antorcha a una gran máquina textil)." },
-          { "panel": "Viñeta 2", "speaker": "Empresario 1 / Empresario 2", "text": "«¡Los luditas han quemado la desmotadora de algodón! ¡Es un desastre!» · «¡Esos necios odian el progreso y la tecnología!»" },
-          { "panel": "Viñeta 3", "speaker": "General Ludd", "text": "«No odiamos ninguna máquina; ¡odiamos una sociedad que entrega los frutos de su trabajo únicamente a los ricos!»" },
-          { "panel": "Viñeta 4", "speaker": "Empresario 2 / General Ludd", "text": "«¡Está aquí el General Ludd! ¡Huid por vuestras vidas!» · «¡La sociedad está enferma hasta la médula, y yo soy la cura!»" },
-          { "panel": "Viñeta 5", "speaker": "General Ludd", "text": "«En una sociedad racional, cualquier hombre que se destroza el cuerpo hilando algodón en lana, o que se parte la espalda trillando el grano del trigo, agradecería que una máquina lo hiciera por él.»" },
-          { "panel": "Viñeta 6", "speaker": "General Ludd", "text": "«Pero vosotros, distinguidos caballeros, habéis construido una sociedad en la que las máquinas también le quitan el pan de la mesa.»" },
-          { "panel": "Viñeta 7", "speaker": "General Ludd", "text": "«Esto no lo podemos tolerar, pues todos los hombres necesitan pan; así que las destruimos en señal de protesta.»" },
-          { "panel": "Viñeta 8", "speaker": "General Ludd", "text": "«Además, empleáis a niños para meter la mano en los huecos pequeños de la máquina y les cercenan las manos constantemente, ¿se supone que todos debemos mirar hacia otro lado sin más?»" }
+          {
+            "panel": "Viñeta 1",
+            "text": "(Sin texto. Un ludita enmascarado prende fuego con una antorcha a una gran máquina textil)."
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Empresario 1 / Empresario 2",
+            "text": "«¡Los luditas han quemado la desmotadora de algodón! ¡Es un desastre!» · «¡Esos necios odian el progreso y la tecnología!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "General Ludd",
+            "text": "«No odiamos ninguna máquina; ¡odiamos una sociedad que entrega los frutos de su trabajo únicamente a los ricos!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Empresario 2 / General Ludd",
+            "text": "«¡Está aquí el General Ludd! ¡Huid por vuestras vidas!» · «¡La sociedad está enferma hasta la médula, y yo soy la cura!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "General Ludd",
+            "text": "«En una sociedad racional, cualquier hombre que se destroza el cuerpo hilando algodón en lana, o que se parte la espalda trillando el grano del trigo, agradecería que una máquina lo hiciera por él.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "General Ludd",
+            "text": "«Pero vosotros, distinguidos caballeros, habéis construido una sociedad en la que las máquinas también le quitan el pan de la mesa.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "General Ludd",
+            "text": "«Esto no lo podemos tolerar, pues todos los hombres necesitan pan; así que las destruimos en señal de protesta.»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "General Ludd",
+            "text": "«Además, empleáis a niños para meter la mano en los huecos pequeños de la máquina y les cercenan las manos constantemente, ¿se supone que todos debemos mirar hacia otro lado sin más?»"
+          }
         ]
       },
       "analysis": {
@@ -81,7 +139,8 @@
         "loQueIntentaPlasmar": "El discurso de Ludd en la tira traduce en clave cómica un argumento económico muy serio: el problema nunca fue que una máquina ahorre esfuerzo físico, sino quién se queda con el beneficio y qué ocurre con quienes viven de su salario.",
         "entreLineas": "Aunque esté ambientado en la Revolución Industrial (con algún guiño anacrónico simpático, como hablar de «desmotadora de algodón» e «hilar algodón en lana»), el subtexto es rabiosamente contemporáneo: el debate actual sobre la automatización y la inteligencia artificial. Cada vez que alguien cuestiona cómo se despliega una tecnología o a quién beneficia, le cuelgan la etiqueta de «ludita» para cerrar el debate. El remate de la última viñeta rompe el tono solemne de manifiesto filosófico bajándolo a la brutalidad cotidiana del trabajo infantil en las fábricas del XIX, donde el argumento moral se vuelve incontestable.",
         "quePiensaLaGente": "Los lectores de Existential Comics suelen celebrar estas tiras de «reivindicación histórica» (al estilo de libros recientes como «Blood in the Machine» de Brian Merchant), y en foros como Reddit y Hacker News esta reinterpretación de los luditas genera siempre discusiones apasionadas: quienes defienden que los luditas eran en realidad los primeros sindicalistas frente a quienes subrayan que, a largo plazo, la mecanización elevó el nivel de vida global."
-      }
+      },
+      "tematica": "Tecnología y trabajo"
     },
     {
       "id": "oglaf-fountain-of-doubt",
@@ -103,13 +162,37 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura).",
         "lines": [
-          { "panel": "Viñeta 1", "text": "(Sin texto. Un explorador con morrión de conquistador y su compañera beben agua de una fuente de piedra en ruinas en medio del bosque)." },
-          { "panel": "Viñeta 2", "text": "(Sin texto. Sostienen las tazas esperando que surta algún efecto mágico)." },
-          { "panel": "Viñeta 3", "speaker": "Compañera", "text": "«No creo que esta fuente haga nada.»" },
-          { "panel": "Viñeta 4", "speaker": "Explorador / Compañera", "text": "«Quizá sea la Fuente de la Duda.» · «¿Existe una fuente así?»" },
-          { "panel": "Viñeta 5", "text": "(Sin texto. Silencio tenso mientras ambos se miran dudando)." },
-          { "panel": "Viñeta 6", "speaker": "Explorador", "text": "«Es sutil, ¿verdad?»" },
-          { "panel": "Viñeta 7", "text": "(Sin texto. Se quedan mirando al frente y a sus tazas con expresión de escepticismo silencioso)." }
+          {
+            "panel": "Viñeta 1",
+            "text": "(Sin texto. Un explorador con morrión de conquistador y su compañera beben agua de una fuente de piedra en ruinas en medio del bosque)."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "(Sin texto. Sostienen las tazas esperando que surta algún efecto mágico)."
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Compañera",
+            "text": "«No creo que esta fuente haga nada.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Explorador / Compañera",
+            "text": "«Quizá sea la Fuente de la Duda.» · «¿Existe una fuente así?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "text": "(Sin texto. Silencio tenso mientras ambos se miran dudando)."
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Explorador",
+            "text": "«Es sutil, ¿verdad?»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "text": "(Sin texto. Se quedan mirando al frente y a sus tazas con expresión de escepticismo silencioso)."
+          }
         ],
         "altText": {
           "label": "Texto alternativo / Alt-text",
@@ -123,7 +206,8 @@
         "loQueIntentaPlasmar": "Parodia el cliché clásico de las expediciones en busca de la Fuente de la Juventud (el casco de conquistador remite directamente a Ponce de León), pero lo gira hacia una paradoja epistemológica perfecta: si bebes de la Fuente de la Duda, la prueba de que funciona es precisamente que dudas de que exista o de que haya funcionado.",
         "entreLineas": "Es un chiste autorreferencial impecable sobre el escepticismo, el efecto placebo y los sistemas de creencias infalsables. Cuanto más escépticos se vuelven los personajes, más confirman el poder de la fuente... sin poder estar jamás seguros de si es mágica o simplemente agua del grifo del bosque. El texto oculto («Sabe aguada, pero casi demasiado aguada») remata esa espiral de sospecha absurda donde hasta lo obvio se vuelve sospechoso.",
         "quePiensaLaGente": "«Fountain of Doubt» aparece sistemáticamente en todas las listas de «mejores tiras de Oglaf para enseñar a alguien que no conoce el cómic». En comunidades de rol (D&D) se ha convertido casi en un tropo oficial que muchos másters meten en sus mazmorras para volver locos a sus jugadores."
-      }
+      },
+      "tematica": "Humor absurdo"
     },
     {
       "id": "xkcd-2347",
@@ -145,8 +229,16 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura).",
         "lines": [
-          { "panel": "Llave superior", "original": "ALL MODERN DIGITAL INFRASTRUCTURE", "text": "«TODA LA INFRAESTRUCTURA DIGITAL MODERNA»." },
-          { "panel": "Flecha al bloque diminuto", "original": "A PROJECT SOME RANDOM PERSON IN NEBRASKA HAS BEEN THANKLESSLY MAINTAINING SINCE 2003", "text": "«UN PROYECTO QUE UNA PERSONA CUALQUIERA EN NEBRASKA LLEVA MANTENIENDO SIN AGRADECIMIENTO ALGUNO DESDE 2003»." }
+          {
+            "panel": "Llave superior",
+            "original": "ALL MODERN DIGITAL INFRASTRUCTURE",
+            "text": "«TODA LA INFRAESTRUCTURA DIGITAL MODERNA»."
+          },
+          {
+            "panel": "Flecha al bloque diminuto",
+            "original": "A PROJECT SOME RANDOM PERSON IN NEBRASKA HAS BEEN THANKLESSLY MAINTAINING SINCE 2003",
+            "text": "«UN PROYECTO QUE UNA PERSONA CUALQUIERA EN NEBRASKA LLEVA MANTENIENDO SIN AGRADECIMIENTO ALGUNO DESDE 2003»."
+          }
         ],
         "altText": {
           "label": "Texto alternativo / Alt-text",
@@ -160,7 +252,8 @@
         "loQueIntentaPlasmar": "La fragilidad de toda la infraestructura digital moderna cuando depende de un proyecto minúsculo mantenido sin reconocimiento.",
         "entreLineas": "La tira es graciosa precisamente porque no exagera casi nada. La historia reciente de internet le ha dado la razón una y otra vez: desde «left-pad» (11 líneas de código que rompieron medio ecosistema JavaScript en 2016) hasta «OpenSSL / Heartbleed», «Log4j» en 2021 o el intento de puerta trasera en «XZ Utils» en 2024 (donde un mantenedor exhausto y solo fue objetivo de una campaña de ingeniería social). El guiño a ImageMagick en el alt-text remata el retrato: software antiquísimo, complejísimo y ubicuo que procesa imágenes en medio planeta sin que casi nadie piense en quién lo mantiene.",
         "quePiensaLaGente": "Es uno de los xkcd más citados de todos los tiempos. Aparece en presentaciones de ciberseguridad, congresos de ingeniería, informes gubernamentales sobre software libre y en cada crisis de dependencias que sacude a internet. Muchos desarrolladores confiesan que les da risa los primeros dos segundos y sudores fríos al tercero."
-      }
+      },
+      "tematica": "Ciencia y tech"
     },
     {
       "id": "pbf-beautiful-universe",
@@ -182,8 +275,16 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura).",
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "Personaje-telescopio", "text": "«Es un universo tan hermoso, cariño»." },
-          { "panel": "Viñeta 2", "speaker": "Personaje-microscopio", "text": "«De verdad que lo es»." }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje-telescopio",
+            "text": "«Es un universo tan hermoso, cariño»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Personaje-microscopio",
+            "text": "«De verdad que lo es»."
+          }
         ]
       },
       "analysis": {
@@ -193,7 +294,8 @@
         "entreLineas": "Qué dice y qué se lee entre líneas: el giro no es macabro, sino tierno. La primera viñeta nos hace creer que ambos miran el cielo; la segunda revela que cada uno contempla el mundo a una escala distinta y, aun así, coinciden.",
         "quePiensaLaGente": "Como PBF suele tener fama de giros oscuros o crueles, cuando Gurewitch publica una tira tierna y luminosa como «Beautiful Universe» desarma por completo a su comunidad. Muchos lectores comentaron que les encantó sentirse «engañados» esperando un remate macabro y encontrarse en cambio con una metáfora tan cálida sobre la ciencia, la curiosidad y el amor entre mentes distintas."
       },
-      "surpriseNote": "Esta es la sorpresa de hoy. Si te ha gustado The Perry Bible Fellowship y quieres que entre en tu lista diaria junto a Existential Comics, xkcd, The Oatmeal, Oglaf y El Roto, dímelo en el chat y lo añado."
+      "surpriseNote": "Esta es la sorpresa de hoy. Si te ha gustado The Perry Bible Fellowship y quieres que entre en tu lista diaria junto a Existential Comics, xkcd, The Oatmeal, Oglaf y El Roto, dímelo en el chat y lo añado.",
+      "tematica": "Ciencia y asombro"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "kind": "diaria",
   "title": "Webcomics del día — 25 de diciembre de 2026",
-  "summary": "Selección navideña para Alex: estreno de hoy de El Roto, tres clásicos de archivo de The Oatmeal, The Perry Bible Fellowship y Oglaf, y un descubrimiento sorpresa de Buttersafe.",
+  "summary": "Edición navideña de 10 webcomics: 2 estrenos (El Roto y xkcd), 7 clásicos de archivo de todos tus favoritos fijos (Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant y War and Peas) y 1 sorpresa de Buttersafe.",
   "comics": [
     {
       "id": "el-roto-sin-pestanear",
@@ -25,9 +25,18 @@
       "translation": {
         "intro": "El original ya está en castellano. En la espalda de la camiseta del hombre con portapapeles se adivina, casi borrada, la palabra «VIGILANTE».",
         "lines": [
-          { "panel": "Texto de la viñeta", "text": "«VIGILO QUE NO SUBAN LOS PRECIOS, PERO LO HACEN CUANDO PARPADEO»" },
-          { "panel": "Camiseta", "text": "«VIGILANTE» (casi borrada)." },
-          { "panel": "Firma", "text": "«EL ROTO»." }
+          {
+            "panel": "Texto de la viñeta",
+            "text": "«VIGILO QUE NO SUBAN LOS PRECIOS, PERO LO HACEN CUANDO PARPADEO»"
+          },
+          {
+            "panel": "Camiseta",
+            "text": "«VIGILANTE» (casi borrada)."
+          },
+          {
+            "panel": "Firma",
+            "text": "«EL ROTO»."
+          }
         ]
       },
       "analysis": {
@@ -36,11 +45,145 @@
         "loQueIntentaPlasmar": "La inflación cotidiana y la impotencia de los controles sobre los precios, condensadas en una sola frase y un gesto de vigilancia que no llega a tiempo.",
         "entreLineas": "Fíjate en dos detalles magistrales. Primero, la palabra «VIGILANTE» en la camiseta está dibujada tan tenue que casi se desvanece, como si la propia función de vigilancia fuera espectral o decorativa. Segundo, el «parpadeo»: no solo sugiere la velocidad invisible con la que suben los precios, sino también la idea de «hacer la vista gorda» o mirar hacia otro lado justo en el instante decisivo.",
         "quePiensaLaGente": "Las viñetas económicas de El Roto suelen circular muchísimo en redes españolas porque condensan en una sola frase la sensación colectiva de indefensión frente al coste de la vida, sin caer en el panfleto partidista y apuntando directamente al absurdo del sistema."
+      },
+      "tematica": "Sátira social"
+    },
+    {
+      "id": "xkcd-3342-triple-slit-experiment",
+      "number": 2,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Triple Slit Experiment",
+      "titleEs": "El experimento de la triple rendija",
+      "author": "Randall Munroe",
+      "type": "estreno",
+      "tematica": "Ciencia y humor",
+      "originalUrl": "https://xkcd.com/3342/",
+      "originalDate": "25 de diciembre de 2026",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/xkcd-3342-triple-slit-experiment.png",
+          "alt": "Viñeta de xkcd: una linterna ilumina una barrera con tres rendijas y, detrás, tres manchas con forma de abeto.",
+          "caption": "Una linterna ilumina una pantalla con tres rendijas; detrás, tres manchas con forma de abeto"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Pie de la viñeta",
+            "text": "Avance de la física cuántica: resulta que añadir una tercera rendija hace que todo vuelva a ser normal."
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "text": "Por fin podemos añadir una tercera rendija a todos nuestros experimentos diminutos y dejar de preocuparnos por la estúpida función de onda."
+        },
+        "note": "«Wavefunction» se traduce como «función de onda». Las tres manchas del detector tienen forma de abeto, un guiño visual navideño que el texto no nombra."
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, publicó hoy, 25 de diciembre de 2026, la tira 3342, «Triple Slit Experiment». Es estreno del día. La anterior, «Observatory» (3341), ya se envió el 23. El dibujo muestra una linterna, una barrera con tres rendijas y una pantalla donde aparecen tres manchas alargadas, con silueta de árbol de Navidad.",
+        "miVision": "El chiste es de física y de calendario a la vez. El experimento de la doble rendija es el ejemplo clásico de interferencia: la luz, o las partículas, no dejan dos sombras limpias, sino un patrón de ondas. Aquí hay tres rendijas, y detrás se ven tres manchas que calcan las rendijas, como si la luz se comportara como uno esperaría en la vida cotidiana. Encima, esas manchas parecen abetos, así que el «todo vuelve a ser normal» también es un guiño navideño.",
+        "loQueIntentaPlasmar": "Munroe juega con la idea de que lo cuántico es una molestia: funciones de onda, interferencias, resultados que no coinciden con el sentido común. La falsa «solución» es añadir una rendija más y declarar que la rareza desaparece. El texto alternativo remata el mismo chiste: por fin se puede dejar de preocuparse por la función de onda.",
+        "entreLineas": "En la física real, una tercera rendija no devuelve el mundo clásico; el patrón seguiría siendo de interferencia. El gag consiste en fingir un avance y dibujar un resultado «normal», geométrico, casi de sombra. Que las manchas parezcan árboles de Navidad sitúa la tira en el día en que se publicó, sin necesidad de decir «Navidad».",
+        "quePiensaLaGente": "Explainxkcd ya tiene página para la 3342 y la marca como explicación incompleta. Resume que, a diferencia de la doble rendija, las marcas no muestran difracción y se parecen casi exactamente a las rendijas, y que una triple rendija real se parecería en lo fundamental a la doble. En la discusión, un lector pregunta si el dibujo no muestra más bien lo que uno esperaría de la luz atravesando rendijas, no un patrón cuántico. Hay también comentarios de quienes compiten por ser los primeros en publicar, sin entrar en el chiste. No he podido leer el hilo de r/xkcd: Reddit bloqueó la consulta."
+      }
+    },
+    {
+      "id": "existential-comics-217-nietzsche-christmas",
+      "number": 3,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "In Which Nietzsche Learns the True Meaning of Christmas",
+      "titleEs": "En el que Nietzsche descubre el verdadero sentido de la Navidad",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Filosofía y Navidad",
+      "originalUrl": "https://existentialcomics.com/comic/217",
+      "originalDate": "2017",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/existential-217-nietzsche-christmas-1.png",
+          "alt": "Primera página de Existential Comics: Nietzsche discute con los fantasmas de las Navidades pasadas y presentes.",
+          "caption": "Primera página: Nietzsche y los fantasmas de las Navidades pasadas y presentes"
+        },
+        {
+          "src": "/comics/2026-12-25/existential-217-nietzsche-christmas-2.png",
+          "alt": "Segunda página de Existential Comics: el fantasma de las Navidades futuras amenaza a Nietzsche, que responde con el amor fati.",
+          "caption": "Segunda página: el fantasma de las Navidades futuras y el amor fati"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Página 1, viñeta 1",
+            "text": "Nietzsche: «¿Navidad? ¡Bah! Una fiesta miserable para celebrar la moral de esclavos de las masas cristianas»."
+          },
+          {
+            "panel": "Página 1, viñeta 2",
+            "text": "Nietzsche: «El cristianismo fue desde el principio, esencial y fundamentalmente, la náusea y el asco de la vida hacia la vida, apenas disimulados, enmascarados, disfrazados de fe en “otra” vida o en una vida “mejor”»."
+          },
+          {
+            "panel": "Página 1, viñeta 3",
+            "text": "Nietzsche: «¿Quién demonios eres tú?». Fantasma: «Soy el fantasma de las Navidades pasadas. Estoy aquí para mostrarte cómo eras tú mismo en otro tiempo»."
+          },
+          {
+            "panel": "Página 1, viñeta 4",
+            "text": "Fantasma: «Mira hacia tu infancia. Entonces estabas tan lleno de alegría, de asombro». Nietzsche (pensando): «Mmm, bueno, la lucha de la madurez consiste en recuperar la seriedad de un niño que juega»."
+          },
+          {
+            "panel": "Página 1, viñeta 5",
+            "text": "Fantasma: «Nietzsche, soy yo, el fantasma de las Navidades presentes»."
+          },
+          {
+            "panel": "Página 1, viñeta 6",
+            "text": "Fantasma: «Mira a esta familia feliz celebrando la Navidad junta. Se quieren y viven en paz. Tú también podrías vivir así, hoy mismo»."
+          },
+          {
+            "panel": "Página 1, viñeta 7",
+            "text": "Nietzsche: «Veo que no libran una lucha interminable por llegar a ser lo que son, sino que se sienten “igual que todo el mundo”, y sin embargo eso no les preocupa; de hecho, son bastante felices sintiéndose uno con todos los demás, participando en los mismos rituales y pensando los mismos pensamientos». Fantasma: «Tú también podrías ser feliz y despreocupado, incluso hoy»."
+          },
+          {
+            "panel": "Página 2, viñeta 1",
+            "text": "Fantasma: «Soy el fantasma de las Navidades futuras. Estoy aquí para mostrarte lo que te ocurrirá si sigues por este camino, Nietzsche»."
+          },
+          {
+            "panel": "Página 2, viñeta 2",
+            "text": "Fantasma: «Esta es tu última Navidad. Mírate… decrépito, loco, sin esposa ni amigos. Solo tienes a tu hermana, a la que desprecias, para cuidarte». Cartela: «Ella invita a sus huéspedes a ver al filósofo loco en su estado final y patético»."
+          },
+          {
+            "panel": "Página 2, viñeta 3",
+            "text": "Fantasma: «¡Ella reescribirá tus obras para que encajen con su política, y el mundo usará tu nombre para avivar la llama del nacionalismo alemán y del antisemitismo!»."
+          },
+          {
+            "panel": "Página 2, viñeta 4",
+            "text": "Fantasma: «Pero no es demasiado tarde. Si tomas el camino del amor, de la moral, siguiendo al Señor, puedes encontrarte felizmente casado, con hijos a los que amar y cuidar». Nietzsche: «¿Ah, sí?»."
+          },
+          {
+            "panel": "Página 2, viñeta 5",
+            "text": "Nietzsche: «Te diré esto: mi fórmula para la grandeza en un ser humano es el amor fati: que uno no quiera que nada sea distinto, ni hacia delante, ni hacia atrás, ni por toda la eternidad. No solo soportar lo necesario, y menos aún ocultarlo —todo idealismo es mendacidad ante lo necesario—, sino amarlo»."
+          },
+          {
+            "panel": "Página 2, viñeta 6",
+            "text": "Fantasma: «¿Qué significa eso?». Nietzsche: «Significa que te jodas, estúpido fantasma. No voy a cambiar ni una maldita cosa»."
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "text": "Un verdadero Übermensch pasa la Navidad miserable y solo, como todo el mundo sabe."
+        },
+        "note": "«Amor fati» se deja en latín, como en el original: es la fórmula nietzscheana de amar el propio destino. En la última viñeta el inglés dice «It's means go fuck yourself», una errata por «It means»; se traduce el sentido."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, convierte a filósofos en personajes de gag. Esta tira, la número 217, no salió hoy: el último estreno de la serie es «The Luddites» (21 de diciembre de 2026), ya enviado el 24. Se recupera del archivo por ser navideña y porque enfrenta el cuento de Dickens con la biografía y la ética de Nietzsche. El propio autor añade una nota: el amor fati pide afirmar la vida y amar el destino, incluso cuando ese destino incluye el derrumbe mental, el cuidado de la hermana y la apropiación posterior de su obra por la extrema derecha y el nazismo, algo que Nietzsche, crítico del antisemitismo y del nacionalismo, habría detestado.",
+        "miVision": "Es una parodia muy bien armada de «Canción de Navidad». Los fantasmas ofrecen a Nietzsche exactamente lo que Scrooge acaba aceptando: nostalgia, familia, redención moral y miedo al futuro. Nietzsche no se ablanda. Usa cada visión para citarse a sí mismo y, al final, convierte la amenaza en una demostración de amor fati: si hay que amar lo necesario, no va a «arreglar» su vida para que encaje en la postal navideña.",
+        "loQueIntentaPlasmar": "Mohler quiere mostrar que la moral navideña de redención, arrepentimiento y consuelo doméstico choca con una filosofía que no pide otra vida ni una versión corregida de esta. El fantasma del futuro enseña un destino cruel y real —locura, aislamiento, la hermana que tergiversa sus escritos—, y aun así Nietzsche se niega a cambiarlo. La grandeza, en su fórmula, no es esquivar el destino, sino amarlo.",
+        "entreLineas": "La cita de la segunda viñeta es Nietzsche contra el cristianismo como negación de la vida. La infancia remite a su idea de recuperar la seriedad del niño que juega. La familia feliz es la «moral de rebaño»: contentarse con ser como todos. El futuro no es un castigo inventado: es su final histórico, incluida la manipulación de Elisabeth Förster-Nietzsche. El remate vulgar baja la filosofía al gag, pero no la contradice: rechazar al fantasma es negarse a querer otra vida.",
+        "quePiensaLaGente": "La tira se compartió en Reddit, en r/badphilosophy, con el título «In Which Friedrich Nietzsche Learns the True Meaning of Christmas». La página del hilo es visible, pero los comentarios no se pudieron leer (Reddit devolvió un bloqueo al pedir el listado), así que no atribuyo opiniones concretas a los lectores. En la propia web, la recepción que sí está publicada es la nota del autor sobre el amor fati y el destino de Nietzsche."
       }
     },
     {
       "id": "oatmeal-brain-job",
-      "number": 2,
+      "number": 4,
       "series": "The Oatmeal",
       "seriesSlug": "the-oatmeal",
       "title": "Your brain's job",
@@ -58,9 +201,24 @@
       ],
       "translation": {
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "Personaje", "original": "What you THINK your brain is supposed to do / Hi friend. Your job is to make me happy.", "text": "Lo que TÚ CREES que se supone que debe hacer tu cerebro. «Hola, amigo. Tu trabajo es hacerme feliz.»" },
-          { "panel": "Viñeta 2", "speaker": "Cerebro", "original": "What your brain ACTUALLY does / Nah, my job is to protect you from real and imaginary threats.", "text": "Lo que tu cerebro hace EN REALIDAD. «Qué va, mi trabajo es protegerte de amenazas reales e imaginarias.»" },
-          { "panel": "Viñeta 3", "speaker": "Personaje / Cerebro", "original": "How this all ends up / I'm home. It's time to sleep. I'm totally safe. / Okay, but what if...", "text": "Cómo acaba todo esto. «Estoy en casa. Es hora de dormir. Estoy totalmente a salvo.» · «Vale, pero ¿y si...»" }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje",
+            "original": "What you THINK your brain is supposed to do / Hi friend. Your job is to make me happy.",
+            "text": "Lo que TÚ CREES que se supone que debe hacer tu cerebro. «Hola, amigo. Tu trabajo es hacerme feliz.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Cerebro",
+            "original": "What your brain ACTUALLY does / Nah, my job is to protect you from real and imaginary threats.",
+            "text": "Lo que tu cerebro hace EN REALIDAD. «Qué va, mi trabajo es protegerte de amenazas reales e imaginarias.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Personaje / Cerebro",
+            "original": "How this all ends up / I'm home. It's time to sleep. I'm totally safe. / Okay, but what if...",
+            "text": "Cómo acaba todo esto. «Estoy en casa. Es hora de dormir. Estoy totalmente a salvo.» · «Vale, pero ¿y si...»"
+          }
         ]
       },
       "analysis": {
@@ -69,11 +227,12 @@
         "loQueIntentaPlasmar": "El desajuste entre lo que creemos que debe hacer el cerebro (hacernos felices) y lo que realmente hace (protegernos, incluso de amenazas imaginarias).",
         "entreLineas": "Hay una ternura escondida en el dibujo del cerebro con espada y escudo: no te sabotea el sueño por maldad, sino por exceso de celo profesional. La comedia nace del desajuste entre un cuerpo que vive en el siglo XXI bajo un edredón seguro y un órgano que sigue patrullando una cueva prehistórica. El corte abrupto de «Vale, pero ¿y si...» deja al lector completar la frase con su propia obsesión nocturna.",
         "quePiensaLaGente": "Es una de las tiras más compartidas de la etapa reciente de The Oatmeal; muchísimos lectores (e incluso psicólogos en redes) la usan para explicar la ansiedad nocturna sin solemnidad, porque al ver al cerebro como un guardaespaldas hiperactivo resulta mucho más fácil reírse de esos pensamientos intrusivos."
-      }
+      },
+      "tematica": "Psicología"
     },
     {
       "id": "pbf-skub",
-      "number": 3,
+      "number": 5,
       "series": "The Perry Bible Fellowship",
       "seriesSlug": "the-perry-bible-fellowship",
       "title": "Skub",
@@ -91,10 +250,22 @@
       "translation": {
         "intro": "La tira no tiene diálogo hablado; el texto está en las camisetas y en la etiqueta del tarro.",
         "lines": [
-          { "panel": "Viñeta 1", "text": "Dos desconocidos cara a cara (sin diálogo). Camiseta izquierda: «PRO SKUB» (A FAVOR DEL SKUB). Camiseta derecha: «ANTI SKUB» (EN CONTRA DEL SKUB)." },
-          { "panel": "Viñeta 2", "text": "Sin mediar palabra, el de «PRO SKUB» le suelta un puñetazo directo a la cara al de «ANTI SKUB»." },
-          { "panel": "Viñeta 3", "text": "Varios transeúntes tienen que sujetarlos por la fuerza mientras ambos siguen forcejeando furiosos." },
-          { "panel": "Viñeta 4", "text": "Un anodino tarro rosa abierto sobre una mesa con la etiqueta «SKUB» y una pasta indefinible en su interior." }
+          {
+            "panel": "Viñeta 1",
+            "text": "Dos desconocidos cara a cara (sin diálogo). Camiseta izquierda: «PRO SKUB» (A FAVOR DEL SKUB). Camiseta derecha: «ANTI SKUB» (EN CONTRA DEL SKUB)."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "Sin mediar palabra, el de «PRO SKUB» le suelta un puñetazo directo a la cara al de «ANTI SKUB»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "Varios transeúntes tienen que sujetarlos por la fuerza mientras ambos siguen forcejeando furiosos."
+          },
+          {
+            "panel": "Viñeta 4",
+            "text": "Un anodino tarro rosa abierto sobre una mesa con la etiqueta «SKUB» y una pasta indefinible en su interior."
+          }
         ]
       },
       "analysis": {
@@ -103,11 +274,12 @@
         "loQueIntentaPlasmar": "El tribalismo y la polarización: el objeto de disputa importa menos que la adrenalina de pertenecer a un bando.",
         "entreLineas": "Fíjate en que ambos llevan exactamente la misma camiseta amarilla y el mismo rostro en blanco: no hay diferencia real entre los dos bandos salvo la etiqueta que eligieron ponerse en el pecho. El verdadero golpe satírico está en que nunca se nos explica qué es el «skub», porque en las guerras culturales y de identidad lo de menos es el objeto de disputa; lo que importa es la adrenalina de pertenecer a un bando y odiar al otro.",
         "quePiensaLaGente": "Skub trascendió el webcomic y entró directamente en el vocabulario de Internet. Desde hace más de veinte años, en foros, Reddit y redes sociales se usa «skub» como término técnico humorístico para describir cualquier tema trivial que genera bandos irreconciliables (piña en la pizza, tabs contra espacios, o cualquier polémica artificial del día en X)."
-      }
+      },
+      "tematica": "Sátira social"
     },
     {
       "id": "oglaf-sithrak",
-      "number": 4,
+      "number": 6,
       "series": "Oglaf",
       "seriesSlug": "oglaf",
       "title": "Even now Sithrak oils the spit",
@@ -125,14 +297,45 @@
       ],
       "translation": {
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "Misionero 1 / Misionero 2", "text": "Llamando a la puerta. «¿Ha notado que la vida es cruel e insensata?» · «¡Eso es porque el Creador está furioso y loco: Sithrak, el Balbuceador Ciego!»" },
-          { "panel": "Viñeta 2", "speaker": "Misionero 1 / Misionero 2", "text": "La doctrina. «Cuando mueres, Sithrak te tortura para siempre, hayas sido bueno o no.» · «A mí esa falta de responsabilidad me resulta muy liberadora.»" },
-          { "panel": "Viñeta 3", "speaker": "Misionero 2 / Misionero 1", "text": "Predicando a un campesino. «¡Por muy mala que sea tu vida, después se pone peor!» · «¡Mantente vivo todo el tiempo que puedas!»" },
-          { "panel": "Viñeta 4", "speaker": "Misionero 1 / Misionero 2", "text": "En medio de una pelea a cuchillo. «Nada de lo que hagas enfadará a Sithrak.» · «¡Sithrak ya estaba enfadado de antes!»" },
-          { "panel": "Viñeta 5", "speaker": "Misionero 1", "text": "El eslogan. «Así que, ¿por qué no convertirse a Sithrak, el dios que te odia incondicionalmente?»" },
-          { "panel": "Viñeta 6", "speaker": "Misionero 1", "text": "De vuelta en la puerta. «Se supone que esto debería estar en llamas, pero hoy hace demasiado viento.»" },
-          { "panel": "Viñeta 7", "text": "Portazo. Efecto de sonido: «¡PORTAZO!» (SLAM)." },
-          { "panel": "Viñeta 8", "speaker": "Misionero 1 / Misionero 2", "text": "Último recado tras la puerta. «¡Sithrak te va a destrozar cuando mueras!» · «No peor que a nosotros, eso sí.»" }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Misionero 1 / Misionero 2",
+            "text": "Llamando a la puerta. «¿Ha notado que la vida es cruel e insensata?» · «¡Eso es porque el Creador está furioso y loco: Sithrak, el Balbuceador Ciego!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Misionero 1 / Misionero 2",
+            "text": "La doctrina. «Cuando mueres, Sithrak te tortura para siempre, hayas sido bueno o no.» · «A mí esa falta de responsabilidad me resulta muy liberadora.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Misionero 2 / Misionero 1",
+            "text": "Predicando a un campesino. «¡Por muy mala que sea tu vida, después se pone peor!» · «¡Mantente vivo todo el tiempo que puedas!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Misionero 1 / Misionero 2",
+            "text": "En medio de una pelea a cuchillo. «Nada de lo que hagas enfadará a Sithrak.» · «¡Sithrak ya estaba enfadado de antes!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Misionero 1",
+            "text": "El eslogan. «Así que, ¿por qué no convertirse a Sithrak, el dios que te odia incondicionalmente?»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Misionero 1",
+            "text": "De vuelta en la puerta. «Se supone que esto debería estar en llamas, pero hoy hace demasiado viento.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "text": "Portazo. Efecto de sonido: «¡PORTAZO!» (SLAM)."
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Misionero 1 / Misionero 2",
+            "text": "Último recado tras la puerta. «¡Sithrak te va a destrozar cuando mueras!» · «No peor que a nosotros, eso sí.»"
+          }
         ],
         "altText": {
           "label": "Texto oculto (tooltip)",
@@ -146,11 +349,196 @@
         "loQueIntentaPlasmar": "Una sátira religiosa que resuelve el problema del mal con un dios que odia a todo el mundo por igual.",
         "entreLineas": "La genialidad del chiste es que acaba desembocando en un nihilismo sorprendentemente vitalista. Si el castigo eterno es igual para todos hagas lo que hagas, desaparecen la culpa, la superioridad moral y la ansiedad por «ganarse el cielo»; solo queda exprimir la vida terrenal («¡Mantente vivo todo el tiempo que puedas!»). Y la última frase —«No peor que a nosotros, eso sí»— remata el igualitarismo absurdo de esta secta tan educada.",
         "quePiensaLaGente": "Sithrak es uno de los personajes más queridos por la comunidad de Oglaf. Los lectores citan constantemente «el dios que te odia incondicionalmente» como una de las mejores sátiras religiosas de internet, y los autores acabaron dedicándole varias tiras más (e incluso folletos ficticios) por petición popular."
+      },
+      "tematica": "Humor negro"
+    },
+    {
+      "id": "mrlovenstein-ruinternet",
+      "number": 7,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "Ruinternet",
+      "author": "J.L. Westover",
+      "type": "archivo",
+      "tematica": "Cultura digital",
+      "originalUrl": "https://tapas.io/episode/3994869",
+      "originalDate": "17 de septiembre de 2026",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/mrlovenstein-ruinternet.png",
+          "alt": "Tira de Mr. Lovenstein: un personaje declara que hemos arruinado internet, decide volver al exterior y descubre que el exterior también está arruinado.",
+          "caption": "Tira principal: internet arruinado, la huida al exterior y el exterior también arruinado"
+        },
+        {
+          "src": "/comics/2026-12-25/mrlovenstein-ruinternet-bonus.png",
+          "alt": "Viñeta extra de Mr. Lovenstein: el personaje intenta refugiarse en su propia mente y concluye que es el peor sitio de todos.",
+          "caption": "Viñeta extra: refugiarse en la propia mente tampoco funciona"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "«¡Hemos arruinado internet!». En la pantalla: «ALGOSLOP.COM». Botones: «¿VER PUBLICACIÓN?», «REGISTRARSE». Aviso: «¿COOKIES?? S/N». El clip: «¡USA NUESTRA IA! ¡POR FAVOR!»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "«¡Me vuelvo al exterior!»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "«¡Ay, mierda! ¡Se me olvidó que también hemos arruinado el exterior!»."
+          },
+          {
+            "panel": "Pie de la tira",
+            "text": "«Cómic patrocinado por Shibby Says». «Viñeta secreta en tinyview.com/mrlovenstein»."
+          },
+          {
+            "panel": "Viñeta extra 1",
+            "text": "«¡Vale! ¡Habitaré dentro de los confines de mi mente!»."
+          },
+          {
+            "panel": "Viñeta extra 2",
+            "text": "«¡Joder! ¡Este es el peor sitio de todos!»."
+          }
+        ],
+        "note": "«Ruinternet» es un juego con «ruin» (arruinar) e «internet»; se deja el título original. «Algoslop» junta «algo», de algoritmo, y «slop», la bazofia de contenido generado o de baja calidad. «SIGN UP» es «registrarse». El personaje de la pantalla recuerda a Clippy."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein es el webcómic de J.L. Westover, de humor redondo, personajes simples y remates secos. No publicó hoy: el último episodio en Tapas es «Book vs Phone: Round 2», del 13 de octubre de 2026. «Ruinternet» es el episodio 1161, del 17 de septiembre de 2026, publicado en Tapas con una viñeta extra. No es «Guardian Angel». Las imágenes se descargaron de la página oficial del episodio en Tapas y son nítidas.",
+        "miVision": "Es una queja muy reconocible y muy bien escalada. Primero internet: una web llamada Algoslop, un muro para ver la publicación, registro, cookies y un asistente que suplica que uses su IA. Luego la fantasía de salir fuera. El remate es que el exterior —árbol seco, fuego, calavera, casa en llamas— tampoco es un refugio. La viñeta extra quita la última salida romántica: meterse dentro de la propia cabeza, y descubrir que ahí es peor.",
+        "loQueIntentaPlasmar": "Westover retrata la sensación de que los espacios comunes se han degradado: la red por el contenido basura, los muros de registro, las cookies y la IA insistente; el mundo físico por el deterioro ambiental. No propone una solución. Muestra que la huida de un sitio arruinado desemboca en otro, y que la interioridad tampoco salva.",
+        "entreLineas": "«Algoslop» nombra el contenido algorítmico de mala calidad. El personaje tipo Clippy, que antes ofrecía ayuda de plantillas, aparece ahora pidiendo que uses la IA. El «nosotros» de «hemos arruinado» reparte la culpa, no la deja solo en las plataformas. La viñeta extra lleva el chiste a la ansiedad: la mente, último cuarto propio, resulta el peor lugar.",
+        "quePiensaLaGente": "En Lemmy, en la comunidad Comic Strips, la versión en color con viñeta extra recibió comentarios como «I’m upvoting but I’m sad», «Okay actually too goddamn real» y «Aw man too real». Otros lamentaron que Clippy aparezca asociado a la IA, porque preferían verlo como mascota antiabuso. En 9GAG hubo quien defendió a Clippy («just wanted to offer helpful template formats») y quien discutió si el exterior está o no arruinado: «outside is not yet ruined.. but we working hard on it», frente a «outsides fine» y «Okay, doomer». En Tapas la página indica 12 comentarios y 312 me gusta, pero el listado de comentarios no se cargó sin iniciar sesión."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-55-scrooge",
+      "number": 8,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Scrooge",
+      "titleEs": "Scrooge",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Literatura y humor",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=55",
+      "originalDate": "diciembre de 2008",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/hark-55-scrooge.jpg",
+          "alt": "Tira de Hark! A Vagrant: Scrooge discute con el fantasma de Jacob Marley y se niega a tomárselo en serio.",
+          "caption": "Scrooge discute con el fantasma de Jacob Marley y se niega a tomárselo en serio"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "Onomatopeya: «DING DING». Llamada: «¡SCROOGE!». Scrooge: «¿Quién anda ahí?»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "Marley: «¡Era tu socio, Jacob!». Scrooge: «Lo serías, si yo creyera en fantasmas»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "Scrooge: «¡Y no creo! ¡Así que lárgate!»."
+          },
+          {
+            "panel": "Viñeta 4",
+            "text": "Marley: «Scrooge, estoy aquí para ayudarte». Marley: «Además, soy obviamente un fantasma»."
+          },
+          {
+            "panel": "Viñeta 5",
+            "text": "Scrooge: «¡No lo eres! Eres comida sin digerir, y luego te voy a echar de un pedo». Marley: «Qué asco». Scrooge: «¡Poot! ¡Fuera de aquí!»."
+          },
+          {
+            "panel": "Viñeta 6",
+            "text": "Marley: «Esta noche te visitarán tres espíritus». Scrooge: «¿Son menos pesados?»."
+          },
+          {
+            "panel": "Viñeta 7",
+            "text": "Marley: «Yo no soy pesado». Scrooge: «¡Pues entonces seguro que no eres Jacob Marley!». Marley: «Oh, a la porra con esto»."
+          },
+          {
+            "panel": "Viñeta 8",
+            "text": "Scrooge: «Ja, ja, ja»."
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "text": "scrooge"
+        },
+        "note": "«Feck off» es un taco irlandés suavizado, equivalente a «lárgate» o «vete a la mierda»; aquí se traduce como «lárgate». «Bugger this» se traduce como «a la porra con esto». La nota de la autora bajo la tira dice «More gravy than the grave», un juego con la frase de Scrooge en Dickens, «more of gravy than of grave»: Scrooge atribuye la aparición a la indigestión, no a un fantasma."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant, de Kate Beaton, es un archivo: la serie ya no publica entregas nuevas. La número 42, sobre Nietzsche, ya se envió el 24 de diciembre. Esta es la número 55, «scrooge», una versión cómica de la visita de Jacob Marley. El archivo de la imagen lleva fecha de 24 de diciembre de 2008, así que encaja como tira navideña de archivo.",
+        "miVision": "Beaton coge la escena más solemne del cuento y la convierte en una pelea doméstica. Marley llega con el discurso de siempre —fui tu socio, vengo a ayudarte, esta noche vendrán tres espíritus— y Scrooge lo desarma con incredulidad, grosería y una explicación digestiva. El fantasma, que debería imponer terror, acaba harto y se marcha. Scrooge se ríe solo.",
+        "loQueIntentaPlasmar": "La autora se apoya en el propio Dickens: Scrooge dice que Marley tiene «más de salsa que de tumba», es decir, que es un efecto de la cena. Aquí esa idea se vuelve literal y escatológica. El humor está en quitarle solemnidad al relato moral sin borrar a los personajes: siguen siendo Scrooge y Marley, pero hablan como gente maleducada.",
+        "entreLineas": "Scrooge no niega ver a Marley; niega que sea un fantasma, y por tanto niega la autoridad moral de la visita. Preguntar si los tres espíritus serán menos pesados adelanta que no piensa dejarse sermonear. Cuando Marley dice que él no es pesado, Scrooge lo usa como prueba de que no puede ser Marley. El fantasma pierde la escena.",
+        "quePiensaLaGente": "No encontré comentarios públicos concretos sobre esta tira concreta. La página oficial no muestra conversación de lectores, y las búsquedas devuelven sobre todo la frase de Dickens y reseñas generales de Hark! A Vagrant. La única nota de la autora junto al cómic es «More gravy than the grave». No invento reacciones de lectores."
+      }
+    },
+    {
+      "id": "warandpeas-homemade",
+      "number": 9,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "Homemade",
+      "titleEs": "Casero",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Humor negro",
+      "originalUrl": "https://warandpeas.com/2026/12/23/homemade-christmas-gift-elf-blood-comic/",
+      "originalDate": "23 de diciembre de 2026",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/warandpeas-homemade.jpg",
+          "alt": "Tira de War and Peas: un vampiro recibe un regalo casero de Navidad que resulta ser sangre de elfo.",
+          "caption": "Un vampiro recibe un regalo casero de Navidad que resulta ser sangre de elfo"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "Vampiro: «¡Feliz Navidad!»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "Bruja: «Es casero»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "Vampiro: «Ay, qué detalle»."
+          },
+          {
+            "panel": "Viñeta 4",
+            "text": "Bruja: «¡Es sangre de elfo de verdad!»."
+          },
+          {
+            "panel": "Viñeta 5",
+            "text": "Elfo: «Felices fiestas»."
+          },
+          {
+            "panel": "Pie",
+            "text": "War and Peas"
+          }
+        ],
+        "note": "«Homemade» es «casero» o «hecho a mano». «Aww, you guys!» es un agradecimiento enternecido: «Ay, qué detalle» o «Ay, qué majos». «Elf blood» es «sangre de elfo»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas es el webcómic de Elizabeth Pich y Jonathan Kunz, de humor absurdo y negro, con brujas, gatos, vampiros y criaturas. No publicó el 25 de diciembre de 2026: la última tira del feed es «Homemade», del 23 de diciembre. «Kevin Wants to Know» ya se envió el 24, así que no se repite. Esta es navideña y reciente, pero es de archivo respecto a hoy.",
+        "miVision": "La tira funciona por el contraste entre la ternura del envoltorio y lo que hay dentro. El vampiro se emociona con un detalle casero. La bruja aclara, sonriendo, que es sangre de elfo auténtica. La última viñeta enseña al elfo tumbado, maltrecho, diciendo «felices fiestas». El regalo artesanal es, literalmente, alguien.",
+        "loQueIntentaPlasmar": "Pich y Kunz parodian la cultura del regalo hecho a mano y de la Navidad amable. Lo «homemade» suena cálido hasta que se revela el origen. El humor negro está en que nadie, salvo el lector, parece horrorizado: el vampiro recibe el frasco encantado y el elfo saluda las fiestas desde el sofá.",
+        "entreLineas": "El gato entrega el paquete, la bruja lo presenta y el vampiro es el destinatario lógico de un regalo de sangre. La etiqueta del frasco y el elfo vendado cierran la lectura: lo casero no es una manualidad inocente, es una extracción. El «Happy Holidays» del elfo es cortesía absurda después de la violencia.",
+        "quePiensaLaGente": "La página oficial de «Homemade» no muestra comentarios de lectores. En búsquedas públicas no apareció una conversación concreta sobre esta tira, solo páginas de la serie y de Patreon. No atribuyo opiniones que no he podido comprobar."
       }
     },
     {
       "id": "buttersafe-the-detour",
-      "number": 5,
+      "number": 10,
       "series": "Buttersafe",
       "seriesSlug": "buttersafe",
       "title": "The Detour",
@@ -168,10 +556,30 @@
       ],
       "translation": {
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "Demonio colosal", "original": "YOU SHOULD NOT HAVE COME HERE, HUMAN. WHY DO YOU CROSS MY DOMAIN?", "text": "Encuentro en el abismo. «NO DEBERÍAS HABER VENIDO AQUÍ, HUMANO. ¿POR QUÉ ATRAVIESAS MI DOMINIO?»" },
-          { "panel": "Viñeta 2", "speaker": "Humano", "original": "I was on my way to the kitchen to get a snack and I got lost.", "text": "La explicación. Cara completamente inexpresiva: «Iba camino de la cocina a picar algo y me perdí.»" },
-          { "panel": "Viñeta 3", "speaker": "Demonio", "original": "YOU ENDED UP IN THE TWELFTH PLANE OF TORMENT ON YOUR WAY TO THE KITCHEN?", "text": "Incredulidad infernal. Primer plano del ojo atónito: «¿ACABASTE EN EL DUODÉCIMO PLANO DEL TORMENTO DE CAMINO A LA COCINA?»" },
-          { "panel": "Viñeta 4", "speaker": "Humano", "original": "I am not a clever man.", "text": "La confesión. «No soy un hombre listo.»" }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Demonio colosal",
+            "original": "YOU SHOULD NOT HAVE COME HERE, HUMAN. WHY DO YOU CROSS MY DOMAIN?",
+            "text": "Encuentro en el abismo. «NO DEBERÍAS HABER VENIDO AQUÍ, HUMANO. ¿POR QUÉ ATRAVIESAS MI DOMINIO?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Humano",
+            "original": "I was on my way to the kitchen to get a snack and I got lost.",
+            "text": "La explicación. Cara completamente inexpresiva: «Iba camino de la cocina a picar algo y me perdí.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Demonio",
+            "original": "YOU ENDED UP IN THE TWELFTH PLANE OF TORMENT ON YOUR WAY TO THE KITCHEN?",
+            "text": "Incredulidad infernal. Primer plano del ojo atónito: «¿ACABASTE EN EL DUODÉCIMO PLANO DEL TORMENTO DE CAMINO A LA COCINA?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Humano",
+            "original": "I am not a clever man.",
+            "text": "La confesión. «No soy un hombre listo.»"
+          }
         ]
       },
       "analysis": {
@@ -181,7 +589,8 @@
         "entreLineas": "El remate («No soy un hombre listo») funciona tan bien porque desarma cualquier réplica. En vez de justificarse, mentir o entrar en pánico, el protagonista practica una honestidad radical y serena frente a su propia torpeza monumental. Incluso el demonio abandona su papel de monstruo amenazador y pasa a sonar como un ciudadano desconcertado intentando entender la logística del desastre.",
         "quePiensaLaGente": "Esta tira es una auténtica reliquia de la cultura de Internet: la última viñeta («I am not a clever man») se convirtió en uno de los reaction memes más longevos de Reddit, Tumblr y foros de programación cada vez que alguien confiesa un error catastrófico cometido haciendo algo trivial."
       },
-      "surpriseNote": "Esta es tu recomendación sorpresa de hoy. Si te encaja su estilo absurdo y surrealista, dímelo en el chat y añadimos Buttersafe a tu lista diaria de favoritos (sin quitar nunca la sorpresa de cada mañana)."
+      "surpriseNote": "Esta es tu recomendación sorpresa de hoy. Si te encaja su estilo absurdo y surrealista, dímelo en el chat y añadimos Buttersafe a tu lista diaria de favoritos (sin quitar nunca la sorpresa de cada mañana).",
+      "tematica": "Fantasía oscura"
     }
   ]
 }

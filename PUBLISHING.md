@@ -64,6 +64,7 @@ Las ediciones se ordenan de más reciente a más antigua. Si el mismo día hay u
       "titleEs": "Título en castellano, si hace falta",
       "author": "Autor",
       "type": "estreno",
+      "tematica": "Ciencia y humor",
       "originalUrl": "https://xkcd.com/3350/",
       "originalDate": "26 de diciembre de 2026",
       "warning": "Opcional: aviso de contenido",
@@ -110,13 +111,25 @@ Las ediciones se ordenan de más reciente a más antigua. Si el mismo día hay u
 | --- | --- |
 | `kind` | `diaria`, `especial` |
 | `type` | `estreno`, `archivo`, `sorpresa`, `especial` |
+| `tematica` | Etiqueta breve en castellano, por ejemplo `Sátira social`, `Ciencia y humor` o `Filosofía y Navidad` |
 | `seriesSlug` | minúsculas con guiones: `xkcd`, `el-roto`, `existential-comics`, `the-oatmeal`, `oglaf`, `the-perry-bible-fellowship`, `mr-lovenstein`, `hark-a-vagrant`, `war-and-peas` |
 
-Los cinco bloques de `analysis` son obligatorios. Cada línea de `translation.lines` necesita `text`.
+Los cinco bloques de `analysis` son obligatorios. Cada línea de `translation.lines` necesita `text`. `tematica` también es obligatorio.
 
 El `id` de cada webcomic debe ser único dentro de su edición y usar minúsculas con guiones, porque también es el slug de la ficha: `/edicion/2026-12-26/xkcd-3350`.
 
-## 4. Comprobar y publicar
+## 4. Ventana de 7 días
+
+El kiosco solo muestra las ediciones de los últimos 7 días respecto a la fecha de la edición más reciente (`RETENTION_DAYS = 7`). Al publicar una edición nueva, poda las anteriores:
+
+```bash
+node scripts/prune-editions.mjs --dry-run
+node scripts/prune-editions.mjs
+```
+
+El script borra los JSON de `content/editions/` y las carpetas `public/comics/<slug>/` cuya fecha quede fuera de esa ventana. Los webcomics que Alex haya guardado en **Favoritos** conservan su propia copia en el navegador (imagen, traducción y análisis) y siguen siendo legibles aunque la edición diaria se haya podado.
+
+## 5. Comprobar y publicar
 
 ```bash
 npm run build
@@ -130,4 +143,4 @@ git commit -m "Publicar edición 2026-12-26"
 git push
 ```
 
-Vercel despliega la nueva edición en `/`, `/edicion/2026-12-26`, cada ficha `/edicion/2026-12-26/<id>` y `/archivo`.
+Vercel despliega la nueva edición en `/`, `/edicion/2026-12-26`, cada ficha `/edicion/2026-12-26/<id>`, `/archivo` y `/favoritos`.

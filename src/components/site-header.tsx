@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ThemeToggle } from "./theme-toggle";
 import { EditionSwitcher } from "./edition-switcher";
+import { SiteNav } from "./site-nav";
 import type { Edition } from "@/lib/types";
 
 export function SiteHeader({
@@ -23,20 +24,7 @@ export function SiteHeader({
             </Link>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <nav className="flex gap-2 text-sm font-semibold">
-              <Link
-                href="/"
-                className="rounded-full border border-rule bg-card px-3 py-1.5 text-ink-soft hover:border-accent hover:text-ink"
-              >
-                Hoy
-              </Link>
-              <Link
-                href="/archivo"
-                className="rounded-full border border-rule bg-card px-3 py-1.5 text-ink-soft hover:border-accent hover:text-ink"
-              >
-                Archivo
-              </Link>
-            </nav>
+            <SiteNav />
             <ThemeToggle />
           </div>
         </div>

@@ -1,7 +1,6 @@
 import { ArchiveBrowser } from "@/components/archive-browser";
-import { FavoritesBar } from "@/components/favorites-bar";
 import { SiteHeader } from "@/components/site-header";
-import { getAllComics, getAllEditions, getSeriesCounts } from "@/lib/editions";
+import { getAllComics, getAllEditions } from "@/lib/editions";
 
 export const metadata = {
   title: "Archivo",
@@ -9,11 +8,7 @@ export const metadata = {
 };
 
 export default async function ArchivePage() {
-  const [editions, comics, seriesCounts] = await Promise.all([
-    getAllEditions(),
-    getAllComics(),
-    getSeriesCounts(),
-  ]);
+  const [editions, comics] = await Promise.all([getAllEditions(), getAllComics()]);
 
   return (
     <>
@@ -22,11 +17,10 @@ export default async function ArchivePage() {
         <section>
           <h1 className="font-display text-4xl sm:text-5xl">Archivo del kiosco</h1>
           <p className="mt-3 max-w-3xl text-base leading-7 text-ink-soft">
-            Recorre las ediciones por fecha y filtra los webcomics por serie o por tipo:
-            Estreno, Archivo, Sorpresa o Especial.
+            Recorre las ediciones de los últimos 7 días y filtra los webcomics por serie,
+            tipo o temática: Estreno, Archivo, Sorpresa o Especial.
           </p>
         </section>
-        <FavoritesBar counts={seriesCounts} />
         <ArchiveBrowser
           editions={editions.map((edition) => ({
             slug: edition.slug,

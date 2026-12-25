@@ -23,7 +23,8 @@ export function ArchiveBrowser({
   const [type, setType] = useState<"todos" | ComicType>("todos");
 
   const filtered = comics.filter((comic) => {
-    const haystack = `${comic.series} ${comic.title} ${comic.titleEs ?? ""} ${comic.author}`.toLowerCase();
+    const haystack =
+      `${comic.series} ${comic.title} ${comic.titleEs ?? ""} ${comic.author} ${comic.tematica}`.toLowerCase();
     const matchesQuery = haystack.includes(query.trim().toLowerCase());
     const matchesSeries = series === "todas" || comic.series === series;
     const matchesType = type === "todos" || comic.type === type;
@@ -40,7 +41,7 @@ export function ArchiveBrowser({
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Título, serie o autor"
+              placeholder="Título, serie, autor o temática"
               className="rounded-xl border border-rule bg-card-2 px-3 py-2 font-normal"
             />
           </label>
@@ -104,7 +105,11 @@ export function ArchiveBrowser({
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {filtered.map((comic) => (
             <li key={`${comic.editionSlug}-${comic.id}`}>
-              <ComicPreviewCard comic={comic} editionSlug={comic.editionSlug} />
+              <ComicPreviewCard
+                comic={comic}
+                editionSlug={comic.editionSlug}
+                editionDate={comic.editionDate}
+              />
             </li>
           ))}
         </ul>

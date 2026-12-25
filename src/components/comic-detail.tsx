@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { ComicLightbox } from "./comic-lightbox";
+import { ComicTags } from "./comic-tags";
+import { FavoriteButton } from "./favorite-button";
 import { comicHref } from "@/lib/format";
-import { TYPE_LABELS, type Comic, type Edition } from "@/lib/types";
+import { seriesRibbonClass, type Comic, type Edition } from "@/lib/types";
 
 const ANALYSIS_BLOCKS = [
   { key: "sobreElWebcomic", label: "Sobre el webcomic", icon: "▣" },
@@ -16,37 +18,45 @@ export function ComicDetail({
   comic,
   previous,
   next,
+  backHref,
+  backLabel,
 }: {
   edition: Edition;
   comic: Comic;
   previous?: Comic;
   next?: Comic;
+  backHref?: string;
+  backLabel?: string;
 }) {
-  const pill =
-    comic.type === "sorpresa"
-      ? "✦ Sorpresa del día"
-      : comic.type === "estreno"
-        ? "✦ Estreno hoy"
-        : null;
-
   return (
     <main className="mx-auto max-w-[1440px] space-y-6 px-4 py-6 sm:px-6">
       <div className="flex flex-wrap items-center gap-3 text-sm">
-        <Link href={`/edicion/${edition.slug}`} className="font-semibold text-accent hover:text-accent-2">
-          ← Volver a la edición
+        <Link
+          href={backHref ?? `/edicion/${edition.slug}`}
+          className="font-semibold text-accent hover:text-accent-2"
+        >
+          {backLabel ?? "← Volver a la edición"}
         </Link>
         <span className="text-muted">{edition.title}</span>
       </div>
 
       <header className="editorial-card overflow-hidden">
-        <div className={`ribbon ribbon-${comic.type} flex items-center justify-between px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em]`}>
-          <span>{TYPE_LABELS[comic.type]}</span>
-          <span>
-            #{comic.number} · {comic.series}
-          </span>
+        <div
+          className={`ribbon ${seriesRibbonClass(comic.seriesSlug)} flex items-center justify-between px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em]`}
+        >
+          <span>{comic.series}</span>
+          <span>#{comic.number}</span>
         </div>
         <div className="space-y-3 p-5">
-          {pill ? <p className="amber-pill w-fit">{pill}</p> : null}
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <ComicTags type={comic.type} tematica={comic.tematica} />
+            <FavoriteButton
+              comic={comic}
+              editionSlug={edition.slug}
+              editionDate={edition.date}
+              variant="pill"
+            />
+          </div>
           <h1 className="font-display text-4xl leading-tight sm:text-5xl">{comic.title}</h1>
           {comic.titleEs ? <p className="text-lg text-ink-soft">{comic.titleEs}</p> : null}
           <p className="text-sm text-muted">
@@ -143,28 +153,30 @@ export function ComicDetail({
         {comic.surpriseNote ? <p className="text-sm italic text-muted">{comic.surpriseNote}</p> : null}
       </section>
 
-      <nav className="flex flex-wrap justify-between gap-3" aria-label="Webcomics anterior y siguiente">
-        {previous ? (
-          <Link
-            href={comicHref(edition.slug, previous.id)}
-            className="rounded-full border border-rule bg-card px-4 py-2 text-sm font-semibold hover:border-accent"
-          >
-            ← {previous.series}: {previous.title}
-          </Link>
-        ) : (
-          <span />
-        )}
-        {next ? (
-          <Link
-            href={comicHref(edition.slug, next.id)}
-            className="rounded-full border border-rule bg-card px-4 py-2 text-sm font-semibold hover:border-accent"
-          >
-            {next.series}: {next.title} →
-          </Link>
-        ) : (
-          <span />
-        )}
-      </nav>
+      {previous || next ? (
+        <nav className="flex flex-wrap justify-between gap-3" aria-label="Webcomics anterior y siguiente">
+          {previous ? (
+            <Link
+              href={comicHref(edition.slug, previous.id)}
+              className="rounded-full border border-rule bg-card px-4 py-2 text-sm font-semibold hover:border-accent"
+            >
+              ← {previous.series}: {previous.title}
+            </Link>
+          ) : (
+            <span />
+          )}
+          {next ? (
+            <Link
+              href={comicHref(edition.slug, next.id)}
+              className="rounded-full border border-rule bg-card px-4 py-2 text-sm font-semibold hover:border-accent"
+            >
+              {next.series}: {next.title} →
+            </Link>
+          ) : (
+            <span />
+          )}
+        </nav>
+      ) : null}
     </main>
   );
 }

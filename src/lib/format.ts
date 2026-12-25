@@ -9,6 +9,14 @@ export function comicHref(editionSlug: string, comicId: string): string {
   return `/edicion/${editionSlug}/${comicId}`;
 }
 
+export function favoriteKey(editionSlug: string, comicId: string): string {
+  return `${editionSlug}--${comicId}`;
+}
+
+export function favoriteHref(editionSlug: string, comicId: string): string {
+  return `/favoritos/${favoriteKey(editionSlug, comicId)}`;
+}
+
 export function comicTeaser(text: string): string {
   return text.replace(/\s+/g, " ").trim();
 }

@@ -106,6 +106,21 @@ body {
 .ribbon-sorpresa { background: linear-gradient(90deg, #6d3d62, #7a3040); }
 .ribbon-especial { background: linear-gradient(90deg, #b87333, #8d4e2a); }
 
+.ribbon-series-el-roto { background: linear-gradient(90deg, #9a3f2c, #c46a3a); }
+.ribbon-series-xkcd { background: linear-gradient(90deg, #3f5d73, #6d8aa0); }
+.ribbon-series-existential-comics { background: linear-gradient(90deg, #6a3d62, #8d5a4a); }
+.ribbon-series-the-oatmeal { background: linear-gradient(90deg, #b56a2a, #d4924a); }
+.ribbon-series-the-perry-bible-fellowship { background: linear-gradient(90deg, #8a4a32, #b8734a); }
+.ribbon-series-oglaf { background: linear-gradient(90deg, #6d3048, #8a3d3a); }
+.ribbon-series-mr-lovenstein { background: linear-gradient(90deg, #4f6a3c, #8a7040); }
+.ribbon-series-hark-a-vagrant { background: linear-gradient(90deg, #5a3d6e, #8a5a48); }
+.ribbon-series-war-and-peas { background: linear-gradient(90deg, #3f6a52, #7a5a38); }
+.ribbon-series-buttersafe { background: linear-gradient(90deg, #6d3d62, #7a3040); }
+.ribbon-series-smbc { background: linear-gradient(90deg, #3d5a6e, #7a6840); }
+.ribbon-series-false-knees { background: linear-gradient(90deg, #4a6270, #8a7048); }
+.ribbon-series-poorly-drawn-lines { background: linear-gradient(90deg, #6a4a38, #8a6840); }
+.ribbon-series-dinosaur-comics { background: linear-gradient(90deg, #3f6a48, #8a6a38); }
+
 .amber-pill {
   display: inline-flex;
   align-items: center;
@@ -118,6 +133,19 @@ body {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.02em;
+}
+
+.topic-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--card-2) 80%, transparent);
+  color: var(--ink-soft);
+  border: 1px solid color-mix(in srgb, var(--rule) 80%, var(--muted));
+  padding: 0.2rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .hairline {

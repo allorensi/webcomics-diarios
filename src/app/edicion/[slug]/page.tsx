@@ -1,12 +1,7 @@
 import { notFound } from "next/navigation";
 import { EditionView } from "@/components/edition-view";
 import { SiteHeader } from "@/components/site-header";
-import {
-  getAdjacentEditions,
-  getAllEditions,
-  getEdition,
-  getSeriesCounts,
-} from "@/lib/editions";
+import { getAdjacentEditions, getAllEditions, getEdition } from "@/lib/editions";
 
 export async function generateStaticParams() {
   const editions = await getAllEditions();
@@ -35,11 +30,7 @@ export default async function EditionPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const [editions, edition, seriesCounts] = await Promise.all([
-    getAllEditions(),
-    getEdition(slug),
-    getSeriesCounts(),
-  ]);
+  const [editions, edition] = await Promise.all([getAllEditions(), getEdition(slug)]);
 
   if (!edition) {
     notFound();
@@ -50,12 +41,7 @@ export default async function EditionPage({
   return (
     <>
       <SiteHeader editions={editions} currentSlug={edition.slug} />
-      <EditionView
-        edition={edition}
-        previous={adjacent.previous}
-        next={adjacent.next}
-        seriesCounts={seriesCounts}
-      />
+      <EditionView edition={edition} previous={adjacent.previous} next={adjacent.next} />
     </>
   );
 }

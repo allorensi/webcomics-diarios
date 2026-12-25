@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ComicPreviewCard } from "./comic-preview-card";
-import { FavoritesBar } from "./favorites-bar";
 import { formatEditionDate } from "@/lib/editions";
 import type { Edition } from "@/lib/types";
 
@@ -8,12 +7,10 @@ export function EditionView({
   edition,
   previous,
   next,
-  seriesCounts,
 }: {
   edition: Edition;
   previous?: Edition;
   next?: Edition;
-  seriesCounts: Record<string, number>;
 }) {
   return (
     <main className="mx-auto max-w-[1440px] space-y-6 px-4 py-6 sm:px-6">
@@ -31,11 +28,14 @@ export function EditionView({
         className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
       >
         {edition.comics.map((comic) => (
-          <ComicPreviewCard key={comic.id} comic={comic} editionSlug={edition.slug} />
+          <ComicPreviewCard
+            key={comic.id}
+            comic={comic}
+            editionSlug={edition.slug}
+            editionDate={edition.date}
+          />
         ))}
       </section>
-
-      <FavoritesBar counts={seriesCounts} />
 
       {edition.favoritesStatus ? (
         <section className="editorial-card overflow-x-auto p-4">
