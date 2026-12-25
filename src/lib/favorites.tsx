@@ -72,7 +72,7 @@ export function snapshotFromComic(
     tematica: comic.tematica,
     url: comic.originalUrl,
     images: comic.images,
-    resumen_card: comicTeaser(comic.analysis.miVision),
+    resumen_card: comic.resumenCard ?? comicTeaser(comic.analysis.miVision),
     traduccion: comic.translation,
     texto_alternativo: comic.translation.altText,
     nota_traduccion: comic.translation.note,

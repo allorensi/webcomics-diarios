@@ -3,11 +3,61 @@
   "date": "2026-12-25",
   "kind": "diaria",
   "title": "Webcomics del día — 25 de diciembre de 2026",
-  "summary": "Edición navideña de 15 webcomics en 3 filas de 5: 9 favoritos fijos (estrenos de El Roto y xkcd, y archivo de Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant y War and Peas) y 6 recomendaciones (Buttersafe, Loading Artist, Three Word Phrase, Nedroid, Extra Fabulous Comics y Webcomic Name).",
+  "summary": "Edición navideña de 16 webcomics: Dilbert destacado a ancho completo, 10 favoritos fijos (estrenos de El Roto y xkcd, y archivo de Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles) y 5 recomendaciones (Loading Artist, Three Word Phrase, Nedroid, Extra Fabulous Comics y Webcomic Name).",
   "comics": [
     {
-      "id": "el-roto-sin-pestanear",
+      "id": "dilbert-2009-12-09-catching-up-to-competition",
       "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "Catching up to competition",
+      "titleEs": "Alcanzando a la competencia",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Sátira corporativa",
+      "originalUrl": "https://dilbert.com/strip/2009-12-09",
+      "originalDate": "9 de diciembre de 2009",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/dilbert-catching-up-to-competition.jpg",
+          "alt": "Tira de Dilbert en tres viñetas horizontales. 1: El jefe con pelo puntiagudo, traje gris y corbata azul, señala una pizarra donde se lee «US» y, tras una flecha, «THEM». Dice: «If we work day and night, we can match our competitor's features within twelve months». 2: En una mesa de reuniones, Wally, calvo y con gafas, mira a Dilbert, que levanta un dedo mientras habla; Alice, de melena rizada y chaqueta rosa, escucha con los ojos cerrados. Dilbert dice: «Are we catching up to where they will be in a year, which is unknowable, or where they are now, which is stupid?». 3: Wally sonríe y dice: «Well played». Alice levanta la mano con entusiasmo y dice: «I got the next one!».",
+          "caption": "Catching up to competition: el jefe marca el objetivo, Dilbert desmonta la lógica y Wally y Alice celebran la jugada"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "El jefe: «Si trabajamos día y noche, podemos igualar las funcionalidades de nuestro competidor en un plazo de doce meses». En la pizarra, un esquema con «NOSOTROS», una flecha y «ELLOS»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "Dilbert: «¿Estamos alcanzando el punto en el que estarán dentro de un año, que es imposible de saber, o el punto en el que están ahora, que es una estupidez?»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "Wally: «Bien jugado». Alice: «¡La siguiente me la pido yo!»."
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "text": "Tira de Dilbert en tres viñetas horizontales. 1: El jefe con pelo puntiagudo, traje gris y corbata azul, señala una pizarra donde se lee «US» y, tras una flecha, «THEM». Dice: «If we work day and night, we can match our competitor's features within twelve months». 2: En una mesa de reuniones, Wally, calvo y con gafas, mira a Dilbert, que levanta un dedo mientras habla; Alice, de melena rizada y chaqueta rosa, escucha con los ojos cerrados. Dilbert dice: «Are we catching up to where they will be in a year, which is unknowable, or where they are now, which is stupid?». 3: Wally sonríe y dice: «Well played». Alice levanta la mano con entusiasmo y dice: «I got the next one!»."
+        },
+        "note": "La tira no lleva título impreso; «Catching up to competition» es el nombre con el que Scott Adams la presentó en 2013 al elegirla como su sexta tira favorita. «Features» se traduce como «funcionalidades», porque se habla de las prestaciones de un producto. «Unknowable» es «imposible de saber». «I got the next one!» es la expresión de quien pide turno para hacer algo, aquí para lanzar la siguiente pulla al jefe, de ahí «¡La siguiente me la pido yo!»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert es la tira de Scott Adams sobre la vida de oficina, publicada desde 1989 y protagonizada por el ingeniero Dilbert, su jefe de pelo puntiagudo, Wally y Alice. Esta tira salió el 9 de diciembre de 2009. En 2013, en un artículo de Business Insider, Adams la colocó en el sexto puesto de sus diez tiras favoritas y explicó que le gustaba porque nunca se ve la reacción del jefe, pero el lector se la imagina perfectamente; para él resumía el gran tema de Dilbert, la inutilidad de la dirección. La tira sindicada terminó en marzo de 2023 y el archivo oficial de dilbert.com ya no está disponible, así que se trae del archivo como clásico. Es la pieza destacada de la edición.",
+        "miVision": "El jefe plantea un objetivo que suena ambicioso y razonable: trabajar día y noche para alcanzar al competidor en doce meses. Dilbert no discute el esfuerzo, sino la lógica del objetivo. Si el competidor sigue avanzando, dentro de un año estará en un punto que hoy nadie puede conocer, así que perseguirlo es perseguir un blanco móvil. Si lo que se quiere igualar es lo que el competidor ofrece ahora, la empresa llegará tarde con un producto ya viejo. La pregunta deja al jefe sin salida, y la gracia final es social: Wally felicita a Dilbert como si fuera una partida, y Alice pide turno para ser la siguiente en dejar al jefe en evidencia.",
+        "loQueIntentaPlasmar": "Adams se ríe de la estrategia de «igualar funcionalidades», muy típica de directivos que convierten la competencia en una lista de casillas que hay que marcar. La tira muestra que copiar al rival no es una estrategia: o persigues algo que no conoces o llegas a algo que ya no importa. También retrata la relación entre ingenieros y jefes: los empleados ven el fallo lógico al instante y lo viven casi como un deporte.",
+        "entreLineas": "La pizarra con «nosotros» y una flecha hacia «ellos» resume la mentalidad de ir siempre a remolque. El «día y noche» del jefe carga el coste del plan sobre el equipo, mientras la meta sigue siendo alcanzar a otro. Que Alice diga «la siguiente me la pido yo» sugiere que estas reuniones son habituales y que rebatir al jefe se ha convertido en un juego compartido.",
+        "quePiensaLaGente": "En la copia archivada de dilbert.com la tira tiene una valoración de 4,5 sobre 5 y figuraba con 0 comentarios, así que no hay comentarios de lectores en la página oficial. Sí hubo conversación en Hacker News el mismo día de su publicación: la tira llegó a 61 puntos y 14 comentarios. Un lector contó que había tenido esa conversación muchas veces en la industria de los videojuegos; otro explicó que «igualar funcionalidades» es una estrategia popular porque es algo que un jefe no técnico puede decir sin depender de su equipo técnico. Hubo debate sobre si una startup debe igualar al rival funcionalidad a funcionalidad o necesidad a necesidad, y un comentario la comparó con la paradoja de Zenón, porque el perseguidor nunca alcanza al perseguido si este sigue moviéndose. También hubo quien se quejó de que se publicara una tira de Dilbert en un foro de noticias tecnológicas. En general, los lectores la encontraron muy reconocible para quien trabaja en desarrollo de software."
+      },
+      "resumenCard": "El jefe con pelo puntiagudo anuncia que, trabajando día y noche, igualarán en un año las funciones del competidor. Dilbert le pregunta si persiguen dónde estará el rival dentro de un año, algo imposible de saber, o dónde está ahora, lo cual es una estupidez. Wally y Alice aplauden la jugada.",
+      "destacado": true
+    },
+    {
+      "id": "el-roto-sin-pestanear",
+      "number": 2,
       "series": "El Roto",
       "seriesSlug": "el-roto",
       "title": "Sin pestañear",
@@ -50,7 +100,7 @@
     },
     {
       "id": "xkcd-3342-triple-slit-experiment",
-      "number": 2,
+      "number": 3,
       "series": "xkcd",
       "seriesSlug": "xkcd",
       "title": "Triple Slit Experiment",
@@ -90,7 +140,7 @@
     },
     {
       "id": "existential-comics-217-nietzsche-christmas",
-      "number": 3,
+      "number": 4,
       "series": "Existential Comics",
       "seriesSlug": "existential-comics",
       "title": "In Which Nietzsche Learns the True Meaning of Christmas",
@@ -183,7 +233,7 @@
     },
     {
       "id": "oatmeal-brain-job",
-      "number": 4,
+      "number": 5,
       "series": "The Oatmeal",
       "seriesSlug": "the-oatmeal",
       "title": "Your brain's job",
@@ -232,7 +282,7 @@
     },
     {
       "id": "pbf-skub",
-      "number": 5,
+      "number": 6,
       "series": "The Perry Bible Fellowship",
       "seriesSlug": "the-perry-bible-fellowship",
       "title": "Skub",
@@ -279,7 +329,7 @@
     },
     {
       "id": "oglaf-sithrak",
-      "number": 6,
+      "number": 7,
       "series": "Oglaf",
       "seriesSlug": "oglaf",
       "title": "Even now Sithrak oils the spit",
@@ -354,7 +404,7 @@
     },
     {
       "id": "mrlovenstein-ruinternet",
-      "number": 7,
+      "number": 8,
       "series": "Mr. Lovenstein",
       "seriesSlug": "mr-lovenstein",
       "title": "Ruinternet",
@@ -414,7 +464,7 @@
     },
     {
       "id": "hark-a-vagrant-55-scrooge",
-      "number": 8,
+      "number": 9,
       "series": "Hark! A Vagrant",
       "seriesSlug": "hark-a-vagrant",
       "title": "Scrooge",
@@ -482,7 +532,7 @@
     },
     {
       "id": "warandpeas-homemade",
-      "number": 9,
+      "number": 10,
       "series": "War and Peas",
       "seriesSlug": "war-and-peas",
       "title": "Homemade",
@@ -537,64 +587,69 @@
       }
     },
     {
-      "id": "buttersafe-the-detour",
-      "number": 10,
-      "series": "Buttersafe",
-      "seriesSlug": "buttersafe",
-      "title": "The Detour",
-      "titleEs": "El desvío",
-      "author": "Alex Culang y Raynato Castro",
-      "type": "sorpresa",
-      "originalUrl": "https://www.buttersafe.com/2008/10/23/the-detour/",
-      "originalDate": "23 de octubre de 2008",
+      "id": "work-chronicles-deliver-a-project-in-4-steps",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Deliver a project in 4 steps",
+      "titleEs": "Entregar un proyecto en 4 pasos",
+      "author": "_workchronicles (Bob)",
+      "type": "archivo",
+      "tematica": "Sátira laboral",
+      "originalUrl": "https://www.workchronicles.com/p/comic-deliver-a-project-in-4-steps",
+      "originalDate": "16 de diciembre de 2026",
       "images": [
         {
-          "src": "/comics/2026-12-25/buttersafe-the-detour.jpg",
-          "alt": "Cómic vertical de cuatro viñetas de Buttersafe: un demonio gigantesco y aterrador pregunta a un hombrecillo por qué cruza su dominio; el hombrecillo explica que iba a la cocina a picar algo y se perdió; el demonio alucina y el hombrecillo admite que no es un hombre listo.",
-          "caption": "Buttersafe — The Detour (2008)."
+          "src": "/comics/2026-12-25/workchronicles-deliver-a-project-in-4-steps.png",
+          "alt": "Cómic de Work Chronicles en cuatro viñetas, con el título «How to deliver a project in 4 easy steps». 1: Rótulo «Step 1: agree to deadlines without consulting the team». Un personaje sostiene un documento y dice «This is important»; otro responde «We can do it in two weeks». 2: Rótulo «Step 2: break the news to the overloaded team». Una mujer de pelo negro y un compañero dicen «We need 2 months»; el personaje de la derecha responde «You have 2 weeks!». 3: Rótulo «Step 3: push the team to meet the deadline». El personaje dice «Please get it done over the weekend» ante dos compañeros sentados frente a sus portátiles, uno de ellos con cara de agobio. 4: Rótulo «Step 4: shelve the project because management changed it's mind». Se repite la escena de la primera viñeta: «Now this is important» y «We can do it in two weeks».",
+          "caption": "Deliver a project in 4 steps: el plazo pactado sin el equipo, la mala noticia, el fin de semana sacrificado y el proyecto aparcado"
         }
       ],
       "translation": {
         "lines": [
           {
+            "panel": "Título",
+            "text": "«Cómo entregar un proyecto en 4 sencillos pasos»."
+          },
+          {
             "panel": "Viñeta 1",
-            "speaker": "Demonio colosal",
-            "original": "YOU SHOULD NOT HAVE COME HERE, HUMAN. WHY DO YOU CROSS MY DOMAIN?",
-            "text": "Encuentro en el abismo. «NO DEBERÍAS HABER VENIDO AQUÍ, HUMANO. ¿POR QUÉ ATRAVIESAS MI DOMINIO?»"
+            "text": "Rótulo: «Paso 1: aceptar plazos sin consultar al equipo». Personaje con un documento: «Esto es importante». Otro personaje: «Podemos hacerlo en dos semanas»."
           },
           {
             "panel": "Viñeta 2",
-            "speaker": "Humano",
-            "original": "I was on my way to the kitchen to get a snack and I got lost.",
-            "text": "La explicación. Cara completamente inexpresiva: «Iba camino de la cocina a picar algo y me perdí.»"
+            "text": "Rótulo: «Paso 2: dar la noticia al equipo sobrecargado». Una compañera: «Necesitamos 2 meses». El otro personaje: «¡Tenéis 2 semanas!»."
           },
           {
             "panel": "Viñeta 3",
-            "speaker": "Demonio",
-            "original": "YOU ENDED UP IN THE TWELFTH PLANE OF TORMENT ON YOUR WAY TO THE KITCHEN?",
-            "text": "Incredulidad infernal. Primer plano del ojo atónito: «¿ACABASTE EN EL DUODÉCIMO PLANO DEL TORMENTO DE CAMINO A LA COCINA?»"
+            "text": "Rótulo: «Paso 3: presionar al equipo para cumplir el plazo». «Por favor, terminadlo durante el fin de semana»."
           },
           {
             "panel": "Viñeta 4",
-            "speaker": "Humano",
-            "original": "I am not a clever man.",
-            "text": "La confesión. «No soy un hombre listo.»"
+            "text": "Rótulo: «Paso 4: aparcar el proyecto porque la dirección ha cambiado de opinión». Personaje con un documento: «Ahora esto es importante». Otro personaje: «Podemos hacerlo en dos semanas»."
+          },
+          {
+            "panel": "Pie de imagen",
+            "text": "«Cómics sobre el trabajo. Hechos con ♥ y mucho café. Recibe los cómics directamente en tu bandeja de entrada. Únete al boletín». «Work Chronicles, workchronicles.com»."
           }
-        ]
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "text": "Cómic de Work Chronicles en cuatro viñetas, con el título «How to deliver a project in 4 easy steps». 1: Rótulo «Step 1: agree to deadlines without consulting the team». Un personaje sostiene un documento y dice «This is important»; otro responde «We can do it in two weeks». 2: Rótulo «Step 2: break the news to the overloaded team». Una mujer de pelo negro y un compañero dicen «We need 2 months»; el personaje de la derecha responde «You have 2 weeks!». 3: Rótulo «Step 3: push the team to meet the deadline». El personaje dice «Please get it done over the weekend» ante dos compañeros sentados frente a sus portátiles, uno de ellos con cara de agobio. 4: Rótulo «Step 4: shelve the project because management changed it's mind». Se repite la escena de la primera viñeta: «Now this is important» y «We can do it in two weeks»."
+        },
+        "note": "El título del post es «(comic) Deliver a project in 4 steps»; el título dibujado añade «easy»: «How to deliver a project in 4 easy steps». En el rótulo del paso 4 el original escribe «it's mind», con apóstrofo, cuando gramaticalmente sería «its»; se traduce por el sentido, «ha cambiado de opinión». «Shelve» es aparcar o dejar en un cajón un proyecto. «Break the news» es dar una mala noticia."
       },
       "analysis": {
-        "sobreElWebcomic": "Buttersafe, de Alex Culang y Raynato Castro. Sorpresa diaria.",
-        "miVision": "Buttersafe lleva publicando desde 2007 un humor surrealista, minimalista y con giros completamente inesperados que encaja como un guante entre The Perry Bible Fellowship y Oglaf. En The Detour, el motor cómico es el choque frontal de registros: la grandilocuencia épica del primer panel —dibujado con detalle de bestiario fantástico— se estrella contra un monigote minimalista que ni siquiera se inmuta ante el infierno porque solo quería un tentempié.",
-        "loQueIntentaPlasmar": "El contraste entre el tono épico del infierno y la torpeza cotidiana de alguien que solo quería un tentempié.",
-        "entreLineas": "El remate («No soy un hombre listo») funciona tan bien porque desarma cualquier réplica. En vez de justificarse, mentir o entrar en pánico, el protagonista practica una honestidad radical y serena frente a su propia torpeza monumental. Incluso el demonio abandona su papel de monstruo amenazador y pasa a sonar como un ciudadano desconcertado intentando entender la logística del desastre.",
-        "quePiensaLaGente": "Esta tira es una auténtica reliquia de la cultura de Internet: la última viñeta («I am not a clever man») se convirtió en uno de los reaction memes más longevos de Reddit, Tumblr y foros de programación cada vez que alguien confiesa un error catastrófico cometido haciendo algo trivial."
+        "sobreElWebcomic": "Work Chronicles es el webcómic de _workchronicles, que se presenta como Bob, dedicado a «las alegrías y frustraciones del lugar de trabajo». Se publica en workchronicles.com, alojado en Substack, con personajes de cabeza redonda y un humor directo sobre reuniones, jefes, plazos y correos. Esta tira se publicó el 16 de diciembre de 2026. No es un estreno de hoy: el último cómic publicado es «Halo effect», del 21 de diciembre de 2026, y no hay publicaciones del 25 de diciembre, así que se trae del archivo como favorito fijo.",
+        "miVision": "La tira tiene forma de manual de instrucciones, y esa forma es parte del chiste: presenta como método ordenado algo que es un despropósito repetido. El primer y el cuarto paso son casi idénticos, con el mismo «podemos hacerlo en dos semanas», así que el ciclo vuelve a empezar. Entre medias, el equipo dice que necesita dos meses, recibe la mitad de plazo y acaba trabajando el fin de semana, y todo ese esfuerzo termina en un proyecto aparcado. La estructura circular convierte el sacrificio del equipo en algo todavía más absurdo.",
+        "loQueIntentaPlasmar": "El autor retrata cómo las decisiones se toman arriba sin contar con quien hará el trabajo, y cómo la urgencia se traslada hacia abajo en forma de horas extra. El paso 4 es la clave: después de exigir el plazo, la dirección cambia de opinión y el proyecto se guarda. El mensaje es que muchas prisas corporativas no responden a una necesidad real, sino a compromisos mal calculados.",
+        "entreLineas": "«Esto es importante» se repite al principio y al final, lo que sugiere que cada nuevo encargo llega con la misma solemnidad y corre el riesgo de acabar igual. El «por favor» del paso 3 suaviza una presión que en realidad es una orden. Los personajes del equipo apenas hablan en los pasos 3 y 4: su cansancio se ve en las caras, no en el diálogo.",
+        "quePiensaLaGente": "En la página oficial la tira tiene 132 reacciones y 7 comentarios. El comentario más votado, de Bill de Haan, añade un «paso 2A»: el jefe de equipo se da cuenta de que es imposible y contrata a alguien para llegar al plazo; cuenta que así consiguió muchos de sus trabajos y que, más a menudo que un cambio de opinión, el final era «resulta que ya no lo necesitábamos». Relata el caso de un compañero que trabajó 25-30 horas en un fin de semana y luego fue reprendido por «desperdiciar» presupuesto cuando el proyecto dejó de hacer falta. Marko cuenta que hizo unas 35 horas extra para demostrar que el plazo no se podía cumplir. Nuno P. Veloso bromea: «Así es como se hace, ¡ni siquiera encuentro el chiste!». Flemming Nørnberg Larsen escribe que es «totalmente acertado y cierto», y LANMind lo llama el síndrome del «monstruo de la semana». La reacción general es de reconocimiento: los lectores lo leen casi como un retrato fiel de su trabajo."
       },
-      "surpriseNote": "Esta es tu recomendación sorpresa de hoy. Si te encaja su estilo absurdo y surrealista, dímelo en el chat y añadimos Buttersafe a tu lista diaria de favoritos (sin quitar nunca la sorpresa de cada mañana).",
-      "tematica": "Fantasía oscura"
+      "resumenCard": "Una guía irónica en cuatro pasos: la dirección acepta un plazo sin consultar al equipo, le comunica al equipo sobrecargado que tiene dos semanas, lo empuja a trabajar el fin de semana y, al final, aparca el proyecto porque ha cambiado de opinión... para empezar otra vez con el mismo «podemos hacerlo en dos semanas»."
     },
     {
       "id": "loading-artist-endgame",
-      "number": 11,
+      "number": 12,
       "series": "Loading Artist",
       "seriesSlug": "loading-artist",
       "title": "Endgame",
@@ -655,7 +710,7 @@
     },
     {
       "id": "three-word-phrase-mid-twenties-crisis",
-      "number": 12,
+      "number": 13,
       "series": "Three Word Phrase",
       "seriesSlug": "three-word-phrase",
       "title": "Mid-Twenties Crisis",
@@ -700,7 +755,7 @@
     },
     {
       "id": "nedroid-linear-nature-of-time",
-      "number": 13,
+      "number": 14,
       "series": "Nedroid",
       "seriesSlug": "nedroid",
       "title": "The Linear Nature of Time",
@@ -757,7 +812,7 @@
     },
     {
       "id": "extra-fabulous-cost-of-living",
-      "number": 14,
+      "number": 15,
       "series": "Extra Fabulous Comics",
       "seriesSlug": "extra-fabulous-comics",
       "title": "The Cost of Living Has Exceeded My Sense of Self-Preservation",
@@ -806,7 +861,7 @@
     },
     {
       "id": "webcomic-name-short-story",
-      "number": 15,
+      "number": 16,
       "series": "Webcomic Name",
       "seriesSlug": "webcomic-name",
       "title": "Short Story",
