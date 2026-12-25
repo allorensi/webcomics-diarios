@@ -125,6 +125,41 @@ body {
 .ribbon-series-false-knees { background: linear-gradient(90deg, #4a6270, #8a7048); }
 .ribbon-series-poorly-drawn-lines { background: linear-gradient(90deg, #6a4a38, #8a6840); }
 .ribbon-series-dinosaur-comics { background: linear-gradient(90deg, #3f6a48, #8a6a38); }
+.ribbon-series-dilbert { background: linear-gradient(90deg, #8a5a28, #c4923a); }
+.ribbon-series-work-chronicles { background: linear-gradient(90deg, #3f5d73, #c4923a); }
+
+.featured-comic-card {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--rule));
+  box-shadow: var(--glow);
+}
+
+.featured-comic-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--glow);
+}
+
+.featured-comic-ribbon {
+  background: linear-gradient(90deg, #8a4e22, #c9843d 55%, #8a5a28);
+}
+
+.featured-comic-pill {
+  background: color-mix(in srgb, #fff8f1 18%, transparent);
+  color: #fff8f1;
+  border-color: color-mix(in srgb, #fff8f1 45%, transparent);
+}
+
+.featured-comic-media {
+  border-top: 1px solid color-mix(in srgb, var(--accent) 35%, var(--rule));
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, var(--rule));
+}
+
+.featured-comic-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #f4efe6;
+}
 
 .amber-pill {
   display: inline-flex;

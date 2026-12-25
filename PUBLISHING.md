@@ -36,7 +36,9 @@ El `slug` debe coincidir con el nombre del archivo:
 
 Las ediciones se ordenan de más reciente a más antigua. Si el mismo día hay una diaria y una especial, la especial aparece primero.
 
-Una edición diaria se presenta en **15 fichas**: 9 favoritos fijos y 6 recomendaciones, en 3 filas de 5. El `summary` debe describir esa composición, no un recuento antiguo de 10 webcomics.
+Una edición diaria se presenta en **15 fichas** en 3 filas de 5, salvo que haya un webcomic con `destacado: true`. En ese caso la portada muestra primero una fila propia a ancho completo y debajo las 15 fichas. El `summary` debe describir esa composición.
+
+La edición `2026-12-25` tiene **16 webcomics**: 1 Dilbert destacado a ancho completo, 10 favoritos fijos (incluido Work Chronicles) y 5 recomendaciones. Debajo de Dilbert quedan 3 filas exactas de 5.
 
 ## 3. Esquema
 
@@ -70,6 +72,8 @@ Una edición diaria se presenta en **15 fichas**: 9 favoritos fijos y 6 recomend
       "originalUrl": "https://xkcd.com/3350/",
       "originalDate": "26 de diciembre de 2026",
       "warning": "Opcional: aviso de contenido",
+      "destacado": false,
+      "resumenCard": "Opcional: resumen breve para la ficha destacada a ancho completo",
       "images": [
         {
           "src": "/comics/2026-12-26/xkcd-3350.png",
@@ -114,13 +118,27 @@ Una edición diaria se presenta en **15 fichas**: 9 favoritos fijos y 6 recomend
 | `kind` | `diaria`, `especial` |
 | `type` | `estreno`, `archivo`, `sorpresa`, `especial` |
 | `tematica` | Etiqueta breve en castellano, por ejemplo `Sátira social`, `Ciencia y humor` o `Filosofía y Navidad` |
-| `seriesSlug` | minúsculas con guiones: `xkcd`, `el-roto`, `existential-comics`, `the-oatmeal`, `oglaf`, `the-perry-bible-fellowship`, `mr-lovenstein`, `hark-a-vagrant`, `war-and-peas`, y el slug de cada serie recomendada |
+| `seriesSlug` | minúsculas con guiones: `xkcd`, `el-roto`, `existential-comics`, `the-oatmeal`, `oglaf`, `the-perry-bible-fellowship`, `mr-lovenstein`, `hark-a-vagrant`, `war-and-peas`, `dilbert`, `work-chronicles`, y el slug de cada serie recomendada |
+| `destacado` | Opcional. `true` coloca el webcomic en una fila propia a ancho completo, encima de la parrilla. |
+| `resumenCard` | Opcional. Texto breve de la ficha destacada. |
 
 Los cinco bloques de `analysis` son obligatorios. Cada línea de `translation.lines` necesita `text`. `tematica` también es obligatorio.
 
 El `id` de cada webcomic debe ser único dentro de su edición y usar minúsculas con guiones, porque también es el slug de la ficha: `/edicion/2026-12-26/xkcd-3350`.
 
-## 4. Ventana de 7 días
+## 4. Parrilla de la portada
+
+Si una edición incluye un webcomic con `destacado: true`, la portada `/` y `/edicion/[slug]` lo muestran primero en una fila propia a ancho completo. El resto de fichas sigue en filas de 5.
+
+La edición `2026-12-25` tiene **16 webcomics**:
+
+1. Fila destacada a ancho completo: Dilbert (`destacado: true`).
+2. Filas 1 y 2 (10 favoritos fijos, 2×5): El Roto, xkcd, Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles.
+3. Fila 3 (5 recomendaciones, 1×5): Loading Artist, Three Word Phrase, Nedroid, Extra Fabulous Comics y Webcomic Name.
+
+Debajo de Dilbert quedan 15 fichas, es decir 3 filas exactas de 5.
+
+## 5. Ventana de 7 días
 
 El kiosco solo muestra las ediciones de los últimos 7 días respecto a la fecha de la edición más reciente (`RETENTION_DAYS = 7`). Al publicar una edición nueva, poda las anteriores:
 
@@ -131,7 +149,7 @@ node scripts/prune-editions.mjs
 
 El script borra los JSON de `content/editions/` y las carpetas `public/comics/<slug>/` cuya fecha quede fuera de esa ventana. Los webcomics que Alex haya guardado en **Favoritos** conservan su propia copia en el navegador (imagen, traducción y análisis) y siguen siendo legibles aunque la edición diaria se haya podado.
 
-## 5. Comprobar y publicar
+## 6. Comprobar y publicar
 
 ```bash
 npm run build

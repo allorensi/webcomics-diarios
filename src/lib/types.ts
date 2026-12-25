@@ -49,6 +49,8 @@ export type Comic = {
   originalUrl: string;
   originalDate?: string;
   warning?: string;
+  destacado?: boolean;
+  resumenCard?: string;
   images: ComicImage[];
   translation: ComicTranslation;
   analysis: ComicAnalysis;
@@ -148,6 +150,12 @@ function parseComic(value: unknown, path: string): Comic {
   assert(isComicType(value.type), `${path}.type no es válido`);
   assert(isString(value.tematica) && value.tematica.length > 0, `${path}.tematica es obligatorio`);
   assert(isString(value.originalUrl), `${path}.originalUrl es obligatorio`);
+  if (value.destacado !== undefined) {
+    assert(typeof value.destacado === "boolean", `${path}.destacado debe ser un booleano`);
+  }
+  if (value.resumenCard !== undefined) {
+    assert(isString(value.resumenCard) && value.resumenCard.length > 0, `${path}.resumenCard debe ser un texto`);
+  }
   assert(Array.isArray(value.images), `${path}.images debe ser un array`);
   assert(isRecord(value.translation), `${path}.translation es obligatorio`);
   assert(Array.isArray(value.translation.lines), `${path}.translation.lines debe ser un array`);
@@ -190,6 +198,8 @@ function parseComic(value: unknown, path: string): Comic {
     originalUrl: value.originalUrl,
     originalDate: isString(value.originalDate) ? value.originalDate : undefined,
     warning: isString(value.warning) ? value.warning : undefined,
+    destacado: value.destacado === true ? true : undefined,
+    resumenCard: isString(value.resumenCard) ? value.resumenCard : undefined,
     images: value.images.map((image, index) => parseImage(image, `${path}.images[${index}]`)),
     translation: {
       intro: isString(translation.intro) ? translation.intro : undefined,

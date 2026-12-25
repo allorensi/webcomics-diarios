@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ComicPreviewCard } from "./comic-preview-card";
+import { FeaturedComicCard } from "./featured-comic-card";
 import { formatEditionDate } from "@/lib/editions";
 import type { Comic, Edition } from "@/lib/types";
 
@@ -22,7 +23,9 @@ export function EditionView({
   previous?: Edition;
   next?: Edition;
 }) {
-  const desktopRows = chunkComics(edition.comics, DESKTOP_ROW_SIZE);
+  const featuredComics = edition.comics.filter((comic) => comic.destacado);
+  const gridComics = edition.comics.filter((comic) => !comic.destacado);
+  const desktopRows = chunkComics(gridComics, DESKTOP_ROW_SIZE);
 
   return (
     <main className="mx-auto max-w-[1440px] space-y-5 px-4 py-5 sm:px-6">
@@ -36,9 +39,22 @@ export function EditionView({
         <p className="max-w-3xl text-base leading-7 text-ink-soft">{edition.summary}</p>
       </section>
 
+      {featuredComics.length > 0 ? (
+        <section aria-label="Webcomic principal" className="space-y-4">
+          {featuredComics.map((comic) => (
+            <FeaturedComicCard
+              key={comic.id}
+              comic={comic}
+              editionSlug={edition.slug}
+              editionDate={edition.date}
+            />
+          ))}
+        </section>
+      ) : null}
+
       <section aria-label="Webcomics de esta edición">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:hidden">
-          {edition.comics.map((comic) => (
+          {gridComics.map((comic) => (
             <ComicPreviewCard
               key={comic.id}
               comic={comic}
