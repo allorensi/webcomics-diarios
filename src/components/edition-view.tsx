@@ -1,7 +1,17 @@
 import Link from "next/link";
 import { ComicPreviewCard } from "./comic-preview-card";
 import { formatEditionDate } from "@/lib/editions";
-import type { Edition } from "@/lib/types";
+import type { Comic, Edition } from "@/lib/types";
+
+const DESKTOP_ROW_SIZE = 5;
+
+function chunkComics(comics: Comic[], size: number): Comic[][] {
+  const rows: Comic[][] = [];
+  for (let index = 0; index < comics.length; index += size) {
+    rows.push(comics.slice(index, index + size));
+  }
+  return rows;
+}
 
 export function EditionView({
   edition,
@@ -12,29 +22,47 @@ export function EditionView({
   previous?: Edition;
   next?: Edition;
 }) {
+  const desktopRows = chunkComics(edition.comics, DESKTOP_ROW_SIZE);
+
   return (
-    <main className="mx-auto max-w-[1440px] space-y-6 px-4 py-6 sm:px-6">
-      <section className="flex flex-col gap-2">
+    <main className="mx-auto max-w-[1440px] space-y-5 px-4 py-5 sm:px-6">
+      <section className="flex flex-col gap-1.5">
         <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-muted">
           {edition.kind === "especial" ? "Edición especial" : "Edición diaria"} · {edition.slug}
         </p>
-        <h1 className="font-display text-4xl leading-tight sm:text-5xl">{edition.title}</h1>
-        <p className="text-muted first-letter:uppercase">{formatEditionDate(edition.date)}</p>
+        <h1 className="font-display text-3xl leading-tight first-letter:uppercase sm:text-4xl">
+          {formatEditionDate(edition.date)}
+        </h1>
         <p className="max-w-3xl text-base leading-7 text-ink-soft">{edition.summary}</p>
       </section>
 
-      <section
-        aria-label="Webcomics de esta edición"
-        className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
-      >
-        {edition.comics.map((comic) => (
-          <ComicPreviewCard
-            key={comic.id}
-            comic={comic}
-            editionSlug={edition.slug}
-            editionDate={edition.date}
-          />
-        ))}
+      <section aria-label="Webcomics de esta edición">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:hidden">
+          {edition.comics.map((comic) => (
+            <ComicPreviewCard
+              key={comic.id}
+              comic={comic}
+              editionSlug={edition.slug}
+              editionDate={edition.date}
+            />
+          ))}
+        </div>
+
+        <div className="hidden lg:flex lg:flex-col lg:gap-4">
+          {desktopRows.map((row, rowIndex) => (
+            <div key={`row-${rowIndex}`} className="comic-edition-row">
+              {row.map((comic) => (
+                <div key={comic.id} className="comic-edition-item">
+                  <ComicPreviewCard
+                    comic={comic}
+                    editionSlug={edition.slug}
+                    editionDate={edition.date}
+                  />
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
       </section>
 
       {edition.favoritesStatus ? (

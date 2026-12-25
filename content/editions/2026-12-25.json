@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "kind": "diaria",
   "title": "Webcomics del día — 25 de diciembre de 2026",
-  "summary": "Edición navideña de 10 webcomics: 2 estrenos (El Roto y xkcd), 7 clásicos de archivo de todos tus favoritos fijos (Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant y War and Peas) y 1 sorpresa de Buttersafe.",
+  "summary": "Edición navideña de 15 webcomics en 3 filas de 5: 9 favoritos fijos (estrenos de El Roto y xkcd, y archivo de Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant y War and Peas) y 6 recomendaciones (Buttersafe, Loading Artist, Three Word Phrase, Nedroid, Extra Fabulous Comics y Webcomic Name).",
   "comics": [
     {
       "id": "el-roto-sin-pestanear",
@@ -591,6 +591,267 @@
       },
       "surpriseNote": "Esta es tu recomendación sorpresa de hoy. Si te encaja su estilo absurdo y surrealista, dímelo en el chat y añadimos Buttersafe a tu lista diaria de favoritos (sin quitar nunca la sorpresa de cada mañana).",
       "tematica": "Fantasía oscura"
+    },
+    {
+      "id": "loading-artist-endgame",
+      "number": 11,
+      "series": "Loading Artist",
+      "seriesSlug": "loading-artist",
+      "title": "Endgame",
+      "titleEs": "Fin de partida",
+      "author": "Gregor Czaykowski",
+      "type": "sorpresa",
+      "tematica": "Cultura digital",
+      "originalUrl": "https://loadingartist.com/comic/endgame/",
+      "originalDate": "19 de abril de 2024",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/loadingartist-endgame.jpg",
+          "alt": "Cómic de Loading Artist en 6 viñetas. 1: «¡El mundo acaba de terminarse. Y no podría estar más contento!». El tipo de camisa azul sonríe ante una explosión nuclear fuera de su búnker. 2: «¿Combustible? De sobra». Admira sus bidones de combustible. 3: «¿Aperitivos? Bien surtido». Abre un refresco junto a estanterías de comida basura. 4: «¿Responsabilidades? Ninguna». Se relaja en un puf con auriculares. 5: «¡Por fin! ¡Empieza la sesión de juego perfecta!». 6: La pantalla dice: «No se ha podido autenticar. Comprueba tu conexión a Internet».",
+          "caption": "Endgame: el búnker, las provisiones y el error de autenticación"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "«El mundo acaba de terminarse». «¡Y no podría estar más contento!»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "«¿Combustible?». «De sobra»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "«¿Aperitivos?». «Bien surtido»."
+          },
+          {
+            "panel": "Viñeta 4",
+            "text": "«¿Responsabilidades?». «Ninguna»."
+          },
+          {
+            "panel": "Viñeta 5",
+            "text": "«¡Por fin! ¡Empieza la sesión de juego perfecta!»."
+          },
+          {
+            "panel": "Viñeta 6",
+            "text": "Pantalla: «ERROR. No se ha podido autenticar. Comprueba tu conexión a Internet e inténtalo de nuevo». Botón: «CERRAR»."
+          }
+        ],
+        "note": "«Stocked» se traduce como «bien surtido», porque el personaje comprueba que tiene las estanterías llenas. «Failed to authenticate» es el mensaje típico de un juego que exige conectarse a un servidor para validar la cuenta.",
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "text": "Cómic de Loading Artist en 6 viñetas. 1: «¡El mundo acaba de terminarse. Y no podría estar más contento!». El tipo de camisa azul sonríe ante una explosión nuclear fuera de su búnker. 2: «¿Combustible? De sobra». Admira sus bidones de combustible. 3: «¿Aperitivos? Bien surtido». Abre un refresco junto a estanterías de comida basura. 4: «¿Responsabilidades? Ninguna». Se relaja en un puf con auriculares. 5: «¡Por fin! ¡Empieza la sesión de juego perfecta!». 6: La pantalla dice: «No se ha podido autenticar. Comprueba tu conexión a Internet»."
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Loading Artist es el webcómic de Gregor Czaykowski, de humor limpio, personajes redondos y giros cotidianos, a menudo con animales o pequeños dramas domésticos. «Endgame» se publicó el 19 de abril de 2024. El autor agradece en la página el título a «stve3000», un espectador de sus directos. No es un estreno de hoy: se trae como recomendación porque cruza el apocalipsis con una molestia muy actual, la autenticación en línea.",
+        "miVision": "La tira monta una fantasía de supervivencia y la desmonta con un cuadro de diálogo. El personaje ha previsto el fin del mundo: generador, bidones, estanterías llenas y un búnker. Lo que no ha previsto es que su ocio dependa de un servidor que, precisamente, ya no existe. El chiste es de ritmo: cinco viñetas de preparación feliz y una sexta que lo tira todo por tierra.",
+        "loQueIntentaPlasmar": "Czaykowski se ríe de la ilusión de autonomía. Tenerlo todo preparado no sirve si el juego no es tuyo del todo y necesita «comprobar tu conexión a Internet». El apocalipsis funciona como lupa: cuando desaparece la infraestructura, se ve que muchas cosas que creíamos poseer eran en realidad un permiso.",
+        "entreLineas": "Hay un eco de «Time Enough at Last», el episodio de The Twilight Zone en el que un superviviente por fin tiene tiempo para leer y se le rompen las gafas. Aquí el objeto del deseo no se rompe: simplemente pide iniciar sesión. También se lee una crítica suave a los juegos siempre conectados y a la propiedad digital condicionada.",
+        "quePiensaLaGente": "Reddit bloqueó la consulta (respuesta 403), así que no pude leer el hilo oficial de comentarios de r/loadingartist enlazado desde la página del cómic. En Lemmy, una republicación de «Endgame» en la comunidad Comic Strips sí tiene conversación: el comentario más votado dice «Piracy always wins» («la piratería siempre gana»); otros recomiendan GOG y los instaladores sin DRM, o advierten de que conviene probar el equipo sin conexión antes de dar el plan por terminado. Un lector lo compara con ese episodio de The Twilight Zone y con su parodia en Futurama, «The Scary Door». Otro bromea con que, con el generador dentro del búnker, morirá antes por monóxido de carbono."
+      },
+      "surpriseNote": "Recomendación sorpresa de hoy. Loading Artist no forma parte de tus favoritos fijos: se trae por el cruce entre apocalipsis y autenticación en línea."
+    },
+    {
+      "id": "three-word-phrase-mid-twenties-crisis",
+      "number": 12,
+      "series": "Three Word Phrase",
+      "seriesSlug": "three-word-phrase",
+      "title": "Mid-Twenties Crisis",
+      "titleEs": "Crisis de los veintitantos",
+      "author": "Ryan Pequin",
+      "type": "sorpresa",
+      "tematica": "Existencialismo",
+      "originalUrl": "https://threewordphrase.com/sign.htm",
+      "originalDate": "14 de abril de 2012",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/threewordphrase-mid-twenties-crisis.gif",
+          "alt": "Tira de Three Word Phrase en tres viñetas: un chico de rodillas pide a Dios una señal de que la vida merece la pena; el cielo responde con un trueno y, entre las nubes, aparece un cerdo con alas y aureola.",
+          "caption": "Mid-Twenties Crisis: la plegaria, el trueno y el cerdo volador entre las nubes"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "«Dios, si estás ahí arriba… por favor… dame una señal de que la vida merece la pena»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "Onomatopeya del trueno: «BRRRUMBLE»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "Sin diálogo. Entre las nubes aparece un cerdo con alas y aureola, rodeado de rayos de luz, mientras el chico lo mira desde abajo."
+          }
+        ],
+        "note": "En el archivo oficial la tira figura como «225. Mid-Twenties Crisis»; el RSS la titula solo «Sign». «RMBLLE» es la onomatopeya de un trueno lejano, traducida como «BRRRUMBLE»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Three Word Phrase es el webcómic de Ryan Pequin, dibujante y guionista que después trabajó en Regular Show. Empezó en noviembre de 2010 y se hizo conocido por un humor irónico, surrealista y a veces oscuro. Esta tira es la número 225, publicada el 14 de abril de 2012. El nombre de la serie es, según el propio Pequin, una broma sobre los webcómics cuyo título es una expresión de tres palabras.",
+        "miVision": "La petición es solemne y la respuesta es ridícula, y justo por eso funciona. El chico pide una prueba trascendente; lo que recibe es un cerdo volador con aureola, una imagen tan absurda que no puede leerse como doctrina. La gracia está en no explicar nada: la tercera viñeta no tiene bocadillo, solo la cara de quien no sabe si eso cuenta como respuesta.",
+        "loQueIntentaPlasmar": "Pequin juega con la crisis de sentido de los veintitantos, cuando uno pide al universo una justificación y el universo, si contesta, lo hace en un idioma que no se puede tomar en serio. La señal existe, pero es tan disparatada que obliga a decidir si el sentido de la vida puede venir en forma de chiste.",
+        "entreLineas": "«When pigs fly» es la expresión inglesa para «cuando las ranas críen pelo»: algo imposible. Que la señal sea precisamente un cerdo volador puede leerse como un milagro y como una burla a la vez. El título «Mid-Twenties Crisis» sitúa la escena en esa edad en la que la pregunta por el sentido suele aparecer sin ceremonia.",
+        "quePiensaLaGente": "No encontré comentarios públicos concretos sobre esta tira: Reddit devolvió 403 y las búsquedas no mostraron hilos dedicados a ella. Sobre la serie en general, El Santo escribió en The Webcomic Overlook (2011) que Three Word Phrase ocupa «el punto justo entre el profesionalismo zen de PBF y el ello desatado de los cómics de KC Green», y le dio 5 estrellas. Know Your Meme recoge que Paste Magazine la incluyó entre los diez mejores webcómics de 2011."
+      },
+      "surpriseNote": "Recomendación sorpresa de hoy. Three Word Phrase no forma parte de tus favoritos fijos: se trae por el gag existencial del cerdo volador."
+    },
+    {
+      "id": "nedroid-linear-nature-of-time",
+      "number": 13,
+      "series": "Nedroid",
+      "seriesSlug": "nedroid",
+      "title": "The Linear Nature of Time",
+      "titleEs": "La naturaleza lineal del tiempo",
+      "author": "Anthony Clark",
+      "type": "sorpresa",
+      "tematica": "Filosofía del tiempo",
+      "originalUrl": "https://nedroid.com/?14",
+      "originalDate": "17 de junio de 2006",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/nedroid-linear-nature-of-time.jpg",
+          "alt": "Tira de Nedroid en seis viñetas: un personaje odia la naturaleza lineal del tiempo, otro sugiere que quizá sea un toro, y tras una prueba con un plátano el primero vuelve a quejarse de que el tiempo es lineal.",
+          "caption": "The Linear Nature of Time: la queja, la hipótesis del toro y la prueba del plátano"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "«¡Odio la naturaleza lineal del tiempo!»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "«¿Qué te hace pensar que el tiempo es lineal? Quizá se parece más a un toro»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "«¡Es la cosa más estúpida que he oído nunca! Si el tiempo fuera toroidal, ¿no se repetirían las cosas una y otra vez?»."
+          },
+          {
+            "panel": "Viñeta 4",
+            "text": "«Esta mañana me comí un plátano. Luego vomité. Luego escribí que había hecho esas dos cosas»."
+          },
+          {
+            "panel": "Viñeta 5",
+            "text": "«Cuando las uní, estaban en una línea. ¡Esto demuestra que el tiempo es lineal!»."
+          },
+          {
+            "panel": "Viñeta 6",
+            "text": "«¡Odio la naturaleza lineal del tiempo!»."
+          }
+        ],
+        "note": "«Torus» es el toro geométrico, la forma de rosquilla. «Toroidal» se mantiene como «toroidal». La página no incluye texto alternativo: el atributo title de la imagen está vacío."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Nedroid Picture Diary es el webcómic de Anthony Clark, poblado por criaturas como Beartato y Reginald y famoso por un humor absurdo, tierno y a veces filosófico sin ponerse solemne. Esta es la tira número 14, del 17 de junio de 2006. Se recomienda porque convierte una discusión sobre la forma del tiempo en una prueba doméstica completamente tramposa.",
+        "miVision": "El primer personaje odia que el tiempo sea lineal. El segundo abre una puerta especulativa: quizá sea un toro, una forma cerrada. El primero rechaza la idea con un argumento razonable —si el tiempo fuera toroidal, las cosas se repetirían— y luego «demuestra» la linealidad uniendo con una línea dos sucesos que él mismo ha escrito. La última viñeta repite la queja inicial, como si la demostración no hubiera servido de consuelo.",
+        "loQueIntentaPlasmar": "Clark se ríe de cómo usamos argumentos con pinta de ciencia para cerrar preguntas que en realidad nos molestan por otro motivo. El personaje no quería saber si el tiempo es lineal: quería quejarse. La prueba del plátano es una parodia de la demostración: conecta puntos y llama a eso una prueba.",
+        "entreLineas": "La hipótesis del tiempo toroidal no es solo un disparate: en cosmología y en filosofía del tiempo se ha especulado con modelos cíclicos. El cómic no entra ahí; usa la palabra grande para que la caída sea más tonta. Y la repetición de la primera y la última viñeta hace que la propia tira sea un pequeño bucle, justo lo que el personaje niega.",
+        "quePiensaLaGente": "No encontré comentarios públicos concretos sobre esta tira. Como contexto de la serie, Caleb Goellner escribió en ComicsAlliance (26 de noviembre de 2009) que hay «un millón de razones» para querer Nedroid y destacó sobre todo la caracterización de sus personajes. Esa opinión es sobre el webcómic en general, no sobre «The Linear Nature of Time»."
+      },
+      "surpriseNote": "Recomendación sorpresa de hoy. Nedroid no forma parte de tus favoritos fijos: se trae por la falsa demostración de que el tiempo es lineal."
+    },
+    {
+      "id": "extra-fabulous-cost-of-living",
+      "number": 14,
+      "series": "Extra Fabulous Comics",
+      "seriesSlug": "extra-fabulous-comics",
+      "title": "The Cost of Living Has Exceeded My Sense of Self-Preservation",
+      "titleEs": "El coste de la vida ha superado mi instinto de supervivencia",
+      "author": "Zach M. Stafford",
+      "type": "sorpresa",
+      "tematica": "Sátira social",
+      "originalUrl": "https://www.extrafabulouscomics.com/75367",
+      "originalDate": "3 de febrero de 2022 (fecha de creación del archivo de imagen; la web oficial muestra el 4 de septiembre de 2025, fecha de republicación)",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/extrafabulous-cost-of-living.png",
+          "alt": "Tira de Extra Fabulous Comics: un personaje anuncia que el coste de la vida ha superado su instinto de supervivencia y luego aparece sentado en el supermercado comiendo patatas sin pagar, mientras el dependiente pregunta qué hace.",
+          "caption": "El coste de la vida, el pasillo de las patatas y la revolución que se queda en un «genial»"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "«¡El coste de la vida ha superado mi instinto de supervivencia!»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "Dependiente: «¡Eh, oye! ¿Qué estás haciendo?». Personaje sentado: «Ñam ñam». En las bolsas se lee «CHUPS»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "«Revolución…». «Ñam ñam»."
+          },
+          {
+            "panel": "Viñeta 4",
+            "text": "«Genial…». «Ñam ñam»."
+          }
+        ],
+        "note": "«Self-preservation» se traduce como «instinto de supervivencia». «Munch munch» es «ñam ñam». «Chups» se deja como está: es el nombre de marca inventado de las bolsas. La página oficial titula la entrada con el número «75367», así que el título usado aquí es la frase de la primera viñeta. La firma dice «pervis Zach M. Stafford»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Extra Fabulous Comics es el webcómic de Zach M. Stafford, en marcha desde 2011, de trazo grueso, colores planos y humor negro muy cotidiano. El autor ha contado que la depresión es uno de sus temas más recurrentes y que casi todos sus cómics salen de usar el humor para lidiar con el dolor. Esta tira está en la web oficial como entrada «75367». El archivo de imagen conserva como fecha de creación el 3 de febrero de 2022; la página la muestra con fecha 4 de septiembre de 2025, que coincide con la de otras entradas del mismo sitio y parece una republicación.",
+        "miVision": "La primera viñeta suena a manifiesto. La segunda baja el tono de golpe: no hay barricada, hay un señor sentado en el suelo del supermercado abriendo bolsas de patatas mientras el dependiente le pregunta qué hace. Él murmura «revolución» con la boca llena, y el dependiente, en vez de echarlo, contesta «genial» con cara de circunstancias. La protesta se queda en un picoteo.",
+        "loQueIntentaPlasmar": "Stafford retrata una rebeldía mínima ante un problema grande. Cuando vivir se vuelve demasiado caro, la respuesta épica que uno se imagina se reduce a un gesto pequeño, casi infantil, y ni siquiera molesta demasiado a quien representa el orden del pasillo.",
+        "entreLineas": "«El coste de la vida ha superado mi instinto de supervivencia» invierte la lógica de cuidarse: si vivir cuesta más de lo que uno puede sostener, hasta la prudencia deja de tener sentido. Que la «revolución» sea comer patatas sin pagar es una sátira de la impotencia, no una celebración del hurto. El dependiente no se indigna; su «genial» suena a cansancio compartido.",
+        "quePiensaLaGente": "No encontré comentarios públicos concretos sobre esta tira. En recopilaciones de la serie, Bored Comics (noviembre de 2026) describe Extra Fabulous como tiras cortas que empiezan normales y dan un giro brusco, con chistes que salen de «lo que duele, como los malos trabajos, los dramas familiares y estar sin blanca». Esa valoración es de la serie, no de este cómic en particular."
+      },
+      "surpriseNote": "Recomendación sorpresa de hoy. Extra Fabulous Comics no forma parte de tus favoritos fijos: se trae por la sátira mínima del coste de la vida."
+    },
+    {
+      "id": "webcomic-name-short-story",
+      "number": 15,
+      "series": "Webcomic Name",
+      "seriesSlug": "webcomic-name",
+      "title": "Short Story",
+      "titleEs": "Relato corto",
+      "author": "Alex Norris",
+      "type": "sorpresa",
+      "tematica": "Humor negro",
+      "originalUrl": "https://webcomicname.com/post/809717091286597632",
+      "originalDate": "27 de febrero de 2026",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/webcomicname-short-story.png",
+          "alt": "Tira de Webcomic Name: un cartel dice «Se venden: zapatos de bebé, nunca usados»; un personaje se pone triste y luego descubre que el bebé tiene los pies gigantes. Remate: «Oh, no».",
+          "caption": "Short Story: el cartel de los zapatos de bebé y el giro de los pies gigantes"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "text": "«Relato corto»."
+          },
+          {
+            "panel": "Viñeta 1",
+            "text": "Cartel: «SE VENDEN: ZAPATOS DE BEBÉ NUNCA USADOS»."
+          },
+          {
+            "panel": "Viñeta 2",
+            "text": "«Qué triste»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "text": "«Compramos estos zapatos, pero nuestro bebé tiene los pies gigantes». «Oh, no»."
+          }
+        ],
+        "note": "El cartel reproduce el microrrelato atribuido a Hemingway: «For sale: baby shoes, never worn». Se traduce con la fórmula habitual en castellano, «Se venden: zapatos de bebé, nunca usados». «Oh no» se deja casi igual, como «oh, no», porque es el remate fijo de la serie."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Webcomic Name es la serie de Alex Norris, dibujante galés. Empezó en 2016 y parodia el humor de los webcómics de tres viñetas: planteamiento, complicación y el remate «oh no», pase lo que pase. El propio sitio se describe como «the same joke every time» («el mismo chiste cada vez»). «Short Story» se publicó el 27 de febrero de 2026.",
+        "miVision": "La tira cuenta con que el lector conozca el microrrelato de los zapatos de bebé y complete solo la historia triste. El personaje rosa también la completa, y se pone triste. La tercera viñeta desmonta esa lectura: los zapatos no se venden por una pérdida, sino porque al bebé no le caben, y enseña unos pies enormes. El «oh no» llega cuando la tragedia ya se ha convertido en un problema de talla.",
+        "loQueIntentaPlasmar": "Norris se ríe de nuestra costumbre de leer tragedia donde hay un hueco. El formato mínimo de la serie, que suele acabar en decepción, encaja con un texto famoso precisamente por lo que no dice. Aquí lo que no decía era una explicación ridícula.",
+        "entreLineas": "El título «Short Story» señala el género: un relato brevísimo. La gracia depende de la expectativa cultural del anuncio, así que quien no lo conozca verá solo un malentendido sobre unos zapatos. El bebé de pies gigantes, dibujado como dos piernas largas con piececitos, remata el chiste sin necesidad de más texto.",
+        "quePiensaLaGente": "En la página de Tumblr, esta tira suma 3.561 notas. Las que se ven son sobre todo «liked this» y «reblogged this»; en el listado consultado no aparecen comentarios escritos sobre el chiste, así que no puedo atribuir opiniones concretas a los lectores. Sobre la serie, The Beat destacó su «cualidad deconstructiva» frente a los cómics de ansiedad personal, y Broken Frontier la llamó un fenómeno de los cómics en línea que a veces puede ser profundo al yuxtaponer alegría y decepción."
+      },
+      "surpriseNote": "Recomendación sorpresa de hoy. Webcomic Name no forma parte de tus favoritos fijos: se trae por el giro del microrrelato de los zapatos de bebé."
     }
   ]
 }

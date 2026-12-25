@@ -116,6 +116,11 @@ body {
 .ribbon-series-hark-a-vagrant { background: linear-gradient(90deg, #5a3d6e, #8a5a48); }
 .ribbon-series-war-and-peas { background: linear-gradient(90deg, #3f6a52, #7a5a38); }
 .ribbon-series-buttersafe { background: linear-gradient(90deg, #6d3d62, #7a3040); }
+.ribbon-series-loading-artist { background: linear-gradient(90deg, #3f5d73, #7a6840); }
+.ribbon-series-three-word-phrase { background: linear-gradient(90deg, #6a3d62, #8d5a4a); }
+.ribbon-series-nedroid { background: linear-gradient(90deg, #4f6a3c, #8a7040); }
+.ribbon-series-extra-fabulous-comics { background: linear-gradient(90deg, #8a4a32, #b8734a); }
+.ribbon-series-webcomic-name { background: linear-gradient(90deg, #5a3d6e, #8a5a48); }
 .ribbon-series-smbc { background: linear-gradient(90deg, #3d5a6e, #7a6840); }
 .ribbon-series-false-knees { background: linear-gradient(90deg, #4a6270, #8a7048); }
 .ribbon-series-poorly-drawn-lines { background: linear-gradient(90deg, #6a4a38, #8a6840); }
@@ -154,4 +159,71 @@ body {
 
 .dotted-rule {
   border-top: 1px dotted color-mix(in srgb, var(--rule) 80%, var(--muted));
+}
+
+.comic-preview-title {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+@media (min-width: 1024px) {
+  .comic-edition-row {
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+    overflow: hidden;
+  }
+
+  .comic-edition-item {
+    flex: 1 1 0%;
+    min-width: 0;
+  }
+
+  .comic-edition-item .comic-preview-image {
+    aspect-ratio: auto;
+    height: 11.25rem;
+  }
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .comic-edition-item {
+    transition: flex-grow 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .comic-edition-row:has(.comic-edition-item:hover) .comic-edition-item {
+    flex-grow: 0.87;
+  }
+
+  .comic-edition-row:has(.comic-edition-item:hover) .comic-edition-item:hover {
+    flex-grow: 2;
+  }
+
+  .comic-edition-item:hover .comic-preview-card {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    box-shadow: var(--glow);
+  }
+
+  .comic-edition-item:hover .comic-preview-teaser {
+    -webkit-line-clamp: 4;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .comic-edition-item {
+    flex: 1 1 0%;
+    transition: none;
+  }
+
+  .comic-edition-row:has(.comic-edition-item:hover) .comic-edition-item,
+  .comic-edition-row .comic-edition-item:hover {
+    flex-grow: 1;
+  }
+
+  .comic-edition-item .comic-preview-card:hover,
+  .comic-preview-card:hover {
+    transform: none;
+  }
 }

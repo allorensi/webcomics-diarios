@@ -36,6 +36,8 @@ El `slug` debe coincidir con el nombre del archivo:
 
 Las ediciones se ordenan de más reciente a más antigua. Si el mismo día hay una diaria y una especial, la especial aparece primero.
 
+Una edición diaria se presenta en **15 fichas**: 9 favoritos fijos y 6 recomendaciones, en 3 filas de 5. El `summary` debe describir esa composición, no un recuento antiguo de 10 webcomics.
+
 ## 3. Esquema
 
 ```json
@@ -112,7 +114,7 @@ Las ediciones se ordenan de más reciente a más antigua. Si el mismo día hay u
 | `kind` | `diaria`, `especial` |
 | `type` | `estreno`, `archivo`, `sorpresa`, `especial` |
 | `tematica` | Etiqueta breve en castellano, por ejemplo `Sátira social`, `Ciencia y humor` o `Filosofía y Navidad` |
-| `seriesSlug` | minúsculas con guiones: `xkcd`, `el-roto`, `existential-comics`, `the-oatmeal`, `oglaf`, `the-perry-bible-fellowship`, `mr-lovenstein`, `hark-a-vagrant`, `war-and-peas` |
+| `seriesSlug` | minúsculas con guiones: `xkcd`, `el-roto`, `existential-comics`, `the-oatmeal`, `oglaf`, `the-perry-bible-fellowship`, `mr-lovenstein`, `hark-a-vagrant`, `war-and-peas`, y el slug de cada serie recomendada |
 
 Los cinco bloques de `analysis` son obligatorios. Cada línea de `translation.lines` necesita `text`. `tematica` también es obligatorio.
 
