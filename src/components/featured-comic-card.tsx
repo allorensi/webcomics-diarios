@@ -19,7 +19,7 @@ export function FeaturedComicCard({
 
   return (
     <article className="featured-comic-card editorial-card overflow-hidden">
-      <div className="featured-comic-ribbon ribbon flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.16em]">
+      <div className="featured-comic-ribbon ribbon flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] sm:px-4">
         <span className="min-w-0 truncate" title={comic.series}>
           {comic.series}
         </span>
@@ -28,38 +28,48 @@ export function FeaturedComicCard({
         </span>
       </div>
 
-      <Link href={target} className="featured-comic-media block bg-[#f4efe6]">
-        {image ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={image.src}
-            alt={image.alt}
-            className="featured-comic-image mx-auto h-auto w-full object-contain"
-          />
-        ) : (
-          <div className="flex min-h-48 items-center justify-center px-4 py-10 text-center text-sm text-muted">
-            Ver la tira en su web original
-          </div>
-        )}
-      </Link>
-
-      <div className="flex min-w-0 flex-col gap-3 p-4 sm:p-5">
-        <ComicTags type={comic.type} tematica={comic.tematica} />
-        <Link href={target} className="block min-w-0">
-          <h2 className="font-display text-2xl leading-tight text-ink sm:text-3xl">{comic.title}</h2>
-          {comic.titleEs ? <p className="mt-1 text-base text-ink-soft">{comic.titleEs}</p> : null}
+      <div className="featured-comic-body flex min-w-0 flex-col lg:flex-row lg:items-stretch">
+        <Link
+          href={target}
+          className="featured-comic-media flex min-w-0 items-center justify-center lg:w-[60%]"
+        >
+          {image ? (
+            <span className="featured-comic-frame">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={image.src}
+                alt={image.alt}
+                className="featured-comic-image"
+              />
+            </span>
+          ) : (
+            <div className="flex min-h-28 w-full items-center justify-center px-4 py-6 text-center text-sm text-muted">
+              Ver la tira en su web original
+            </div>
+          )}
         </Link>
-        <p className="max-w-4xl text-sm leading-7 text-ink-soft sm:text-base">{description}</p>
-        <div className="dotted-rule flex min-w-0 flex-wrap items-center justify-between gap-3 pt-3 text-sm">
-          <span className="min-w-0 truncate text-muted">{comic.author}</span>
-          <div className="flex shrink-0 items-center gap-2">
-            <FavoriteButton comic={comic} editionSlug={editionSlug} editionDate={editionDate} />
-            <Link
-              href={target}
-              className="rounded-full bg-accent px-3 py-1.5 font-semibold text-[#1a120c] hover:bg-accent-2"
-            >
-              Leer ficha ↗
-            </Link>
+
+        <div className="featured-comic-copy flex min-w-0 flex-col gap-2 p-3 sm:gap-2.5 sm:p-3.5 lg:w-[40%] lg:justify-center lg:gap-2 lg:px-4 lg:py-3">
+          <ComicTags type={comic.type} tematica={comic.tematica} />
+          <Link href={target} className="block min-w-0">
+            <h2 className="font-display text-[1.35rem] leading-tight text-ink sm:text-2xl lg:text-[1.4rem]">
+              {comic.title}
+            </h2>
+          </Link>
+          <p className="featured-comic-teaser line-clamp-3 text-sm leading-6 text-ink-soft">
+            {description}
+          </p>
+          <div className="dotted-rule mt-auto flex min-w-0 flex-wrap items-center justify-between gap-2 pt-2 text-sm lg:mt-1">
+            <span className="min-w-0 truncate text-muted">{comic.author}</span>
+            <div className="flex shrink-0 items-center gap-2">
+              <FavoriteButton comic={comic} editionSlug={editionSlug} editionDate={editionDate} />
+              <Link
+                href={target}
+                className="rounded-full bg-accent px-3 py-1.5 font-semibold text-[#1a120c] hover:bg-accent-2"
+              >
+                Leer ficha ↗
+              </Link>
+            </div>
           </div>
         </div>
       </div>

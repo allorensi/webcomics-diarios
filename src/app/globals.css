@@ -146,19 +146,54 @@ body {
   background: color-mix(in srgb, #fff8f1 18%, transparent);
   color: #fff8f1;
   border-color: color-mix(in srgb, #fff8f1 45%, transparent);
+  padding: 0.12rem 0.55rem;
+  font-size: 0.68rem;
 }
 
 .featured-comic-media {
   border-top: 1px solid color-mix(in srgb, var(--accent) 35%, var(--rule));
-  border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, var(--rule));
+  background: #f4efe6;
+  padding: 0.65rem 0.7rem;
+}
+
+.featured-comic-frame {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, #c4b5a4 70%, var(--rule));
+  border-radius: 12px;
+  background: #f7f1e8;
 }
 
 .featured-comic-image {
   display: block;
   width: 100%;
   height: auto;
+  max-height: 200px;
   object-fit: contain;
   background: #f4efe6;
+}
+
+.featured-comic-teaser {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+@media (min-width: 1024px) {
+  .featured-comic-media {
+    border-right: 1px solid color-mix(in srgb, var(--accent) 35%, var(--rule));
+    padding: 0.7rem 0.85rem;
+  }
+
+  .featured-comic-image {
+    width: auto;
+    max-width: 100%;
+    max-height: 210px;
+  }
 }
 
 .edition-breakdown {
