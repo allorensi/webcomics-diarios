@@ -1,0 +1,187 @@
+{
+  "slug": "2026-12-25",
+  "date": "2026-12-25",
+  "kind": "diaria",
+  "title": "Webcomics del día — 25 de diciembre de 2026",
+  "summary": "Selección navideña para Alex: estreno de hoy de El Roto, tres clásicos de archivo de The Oatmeal, The Perry Bible Fellowship y Oglaf, y un descubrimiento sorpresa de Buttersafe.",
+  "comics": [
+    {
+      "id": "el-roto-sin-pestanear",
+      "number": 1,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Sin pestañear",
+      "author": "Andrés Rábago",
+      "type": "estreno",
+      "originalUrl": "https://elpais.com/opinion/2026-12-25/el-roto-sin-pestanear.html",
+      "originalDate": "25 de diciembre de 2026 (edición 25 y 26 dic)",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/el-roto-sin-pestanear.webp",
+          "alt": "Viñeta de El Roto: un vigilante con libreta frente a los lineales y la frutería de un supermercado diciendo que vigila que no suban los precios, pero lo hacen cuando parpadea.",
+          "caption": "El Roto — Sin pestañear (El País, 25 y 26 de diciembre de 2026)."
+        }
+      ],
+      "translation": {
+        "intro": "El original ya está en castellano. En la espalda de la camiseta del hombre con portapapeles se adivina, casi borrada, la palabra «VIGILANTE».",
+        "lines": [
+          { "panel": "Texto de la viñeta", "text": "«VIGILO QUE NO SUBAN LOS PRECIOS, PERO LO HACEN CUANDO PARPADEO»" },
+          { "panel": "Camiseta", "text": "«VIGILANTE» (casi borrada)." },
+          { "panel": "Firma", "text": "«EL ROTO»." }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto (Andrés Rábago) en El País. Estreno de hoy: viñeta del 25 y 26 de diciembre de 2026.",
+        "miVision": "En pleno día de Navidad —cuando el golpe de la cesta de la compra se nota más que nunca—, Andrés Rábago dispara con su precisión habitual contra la inflación cotidiana y la impotencia de los controles sobre los precios. El personaje, de espaldas y con su pequeña libreta frente a los estantes y la frutería, representa a la vez a los organismos supervisores y al consumidor corriente que apunta lo que valía ayer la fruta para comprobar, resignado, que hoy ya cuesta más.",
+        "loQueIntentaPlasmar": "La inflación cotidiana y la impotencia de los controles sobre los precios, condensadas en una sola frase y un gesto de vigilancia que no llega a tiempo.",
+        "entreLineas": "Fíjate en dos detalles magistrales. Primero, la palabra «VIGILANTE» en la camiseta está dibujada tan tenue que casi se desvanece, como si la propia función de vigilancia fuera espectral o decorativa. Segundo, el «parpadeo»: no solo sugiere la velocidad invisible con la que suben los precios, sino también la idea de «hacer la vista gorda» o mirar hacia otro lado justo en el instante decisivo.",
+        "quePiensaLaGente": "Las viñetas económicas de El Roto suelen circular muchísimo en redes españolas porque condensan en una sola frase la sensación colectiva de indefensión frente al coste de la vida, sin caer en el panfleto partidista y apuntando directamente al absurdo del sistema."
+      }
+    },
+    {
+      "id": "oatmeal-brain-job",
+      "number": 2,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "Your brain's job",
+      "titleEs": "El trabajo de tu cerebro",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "originalUrl": "https://theoatmeal.com/comics/brain_job",
+      "originalDate": "Archivo · Matthew Inman",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/oatmeal-brain-job.png",
+          "alt": "Cómic de tres viñetas de The Oatmeal sobre lo que crees que hace tu cerebro (hacerte feliz), lo que realmente hace (protegerte con espada y escudo de amenazas reales e imaginarias) y cómo acaba en la cama de noche.",
+          "caption": "The Oatmeal — Your brain's job."
+        }
+      ],
+      "translation": {
+        "lines": [
+          { "panel": "Viñeta 1", "speaker": "Personaje", "original": "What you THINK your brain is supposed to do / Hi friend. Your job is to make me happy.", "text": "Lo que TÚ CREES que se supone que debe hacer tu cerebro. «Hola, amigo. Tu trabajo es hacerme feliz.»" },
+          { "panel": "Viñeta 2", "speaker": "Cerebro", "original": "What your brain ACTUALLY does / Nah, my job is to protect you from real and imaginary threats.", "text": "Lo que tu cerebro hace EN REALIDAD. «Qué va, mi trabajo es protegerte de amenazas reales e imaginarias.»" },
+          { "panel": "Viñeta 3", "speaker": "Personaje / Cerebro", "original": "How this all ends up / I'm home. It's time to sleep. I'm totally safe. / Okay, but what if...", "text": "Cómo acaba todo esto. «Estoy en casa. Es hora de dormir. Estoy totalmente a salvo.» · «Vale, pero ¿y si...»" }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal, de Matthew Inman. Entrega de archivo.",
+        "miVision": "Matthew Inman condensa en tres paneles una verdad fundamental de la psicología evolutiva: nuestro cerebro no evolucionó para hacernos felices, sino para mantenernos vivos. Su software de fábrica está calibrado para detectar peligros —el famoso sesgo de negatividad— y, en ausencia de depredadores reales en la sabana, mantiene la guardia alta inventándose catástrofes hipotéticas.",
+        "loQueIntentaPlasmar": "El desajuste entre lo que creemos que debe hacer el cerebro (hacernos felices) y lo que realmente hace (protegernos, incluso de amenazas imaginarias).",
+        "entreLineas": "Hay una ternura escondida en el dibujo del cerebro con espada y escudo: no te sabotea el sueño por maldad, sino por exceso de celo profesional. La comedia nace del desajuste entre un cuerpo que vive en el siglo XXI bajo un edredón seguro y un órgano que sigue patrullando una cueva prehistórica. El corte abrupto de «Vale, pero ¿y si...» deja al lector completar la frase con su propia obsesión nocturna.",
+        "quePiensaLaGente": "Es una de las tiras más compartidas de la etapa reciente de The Oatmeal; muchísimos lectores (e incluso psicólogos en redes) la usan para explicar la ansiedad nocturna sin solemnidad, porque al ver al cerebro como un guardaespaldas hiperactivo resulta mucho más fácil reírse de esos pensamientos intrusivos."
+      }
+    },
+    {
+      "id": "pbf-skub",
+      "number": 3,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Skub",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "originalUrl": "https://pbfcomics.com/comics/skub/",
+      "originalDate": "Febrero de 2004",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/pbf-skub.png",
+          "alt": "Cómic de cuatro viñetas de The Perry Bible Fellowship: dos hombres con camisetas amarillas de PRO SKUB y ANTI SKUB se lían a puñetazos, tienen que separarlos, y la última viñeta muestra un simple tarro rosa abierto con la etiqueta SKUB.",
+          "caption": "The Perry Bible Fellowship — Skub (2004)."
+        }
+      ],
+      "translation": {
+        "intro": "La tira no tiene diálogo hablado; el texto está en las camisetas y en la etiqueta del tarro.",
+        "lines": [
+          { "panel": "Viñeta 1", "text": "Dos desconocidos cara a cara (sin diálogo). Camiseta izquierda: «PRO SKUB» (A FAVOR DEL SKUB). Camiseta derecha: «ANTI SKUB» (EN CONTRA DEL SKUB)." },
+          { "panel": "Viñeta 2", "text": "Sin mediar palabra, el de «PRO SKUB» le suelta un puñetazo directo a la cara al de «ANTI SKUB»." },
+          { "panel": "Viñeta 3", "text": "Varios transeúntes tienen que sujetarlos por la fuerza mientras ambos siguen forcejeando furiosos." },
+          { "panel": "Viñeta 4", "text": "Un anodino tarro rosa abierto sobre una mesa con la etiqueta «SKUB» y una pasta indefinible en su interior." }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship, de Nicholas Gurewitch. Archivo. ¡Bienvenido a tu lista diaria!",
+        "miVision": "Ahora que has incorporado The Perry Bible Fellowship a tus favoritos diarios, era obligatorio empezar su archivo por Skub, posiblemente la tira más famosa de toda la historia del cómic. Sin una sola palabra de diálogo, Nicholas Gurewitch disecciona el tribalismo humano y la polarización performativa: dos personas dispuestas a partirse la cara por un objeto completamente banal, opaco y absurdo.",
+        "loQueIntentaPlasmar": "El tribalismo y la polarización: el objeto de disputa importa menos que la adrenalina de pertenecer a un bando.",
+        "entreLineas": "Fíjate en que ambos llevan exactamente la misma camiseta amarilla y el mismo rostro en blanco: no hay diferencia real entre los dos bandos salvo la etiqueta que eligieron ponerse en el pecho. El verdadero golpe satírico está en que nunca se nos explica qué es el «skub», porque en las guerras culturales y de identidad lo de menos es el objeto de disputa; lo que importa es la adrenalina de pertenecer a un bando y odiar al otro.",
+        "quePiensaLaGente": "Skub trascendió el webcomic y entró directamente en el vocabulario de Internet. Desde hace más de veinte años, en foros, Reddit y redes sociales se usa «skub» como término técnico humorístico para describir cualquier tema trivial que genera bandos irreconciliables (piña en la pizza, tabs contra espacios, o cualquier polémica artificial del día en X)."
+      }
+    },
+    {
+      "id": "oglaf-sithrak",
+      "number": 4,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Even now Sithrak oils the spit",
+      "titleEs": "Incluso ahora Sithrak engrasa el espetón",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "originalUrl": "https://www.oglaf.com/sithrak/",
+      "originalDate": "Archivo · Trudy Cooper y Doug Bayne",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/oglaf-sithrak.webp",
+          "alt": "Cómic de ocho viñetas de Oglaf: dos misioneros sonrientes con túnicas rojas y un báculo de calavera predican puerta a puerta la fe en Sithrak, el dios que te odia incondicionalmente y te torturará al morir hayas sido bueno o malo.",
+          "caption": "Oglaf — Even now Sithrak oils the spit (100 % apto para todos los públicos)."
+        }
+      ],
+      "translation": {
+        "lines": [
+          { "panel": "Viñeta 1", "speaker": "Misionero 1 / Misionero 2", "text": "Llamando a la puerta. «¿Ha notado que la vida es cruel e insensata?» · «¡Eso es porque el Creador está furioso y loco: Sithrak, el Balbuceador Ciego!»" },
+          { "panel": "Viñeta 2", "speaker": "Misionero 1 / Misionero 2", "text": "La doctrina. «Cuando mueres, Sithrak te tortura para siempre, hayas sido bueno o no.» · «A mí esa falta de responsabilidad me resulta muy liberadora.»" },
+          { "panel": "Viñeta 3", "speaker": "Misionero 2 / Misionero 1", "text": "Predicando a un campesino. «¡Por muy mala que sea tu vida, después se pone peor!» · «¡Mantente vivo todo el tiempo que puedas!»" },
+          { "panel": "Viñeta 4", "speaker": "Misionero 1 / Misionero 2", "text": "En medio de una pelea a cuchillo. «Nada de lo que hagas enfadará a Sithrak.» · «¡Sithrak ya estaba enfadado de antes!»" },
+          { "panel": "Viñeta 5", "speaker": "Misionero 1", "text": "El eslogan. «Así que, ¿por qué no convertirse a Sithrak, el dios que te odia incondicionalmente?»" },
+          { "panel": "Viñeta 6", "speaker": "Misionero 1", "text": "De vuelta en la puerta. «Se supone que esto debería estar en llamas, pero hoy hace demasiado viento.»" },
+          { "panel": "Viñeta 7", "text": "Portazo. Efecto de sonido: «¡PORTAZO!» (SLAM)." },
+          { "panel": "Viñeta 8", "speaker": "Misionero 1 / Misionero 2", "text": "Último recado tras la puerta. «¡Sithrak te va a destrozar cuando mueras!» · «No peor que a nosotros, eso sí.»" }
+        ],
+        "altText": {
+          "label": "Texto oculto (tooltip)",
+          "original": "bad news / Sithrak doesn't torture you before you're born, though. That would be creepy.",
+          "text": "Alt: «Malas noticias». Title: «Eso sí, Sithrak no te tortura antes de nacer. Eso daría mal rollo.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne. Archivo.",
+        "miVision": "Aunque Oglaf es célebre por su humor adulto, algunas de sus mayores obras maestras son completamente blancas y puramente satíricas, y el ciclo de Sithrak es la joya de la corona. Trudy Cooper y Doug Bayne parodian a la vez el proselitismo puerta a puerta y el clásico problema filosófico del mal (la teodicea): en lugar de hacer malabarismos para explicar por qué un dios bueno permite el sufrimiento, los fieles de Sithrak resuelven la ecuación con una lógica implacable y una sonrisa radiante.",
+        "loQueIntentaPlasmar": "Una sátira religiosa que resuelve el problema del mal con un dios que odia a todo el mundo por igual.",
+        "entreLineas": "La genialidad del chiste es que acaba desembocando en un nihilismo sorprendentemente vitalista. Si el castigo eterno es igual para todos hagas lo que hagas, desaparecen la culpa, la superioridad moral y la ansiedad por «ganarse el cielo»; solo queda exprimir la vida terrenal («¡Mantente vivo todo el tiempo que puedas!»). Y la última frase —«No peor que a nosotros, eso sí»— remata el igualitarismo absurdo de esta secta tan educada.",
+        "quePiensaLaGente": "Sithrak es uno de los personajes más queridos por la comunidad de Oglaf. Los lectores citan constantemente «el dios que te odia incondicionalmente» como una de las mejores sátiras religiosas de internet, y los autores acabaron dedicándole varias tiras más (e incluso folletos ficticios) por petición popular."
+      }
+    },
+    {
+      "id": "buttersafe-the-detour",
+      "number": 5,
+      "series": "Buttersafe",
+      "seriesSlug": "buttersafe",
+      "title": "The Detour",
+      "titleEs": "El desvío",
+      "author": "Alex Culang y Raynato Castro",
+      "type": "sorpresa",
+      "originalUrl": "https://www.buttersafe.com/2008/10/23/the-detour/",
+      "originalDate": "23 de octubre de 2008",
+      "images": [
+        {
+          "src": "/comics/2026-12-25/buttersafe-the-detour.jpg",
+          "alt": "Cómic vertical de cuatro viñetas de Buttersafe: un demonio gigantesco y aterrador pregunta a un hombrecillo por qué cruza su dominio; el hombrecillo explica que iba a la cocina a picar algo y se perdió; el demonio alucina y el hombrecillo admite que no es un hombre listo.",
+          "caption": "Buttersafe — The Detour (2008)."
+        }
+      ],
+      "translation": {
+        "lines": [
+          { "panel": "Viñeta 1", "speaker": "Demonio colosal", "original": "YOU SHOULD NOT HAVE COME HERE, HUMAN. WHY DO YOU CROSS MY DOMAIN?", "text": "Encuentro en el abismo. «NO DEBERÍAS HABER VENIDO AQUÍ, HUMANO. ¿POR QUÉ ATRAVIESAS MI DOMINIO?»" },
+          { "panel": "Viñeta 2", "speaker": "Humano", "original": "I was on my way to the kitchen to get a snack and I got lost.", "text": "La explicación. Cara completamente inexpresiva: «Iba camino de la cocina a picar algo y me perdí.»" },
+          { "panel": "Viñeta 3", "speaker": "Demonio", "original": "YOU ENDED UP IN THE TWELFTH PLANE OF TORMENT ON YOUR WAY TO THE KITCHEN?", "text": "Incredulidad infernal. Primer plano del ojo atónito: «¿ACABASTE EN EL DUODÉCIMO PLANO DEL TORMENTO DE CAMINO A LA COCINA?»" },
+          { "panel": "Viñeta 4", "speaker": "Humano", "original": "I am not a clever man.", "text": "La confesión. «No soy un hombre listo.»" }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Buttersafe, de Alex Culang y Raynato Castro. Sorpresa diaria.",
+        "miVision": "Buttersafe lleva publicando desde 2007 un humor surrealista, minimalista y con giros completamente inesperados que encaja como un guante entre The Perry Bible Fellowship y Oglaf. En The Detour, el motor cómico es el choque frontal de registros: la grandilocuencia épica del primer panel —dibujado con detalle de bestiario fantástico— se estrella contra un monigote minimalista que ni siquiera se inmuta ante el infierno porque solo quería un tentempié.",
+        "loQueIntentaPlasmar": "El contraste entre el tono épico del infierno y la torpeza cotidiana de alguien que solo quería un tentempié.",
+        "entreLineas": "El remate («No soy un hombre listo») funciona tan bien porque desarma cualquier réplica. En vez de justificarse, mentir o entrar en pánico, el protagonista practica una honestidad radical y serena frente a su propia torpeza monumental. Incluso el demonio abandona su papel de monstruo amenazador y pasa a sonar como un ciudadano desconcertado intentando entender la logística del desastre.",
+        "quePiensaLaGente": "Esta tira es una auténtica reliquia de la cultura de Internet: la última viñeta («I am not a clever man») se convirtió en uno de los reaction memes más longevos de Reddit, Tumblr y foros de programación cada vez que alguien confiesa un error catastrófico cometido haciendo algo trivial."
+      },
+      "surpriseNote": "Esta es tu recomendación sorpresa de hoy. Si te encaja su estilo absurdo y surrealista, dímelo en el chat y añadimos Buttersafe a tu lista diaria de favoritos (sin quitar nunca la sorpresa de cada mañana)."
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "slug": "2026-12-23",
+  "date": "2026-12-23",
+  "kind": "diaria",
+  "title": "Webcomics del día — 23 de diciembre de 2026",
+  "summary": "Cinco webcomics para hoy: los 2 estrenos del día (xkcd y El Roto), 2 entregas del archivo de tus favoritos que hoy no publicaron (Existential Comics y The Oatmeal) y 1 descubrimiento sorpresa (SMBC). Cada tarjeta trae la imagen, la traducción al castellano y la visión, lo que se lee entre líneas y lo que comenta la gente.",
+  "checkedAt": "Estado comprobado el miércoles 23 de diciembre de 2026 a las 22:45 CET, según los feeds y páginas oficiales de cada serie.",
+  "intro": "Hoy han publicado dos de tus cinco favoritos. Para llegar a cinco, he añadido dos clásicos del archivo de Existential Comics y The Oatmeal, y una serie nueva para descubrir: SMBC.",
+  "favoritesStatus": [
+    {
+      "series": "xkcd",
+      "publishedToday": true,
+      "lastPublication": "«Observatory» (#3341), miércoles 23/12/2026"
+    },
+    {
+      "series": "El Roto",
+      "publishedToday": true,
+      "lastPublication": "«Gloria», miércoles 23/12/2026, 05:30 CET"
+    },
+    {
+      "series": "Existential Comics",
+      "publishedToday": false,
+      "lastPublication": "«The Luddites» (#686), lunes 21/12/2026"
+    },
+    {
+      "series": "Oglaf",
+      "publishedToday": false,
+      "lastPublication": "«TSA 2026», domingo 20/12/2026 (actualiza los domingos; la web anuncia «see y'all 2027»)"
+    },
+    {
+      "series": "The Oatmeal",
+      "publishedToday": false,
+      "lastPublication": "«Scars», 10/07/2026 (última entrada del feed: blog del 24/09/2026)"
+    }
+  ],
+  "comics": [
+    {
+      "id": "xkcd-3341",
+      "number": 1,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Observatory",
+      "author": "Randall Munroe",
+      "type": "estreno",
+      "originalUrl": "https://xkcd.com/3341/",
+      "originalDate": "Miércoles 23 de diciembre de 2026",
+      "images": [
+        {
+          "src": "/comics/2026-12-23/xkcd-3341-observatory.png",
+          "alt": "Tira de xkcd: una cúpula de observatorio abierta de día, con voces que se quejan de que solo se ve azul, y el pie «Astronomers hate working the day shift at the observatory».",
+          "caption": "xkcd #3341, «Observatory», de Randall Munroe. Publicado el miércoles 23 de diciembre de 2026."
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Voz 1",
+            "speaker": "Desde el observatorio",
+            "original": "Nope, nothing. Just solid blue since we got here.",
+            "text": "«Nada, nada. Solo azul uniforme desde que llegamos.»"
+          },
+          {
+            "panel": "Voz 2",
+            "speaker": "Desde el observatorio",
+            "original": "This sucks.",
+            "text": "«Esto es un asco.»"
+          },
+          {
+            "panel": "Pie de la viñeta",
+            "original": "Astronomers hate working the day shift at the observatory.",
+            "text": "«Los astrónomos odian trabajar en el turno de día en el observatorio.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
+          "text": "«Y además tenemos que estar girando el telescopio para no apuntar al sol. Voy a intentar cambiarme al turno de las muchas estrellitas en vez de la única grande.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Es una tira de una sola viñeta, con el dibujo minimalista habitual de Randall Munroe. Se ve la cúpula de un observatorio abierta, con el telescopio asomando, en un paisaje diurno con árboles y un coche aparcado. Las voces salen de dentro de la cúpula, así que no vemos a los personajes, solo su frustración.",
+        "miVision": "El chiste funciona por inversión. En casi cualquier trabajo con turnos de 24 horas, el turno de noche es el peor y el de día el deseable. En astronomía pasa justo lo contrario: el trabajo útil empieza cuando se hace de noche y aparecen las estrellas. Para un astrónomo, un turno de día es estar horas mirando un cielo azul y vacío, que es exactamente lo que dicen las dos voces.",
+        "loQueIntentaPlasmar": "Lo absurdo de aplicar la lógica laboral corriente a una profesión cuya materia prima depende de la hora. El pie, escrito en tono de dato objetivo («los astrónomos odian…»), imita el estilo de una afirmación seria para rematar el disparate.",
+        "entreLineas": "El texto alternativo añade una segunda capa. Llama al Sol «una sola estrella grande» frente a «las muchas estrellitas» de la noche, que es literalmente cierto pero invierte nuestra forma habitual de hablar del cielo. También hay una pizca de queja de trabajador: girar el telescopio para esquivar el Sol es el tipo de tarea inútil que uno asocia a un turno que nadie quiere. Un matiz científico que señalan los lectores: de día sí se pueden ver algunos objetos brillantes, como Venus o alguna estrella muy luminosa, si el telescopio está bien apuntado; y en infrarrojo el cielo diurno es mucho más oscuro. Además, hay observatorios solares que trabajan precisamente de día. La tira exagera a propósito para que funcione el chiste.",
+        "quePiensaLaGente": "Al ser de hoy, las reacciones públicas todavía son pocas. En la página de comentarios de explainxkcd (https://www.explainxkcd.com/wiki/index.php/3341:_Observatory) un lector recuerda que en un museo vio Venus y una estrella a través de un telescopio en pleno día, y la explicación de la wiki apunta a la inversión del turno nocturno y a la observación en infrarrojo. En X, la tira se ha compartido sobre todo como enlace; en una conversación, un usuario dice que el «azul uniforme» le recordó al espacio azul de los videojuegos Elite de Frontier, y otro le responde en broma que a los astrónomos habría que decirles que el cielo azul está bien y que lo malo es lo gris. No he podido consultar los hilos de Reddit porque la página no cargó desde aquí."
+      }
+    },
+    {
+      "id": "el-roto-gloria",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Gloria",
+      "author": "Andrés Rábago",
+      "type": "estreno",
+      "originalUrl": "https://elpais.com/opinion/2026-12-23/el-roto-gloria.html",
+      "originalDate": "Miércoles 23 de diciembre de 2026, 05:30 CET",
+      "images": [
+        {
+          "src": "/comics/2026-12-23/el-roto-gloria.webp",
+          "alt": "Viñeta de El Roto: un helicóptero negro de aspecto militar lleva colgado de un cable a un ángel blanco con alas, que sostiene una cinta con el texto «GLORIA IN EXCELSIS DEO».",
+          "caption": "El Roto, «Gloria». Viñeta del 23 de diciembre de 2026 en El País, publicada a las 05:30 CET."
+        }
+      ],
+      "translation": {
+        "intro": "La viñeta está en castellano, salvo la frase latina de la cinta, así que aquí va el texto original transcrito. No hay globos de diálogo: todo el sentido está en la imagen y en esa única frase.",
+        "lines": [
+          {
+            "panel": "Título de la viñeta",
+            "text": "«Gloria»."
+          },
+          {
+            "panel": "Cinta que lleva el ángel",
+            "original": "GLORIA IN EXCELSIS DEO",
+            "text": "«GLORIA IN EXCELSIS DEO», que en castellano significa «Gloria a Dios en las alturas»."
+          },
+          {
+            "panel": "Firma",
+            "text": "«EL ROTO»."
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto es la firma de humor gráfico de Andrés Rábago, que publica a diario en El País viñetas de trazo sobrio y crítica social y política. Esta sale dos días antes de Nochebuena, en plena semana navideña. Lo que se ve: un helicóptero negro, de silueta militar, cruza un fondo blanco y vacío. De su panza cuelga un cable del que pende un ángel blanco, de alas claras, que sostiene una cinta con el canto navideño «Gloria in excelsis Deo», el que según el Evangelio de Lucas entonaron los ángeles al anunciar el nacimiento de Jesús.",
+        "miVision": "La imagen enfrenta dos mundos que no deberían ir juntos. El ángel, símbolo de paz y de lo sagrado, va transportado como carga por una máquina de guerra. La delicadeza casi de acuarela del ángel contrasta con las pinceladas gruesas y oscuras del helicóptero, y ese contraste visual es el mensaje.",
+        "loQueIntentaPlasmar": "A mi juicio, una crítica a cómo el poder militar y político se apropia de los símbolos de paz, y en especial del mensaje navideño. El título, «Gloria», puede leerse también en su sentido de gloria militar o de grandeza, no solo como el canto religioso: la gloria que se proclama desde arriba no la trae el ángel, la trae el aparato que lo lleva colgado.",
+        "entreLineas": "El ángel no vuela por sí mismo, va suspendido y dirigido por el helicóptero, como si la paz fuera un mensaje teledirigido o un adorno que se exhibe. También se puede leer como una imagen de la hipocresía de celebrar la paz y la buena voluntad en Navidad mientras se mantienen guerras y armamento. Como siempre en El Roto, la viñeta no explica nada y deja que el lector complete la lectura.",
+        "quePiensaLaGente": "Por ahora apenas hay reacciones públicas. En X solo he encontrado dos publicaciones de lectores que comparten el enlace de la viñeta de hoy, sin comentario propio, y ninguna respuesta con opiniones. La cuenta oficial de El Roto en X no muestra publicaciones recientes de esta semana. Si aparecen comentarios más adelante, se podrán incorporar en próximas entregas."
+      }
+    },
+    {
+      "id": "existential-58",
+      "number": 3,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "Candyland and the Nature of the Absurd",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "originalUrl": "https://existentialcomics.com/comic/58",
+      "originalDate": "Del archivo. La copia más antigua conservada en Wayback Machine es del 10/12/2014, así que es de 2014 o anterior",
+      "images": [
+        {
+          "src": "/comics/2026-12-23/existential-58-candyland-1.jpg",
+          "alt": "Primera página de Existential Comics #58: Camus llega tarde a una reunión con Sartre y Beauvoir y trae el juego Candyland, cuyas reglas explica mientras juegan.",
+          "caption": "Existential Comics #58, «Candyland and the Nature of the Absurd», de Corey Mohler. Página 1 de 2."
+        },
+        {
+          "src": "/comics/2026-12-23/existential-58-candyland-2.jpg",
+          "alt": "Segunda página de Existential Comics #58: Camus explica lo absurdo del juego, Sartre decide mover su ficha a su antojo y acaba forcejeando con Camus mientras Beauvoir comenta que el juego es divertido.",
+          "caption": "Página 2 de 2."
+        }
+      ],
+      "translation": {
+        "intro": "Filósofos: Albert Camus, Jean-Paul Sartre y Simone de Beauvoir.",
+        "lines": [
+          {
+            "panel": "Página 1 · Viñeta 1",
+            "speaker": "Camus / Sartre",
+            "original": "Sorry I'm late. / What game did you bring, Camus?",
+            "text": "«Perdón por llegar tarde.» / «¿Qué juego has traído, Camus?»"
+          },
+          {
+            "panel": "Página 1 · Viñeta 2",
+            "speaker": "Camus / Beauvoir",
+            "original": "I brought the most brilliant game ever made! / Quite a promise. I hope it isn't too complex though. I'm already kind of sloshed.",
+            "text": "«¡He traído el juego más brillante jamás creado!» / «Menuda promesa. Aunque espero que no sea demasiado complicado. Ya voy un poco piripi.»"
+          },
+          {
+            "panel": "Página 1 · Viñeta 3",
+            "speaker": "Camus / Alguien fuera de plano",
+            "original": "Worry not Beauvoir, nothing could be simpler! / Candyland?! It's a child's game!",
+            "text": "«No te preocupes, Beauvoir, ¡nada podría ser más sencillo!» / «¿¡Candyland!? ¡Es un juego de niños!» En la caja: «CANDYLAND»."
+          },
+          {
+            "panel": "Página 1 · Viñeta 4",
+            "speaker": "Camus",
+            "original": "That may be so, but it is unique among all games. Let's begin, I'll explain how to play as we go. / There are no dice in Candyland. The players move according to the cards they draw from the deck. Double red means I move up to the next red space, and then the next after that.",
+            "text": "«Puede ser, pero es único entre todos los juegos. Empecemos, os explicaré cómo se juega sobre la marcha.» / «En Candyland no hay dados. Los jugadores avanzan según las cartas que sacan del mazo. Doble rojo significa que avanzo hasta la siguiente casilla roja, y luego hasta la siguiente.»"
+          },
+          {
+            "panel": "Página 1 · Viñeta 5",
+            "speaker": "Camus / Sartre",
+            "original": "You see, while the deck behaves similarly to dice, it has one distinct difference: it offers no illusion of chance. It is apparent to all that which cards go to which players is fixed from the moment you begin the game. / Single blue. So I only move one spot. It's fixed by you so you could win maybe.",
+            "text": "«Veréis, aunque el mazo funciona de forma parecida a los dados, tiene una diferencia clara: no ofrece ninguna ilusión de azar. Es evidente para todos que qué cartas le tocan a qué jugador está fijado desde el momento en que empieza la partida.» / «Azul simple. Así que solo avanzo una casilla. Lo has amañado tú para poder ganar, quizá.»"
+          },
+          {
+            "panel": "Página 1 · Viñeta 6",
+            "speaker": "Camus / Sartre",
+            "original": "Red for me. The other unique feature is that there is only a single path to take. / Double green! I'm catching up.",
+            "text": "«Rojo para mí. La otra característica única es que solo hay un camino que seguir.» / «¡Doble verde! Estoy recuperando terreno.»"
+          },
+          {
+            "panel": "Página 1 · Viñeta 7",
+            "speaker": "Camus / Sartre",
+            "original": "So you see, there are no choices for the player to make - and no chance involved! / A stupid yellow, only one up again. Damn I'm slow. / The winner of the game is completely determined from the start - nothing the player does matters in any way.",
+            "text": "«Así que, como veis, el jugador no tiene ninguna elección que tomar, ¡y no interviene el azar!» / «Un amarillo de mierda, otra vez solo una casilla. Maldita sea, qué lento voy.» / «El ganador de la partida está completamente determinado desde el principio: nada de lo que haga el jugador importa en absoluto.»"
+          },
+          {
+            "panel": "Página 2 · Viñeta 8",
+            "speaker": "Camus",
+            "original": "The contrast between the meaningless, fixed nature of the game, and the narratives we tell ourselves as we are playing, causes the feeling of the absurd.",
+            "text": "«El contraste entre la naturaleza fija y sin sentido del juego y las historias que nos contamos mientras jugamos provoca el sentimiento de lo absurdo.»"
+          },
+          {
+            "panel": "Página 2 · Viñeta 9",
+            "speaker": "Camus",
+            "original": "\"We are doing poorly.\" \"We are happy to be ahead.\" \"We are nervous about being passed.\" None of these stories have any meaning, since the game merely exists, and the outcome is simply a part of that existence.",
+            "text": "«“Vamos mal”. “Estamos contentos de ir por delante”. “Nos pone nerviosos que nos adelanten”. Ninguna de estas historias tiene sentido, porque el juego simplemente existe, y el resultado es solo una parte de esa existencia.»"
+          },
+          {
+            "panel": "Página 2 · Viñeta 10",
+            "speaker": "Camus",
+            "original": "The only way the player can be truly happy is to acknowledge the absurdity of the game, and play it anyway! / To accept existence as it is and still find joy in it, to become the absurd hero of Candyland!",
+            "text": "«¡La única manera de que el jugador sea verdaderamente feliz es reconocer lo absurdo del juego y jugar de todos modos!» / «Aceptar la existencia tal como es y aun así encontrar alegría en ella, ¡convertirse en el héroe absurdo de Candyland!»"
+          },
+          {
+            "panel": "Página 2 · Viñeta 11",
+            "speaker": "Sartre",
+            "original": "Ahh, that's where you are wrong, Camus. The game may \"merely exist\", but the players do not. The confines of the game only create the illusion that the players have no choice. / See, I drew a red, but I'm just going to move two blues instead.",
+            "text": "«Ahí es donde te equivocas, Camus. Puede que el juego “simplemente exista”, pero los jugadores no. Los límites del juego solo crean la ilusión de que los jugadores no tienen elección.» / «Mira, he sacado un rojo, pero voy a mover dos azules en su lugar.»"
+          },
+          {
+            "panel": "Página 2 · Viñeta 12",
+            "speaker": "Camus / Sartre",
+            "original": "Stop it Sartre! You can't do that! / Always following the rules printed on the inside of the box is denying your own personal freedom to do otherwise!",
+            "text": "«¡Para, Sartre! ¡No puedes hacer eso!» / «¡Seguir siempre las reglas impresas en el interior de la caja es negar tu propia libertad personal de hacer otra cosa!»"
+          },
+          {
+            "panel": "Página 2 · Viñeta 13",
+            "speaker": "Sartre / Camus / Beauvoir",
+            "original": "I'll do what I want. It's my piece. Hands off! / Move it back! / You were right Camus, this game is fun.",
+            "text": "«Haré lo que quiera. Es mi ficha. ¡Quita las manos!» / «¡Devuélvela a su sitio!» / «Tenías razón, Camus, este juego es divertido.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Sartre and Camus told everyone that their falling out was over politics, but really it was mostly over Sartre evoking \"radical freedom\" one too many times at game night",
+          "text": "«Sartre y Camus le contaron a todo el mundo que su ruptura fue por política, pero en realidad fue sobre todo porque Sartre sacó a relucir la “libertad radical” una vez de más en la noche de juegos.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, pone a filósofos reales en situaciones cotidianas y les hace discutir sus ideas como si fueran personas normales. Esta es una de las más populares de la serie: en el archivo ordenado por popularidad aparece entre las diez primeras. Candyland es un juego infantil de mesa muy conocido en Estados Unidos en el que se avanza por un camino de casillas de colores según las cartas que salen, sin dados ni decisiones.",
+        "miVision": "El cómic convierte un juego de niños en una demostración de dos maneras opuestas de enfrentarse a un mundo sin sentido. Camus usa Candyland como metáfora de la vida: el resultado está decidido de antemano, no elegimos nada y aun así nos inventamos dramas sobre si vamos ganando o perdiendo. Su respuesta es la del «héroe absurdo» de El mito de Sísifo: aceptar que no hay sentido y seguir jugando con alegría.",
+        "loQueIntentaPlasmar": "El contraste entre Camus y Sartre. Sartre defiende la libertad radical: aunque las reglas estén escritas, el ser humano siempre puede elegir desobedecerlas, y obedecerlas es una renuncia a esa libertad. Por eso mueve su ficha como le da la gana. La gracia está en que esa postura filosófica, llevada a una partida de mesa, acaba en un forcejeo ridículo entre los dos.",
+        "entreLineas": "Beauvoir es la que menos habla y la que mejor lo resume. Llega «un poco piripi», observa la pelea y concluye que el juego es divertido, justo lo contrario de la solemnidad de los dos hombres. El texto alternativo remata con una broma histórica: Sartre y Camus rompieron su amistad en 1952, oficialmente por desacuerdos políticos, y aquí se sugiere que la causa real fue una discusión de sobremesa.",
+        "quePiensaLaGente": "Es un cómic muy querido por los lectores. En 2020 alguien lo volvió a publicar en r/boardgames con el título «Never not funny» («nunca deja de hacer gracia») y reunió unos 1.200 votos y 92 comentarios; el comentario más votado recomendaba otro cómic de la serie con filósofos jugando al juego Sorry! (#102), y otros sugerían los de Battleship y Risk. Un blog de arquitectura que lo compartió en diciembre de 2014 destacaba la sorpresa de descubrir que en Candyland el ganador está decidido desde el principio. No he podido leer los comentarios completos de Reddit porque la página no cargó desde aquí, y en X no he encontrado publicaciones sobre este cómic."
+      }
+    },
+    {
+      "id": "oatmeal-exposure",
+      "number": 4,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "You're doing it for the EXPOSURE",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "originalUrl": "https://theoatmeal.com/comics/exposure",
+      "originalDate": "29 de octubre de 2015 (según la publicación de The Oatmeal en Facebook citada por PetaPixel)",
+      "warning": "Contiene un taco en inglés («fuck»)",
+      "images": [
+        {
+          "src": "/comics/2026-12-23/oatmeal-exposure.png",
+          "alt": "Cómic de The Oatmeal en cuatro viñetas: un cliente entrega una factura a un creativo, luego la sustituye por un billete que dice «EXPOSURE!» y, más tarde, el creativo intenta pagar con ese billete en un puesto de perritos calientes.",
+          "caption": "The Oatmeal, «You're doing it for the EXPOSURE», de Matthew Inman. Publicado el 29 de octubre de 2015."
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Cliente / Creativo",
+            "original": "Hello creative person! Thanks for making that thing / You're welcome. Here's an invoice.",
+            "text": "«¡Hola, persona creativa! Gracias por hacer esa cosa.» / «De nada. Aquí tienes una factura.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "original": "An invoice? Never mind that! You're doing it for the / EXPOSURE! / INVOICE",
+            "text": "«¿Una factura? ¡Olvídalo! Lo haces por la» / «¡VISIBILIDAD!» / «FACTURA»."
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Cliente / Creativo",
+            "original": "Here's your EXPOSURE! / Oh wow that's a ton of EXPOSURE! Thank you!",
+            "text": "«¡Aquí tienes tu VISIBILIDAD!» / «¡Oh, vaya, es un montón de VISIBILIDAD! ¡Gracias!» En el billete: «EXPOSURE!»."
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Cartela / Creativo / Vendedor",
+            "original": "LATER. / Do you accept these? / haha fuck no.",
+            "text": "«MÁS TARDE.» / «¿Aceptáis estos?» / «Ja, ja, ni de coña.»"
+          }
+        ],
+        "note": "«exposure» es la visibilidad o repercusión que se ofrece a un creativo en lugar de dinero. No hay una palabra única en castellano; «visibilidad» es la más cercana, aunque en el mundillo también se dice «trabajar por la exposición»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal es el webcomic de humor de Matthew Inman, conocido por sus tiras largas y por temas como la ciencia, los gatos o la vida digital. Este es de los más cortos y compartidos: son solo cuatro viñetas y está en su lista de cómics populares.",
+        "miVision": "Es una sátira directa de una práctica muy común: pedirle a un ilustrador, fotógrafo o escritor que trabaje gratis a cambio de «visibilidad». La tira lo ridiculiza convirtiendo la «exposure» en un billete falso: el cliente lo entrega como si fuera dinero, y el creativo, ingenuo o resignado, lo acepta encantado.",
+        "loQueIntentaPlasmar": "Que la visibilidad no paga las facturas. El remate del puesto de perritos lo deja clarísimo: nadie acepta «exposure» como forma de pago en la vida real, así que tampoco debería valer para pagar un trabajo creativo. PetaPixel recordó que Inman publicó el cómic pocos días después de denunciar que el Huffington Post había usado sus tiras sin permiso, así que también hay una defensa del valor del trabajo propio.",
+        "entreLineas": "La alegría exagerada del creativo al recibir el billete de «EXPOSURE!» es irónica, y muestra lo normalizado que está aceptar esas condiciones. El cliente sonriente y seguro de sí mismo representa al que se aprovecha de la ilusión del artista por darse a conocer.",
+        "quePiensaLaGente": "El cómic se volvió una referencia entre creativos y autónomos. PetaPixel lo publicó el 31 de octubre de 2015 destacando que había sido muy popular por sus «me gusta» y compartidos. En Reddit se ha vuelto a publicar varias veces; en r/FunnyandSad una de esas publicaciones superó los 6.600 puntos y 89 comentarios. En r/ChoosingBeggars, en cambio, un comentario de 2019 criticaba a Inman con dureza, y otros le preguntaban por qué. No he podido leer los hilos completos porque Reddit no cargó desde aquí."
+      }
+    },
+    {
+      "id": "smbc-center-of-the-universe",
+      "number": 5,
+      "series": "SMBC",
+      "seriesSlug": "smbc",
+      "title": "Center of the Universe",
+      "author": "Zach Weinersmith",
+      "type": "sorpresa",
+      "originalUrl": "https://www.smbc-comics.com/comic/center-of-the-universe",
+      "originalDate": "18 de marzo de 2015",
+      "images": [
+        {
+          "src": "/comics/2026-12-23/smbc-center-of-the-universe.png",
+          "alt": "Tira de SMBC: una chica tumbada bajo las estrellas enumera lo especial que es la humanidad y que la Tierra es el centro del universo, se lamenta de sentirnos perdidos y, al imaginar que nada de eso fuera cierto, concluye que buscaríamos distracciones para olvidar la muerte.",
+          "caption": "SMBC, «Center of the Universe», de Zach Weinersmith. Publicado el 18 de marzo de 2015."
+        },
+        {
+          "src": "/comics/2026-12-23/smbc-center-of-the-universe-bonus.png",
+          "alt": "Panel extra de SMBC: un personaje pregunta «Wanna torture some Protestants?» y el otro responde «Sure!»",
+          "caption": "Panel extra (botón rojo) de SMBC."
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Chica rubia",
+            "original": "Humans are weird.",
+            "text": "«Los humanos son raros.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Chica rubia",
+            "original": "I mean, we're the pinnacles of creation! We are the only ones who can feel, and reason, and use language.",
+            "text": "«Quiero decir, ¡somos la cumbre de la creación! Somos los únicos capaces de sentir, de razonar y de usar el lenguaje.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Chica rubia",
+            "original": "On top of that, Earth is the center of the universe!",
+            "text": "«¡Y encima, la Tierra es el centro del universo!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Chica rubia",
+            "original": "The moon, the sun, the planets, and the stars all revolve around us.",
+            "text": "«La Luna, el Sol, los planetas y las estrellas giran todos a nuestro alrededor.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Chica rubia",
+            "original": "And yet, for all that, we feel purposeless. Pointless. Like none of it matters. We're the core of reality, but as individuals we feel lost and tragic.",
+            "text": "«Y sin embargo, a pesar de todo eso, nos sentimos sin propósito. Sin sentido. Como si nada importara. Somos el núcleo de la realidad, pero como individuos nos sentimos perdidos y trágicos.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Chica morena",
+            "original": "Yeah, but hey, imagine how you'd feel if none of that stuff were true.",
+            "text": "«Ya, pero oye, imagina cómo te sentirías si nada de eso fuera verdad.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Chica rubia",
+            "original": "Oh wow. / Wow.",
+            "text": "«Oh, vaya.» / «Vaya.»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Chica rubia / Chica morena",
+            "original": "I suppose I'd just seek mild amusements as a diversion from the specter of death. / What a nightmare.",
+            "text": "«Supongo que me limitaría a buscar entretenimientos ligeros para distraerme del espectro de la muerte.» / «Qué pesadilla.»"
+          },
+          {
+            "panel": "Panel extra",
+            "speaker": "Personaje / Personaje",
+            "original": "Wanna torture some Protestants? / Sure!",
+            "text": "«¿Te apetece torturar a unos protestantes?» / «¡Claro!»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "SMBC (Saturday Morning Breakfast Cereal) es el webcomic diario de Zach Weinersmith, que mezcla ciencia, filosofía, tecnología y humor absurdo. Es una de las series que el propio Existential Comics recomienda en su web, así que encaja muy bien con tus gustos. Esta tira va acompañada en la web de una entrada de blog titulada «Why Are We Smug?» («¿Por qué somos tan engreídos?»).",
+        "miVision": "La tira juega con una idea muy sencilla. La chica rubia habla como si viviéramos todavía en una visión medieval del mundo: el ser humano como cumbre de la creación y la Tierra como centro del universo. Se queja de que, aun así, nos sentimos vacíos. Su amiga le propone imaginar lo contrario, y la respuesta es demoledora: si no fuéramos el centro de nada, nos dedicaríamos a distraernos con pequeñas diversiones para no pensar en la muerte.",
+        "loQueIntentaPlasmar": "Que esa «pesadilla» es exactamente nuestra situación real. Desde Copérnico sabemos que la Tierra no es el centro del universo, y la ciencia nos ha ido quitando ese lugar privilegiado. La frase final, «qué pesadilla», se puede leer como la reacción de la amiga o como un comentario irónico del propio autor sobre nuestra vida moderna, llena de entretenimientos que nos distraen de lo esencial.",
+        "entreLineas": "La tira también se burla de la nostalgia por un mundo con un orden claro y un propósito garantizado. Aunque creyéramos ser el centro de todo, seguiríamos sintiéndonos perdidos; el problema no es nuestra posición en el cosmos, sino la dificultad de darle sentido a la vida. Es un humor existencialista muy cercano al de Existential Comics.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos accesibles sobre esta tira concreta. Los comentarios de la web de SMBC se cargan mediante un sistema externo que no he podido leer, y en X no aparecen publicaciones sobre ella. Sobre la serie en general, en un debate antiguo de r/comics un lector decía que le costaba encontrar una tira de SMBC que no fuera graciosa y que era de las series más queridas allí."
+      },
+      "surpriseNote": "Si te gusta SMBC, solo tienes que decirlo y la añadimos a tu lista diaria junto a tus favoritos."
+    }
+  ]
+}

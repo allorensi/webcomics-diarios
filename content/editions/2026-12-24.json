@@ -1,0 +1,199 @@
+{
+  "slug": "2026-12-24",
+  "date": "2026-12-24",
+  "kind": "diaria",
+  "title": "Webcomics del día — 24 de diciembre de 2026",
+  "summary": "Cinco webcomics para Nochebuena: el estreno de hoy de El Roto, tres entregas del archivo de tus favoritos (Existential Comics, Oglaf y xkcd) y un descubrimiento sorpresa (The Perry Bible Fellowship). Cada tarjeta incluye la imagen, la traducción al castellano de cada diálogo y el análisis completo.",
+  "checkedAt": "Comprobado el jueves 24 de diciembre de 2026 a las 08:45 CET en los feeds y páginas oficiales de cada serie.",
+  "favoritesStatus": [
+    { "series": "El Roto", "publishedToday": true, "lastPublication": "«Estrellados», jueves 24/12/2026, 05:30 CET" },
+    { "series": "xkcd", "publishedToday": false, "lastPublication": "«Observatory» (#3341), miércoles 23/12/2026 (ya compartido ayer)" },
+    { "series": "Existential Comics", "publishedToday": false, "lastPublication": "«The Luddites» (#686), lunes 21/12/2026" },
+    { "series": "Oglaf", "publishedToday": false, "lastPublication": "«TSA 2026», domingo 20/12/2026 (actualiza los domingos)" },
+    { "series": "The Oatmeal", "publishedToday": false, "lastPublication": "«Scars», julio de 2026" }
+  ],
+  "comics": [
+    {
+      "id": "el-roto-estrellados",
+      "number": 1,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Estrellados",
+      "author": "Andrés Rábago",
+      "type": "estreno",
+      "originalUrl": "https://elpais.com/opinion/2026-12-24/el-roto-estrellados.html",
+      "originalDate": "Jueves 24 de diciembre de 2026, 05:30 CET",
+      "images": [
+        {
+          "src": "/comics/2026-12-24/el-roto-estrellados.webp",
+          "alt": "Viñeta de El Roto del 24 de diciembre de 2026: una estrella de Belén amarilla sobre un burrito gris solitario caminando cabizbajo, con el texto HAN HECHO UN ERE, SÓLO QUEDO YO",
+          "caption": "El Roto — «Estrellados» (El País, 24 de diciembre de 2026)."
+        }
+      ],
+      "translation": {
+        "intro": "El original está publicado directamente en castellano.",
+        "lines": [
+          { "panel": "Texto superior", "text": "«HAN HECHO UN ERE, SÓLO QUEDO YO»." },
+          { "panel": "Firma", "text": "«EL ROTO»." }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Viñeta diaria de El Roto (Andrés Rábago) en El País. En plena mañana de Nochebuena, Andrés Rábago vacía por completo el portal de Belén. No hay buey, ni pastores, ni ángeles, ni Reyes Magos, ni Sagrada Familia: solo sobrevive el borrico, cabizbajo, caminando solo bajo la estrella de Navidad.",
+        "miVision": "Con seis palabras («Han hecho un ERE, sólo quedo yo»), El Roto cruza el símbolo más tierno de la tradición navideña con la jerga más fría de la reestructuración empresarial.",
+        "loQueIntentaPlasmar": "Qué dice y qué intenta plasmar el artista: vaciar el portal y dejar solo al animal de carga, para que la Navidad no escape a la lógica del recorte.",
+        "entreLineas": "El golpe maestro está en dos detalles. Primero, el título «Estrellados», que une la estrella de Belén con «quedarse estrellado» (arruinado, despedido, sin salida). Segundo, quién se queda trabajando tras un Expediente de Regulación de Empleo: precisamente el burro, el animal de carga que simboliza al trabajador sobrecargado que absorbe las tareas de todos los despedidos mientras la empresa recorta plantilla en nombre de la eficiencia. Ni siquiera la Navidad escapa a la lógica del recorte.",
+        "quePiensaLaGente": "Las viñetas navideñas de El Roto suelen ser de las más comentadas del año en España porque desactivan el azúcar publicitario de diciembre de un solo trazo. Esta encaja de lleno en su estilo más celebratorio de la sobriedad: muy poca tinta, un único toque de amarillo en la estrella y una frase que provoca una sonrisa amarga instantánea porque todo el mundo reconoce al «burro que queda» en oficinas, fábricas y servicios públicos."
+      }
+    },
+    {
+      "id": "existential-686",
+      "number": 2,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "The Luddites",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "originalUrl": "https://existentialcomics.com/comic/686",
+      "originalDate": "Lunes 21 de diciembre de 2026",
+      "images": [
+        {
+          "src": "/comics/2026-12-24/existential-686-luddites.png",
+          "alt": "Existential Comics #686 The Luddites: un ludita quema una máquina textil, dos empresarios con chistera se escandalizan y el General Ludd explica por qué destruyen las máquinas",
+          "caption": "Existential Comics #686 — «The Luddites»."
+        }
+      ],
+      "translation": {
+        "intro": "Traducción al castellano (en orden de lectura).",
+        "lines": [
+          { "panel": "Viñeta 1", "text": "(Sin texto. Un ludita enmascarado prende fuego con una antorcha a una gran máquina textil)." },
+          { "panel": "Viñeta 2", "speaker": "Empresario 1 / Empresario 2", "text": "«¡Los luditas han quemado la desmotadora de algodón! ¡Es un desastre!» · «¡Esos necios odian el progreso y la tecnología!»" },
+          { "panel": "Viñeta 3", "speaker": "General Ludd", "text": "«No odiamos ninguna máquina; ¡odiamos una sociedad que entrega los frutos de su trabajo únicamente a los ricos!»" },
+          { "panel": "Viñeta 4", "speaker": "Empresario 2 / General Ludd", "text": "«¡Está aquí el General Ludd! ¡Huid por vuestras vidas!» · «¡La sociedad está enferma hasta la médula, y yo soy la cura!»" },
+          { "panel": "Viñeta 5", "speaker": "General Ludd", "text": "«En una sociedad racional, cualquier hombre que se destroza el cuerpo hilando algodón en lana, o que se parte la espalda trillando el grano del trigo, agradecería que una máquina lo hiciera por él.»" },
+          { "panel": "Viñeta 6", "speaker": "General Ludd", "text": "«Pero vosotros, distinguidos caballeros, habéis construido una sociedad en la que las máquinas también le quitan el pan de la mesa.»" },
+          { "panel": "Viñeta 7", "speaker": "General Ludd", "text": "«Esto no lo podemos tolerar, pues todos los hombres necesitan pan; así que las destruimos en señal de protesta.»" },
+          { "panel": "Viñeta 8", "speaker": "General Ludd", "text": "«Además, empleáis a niños para meter la mano en los huecos pequeños de la máquina y les cercenan las manos constantemente, ¿se supone que todos debemos mirar hacia otro lado sin más?»" }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics #686, de Corey Mohler. Del archivo reciente: la serie no publicó el 24 de diciembre; la última tira era esta, del lunes 21/12/2026.",
+        "miVision": "Corey Mohler recupera la figura mítica del «General Ned Ludd» (el líder ficticio bajo el cual firmaban los artesanos textiles ingleses en 1811-1816) para desmontar el mito popular de que los luditas eran ignorantes tecnófobos que odiaban los inventos.",
+        "loQueIntentaPlasmar": "El discurso de Ludd en la tira traduce en clave cómica un argumento económico muy serio: el problema nunca fue que una máquina ahorre esfuerzo físico, sino quién se queda con el beneficio y qué ocurre con quienes viven de su salario.",
+        "entreLineas": "Aunque esté ambientado en la Revolución Industrial (con algún guiño anacrónico simpático, como hablar de «desmotadora de algodón» e «hilar algodón en lana»), el subtexto es rabiosamente contemporáneo: el debate actual sobre la automatización y la inteligencia artificial. Cada vez que alguien cuestiona cómo se despliega una tecnología o a quién beneficia, le cuelgan la etiqueta de «ludita» para cerrar el debate. El remate de la última viñeta rompe el tono solemne de manifiesto filosófico bajándolo a la brutalidad cotidiana del trabajo infantil en las fábricas del XIX, donde el argumento moral se vuelve incontestable.",
+        "quePiensaLaGente": "Los lectores de Existential Comics suelen celebrar estas tiras de «reivindicación histórica» (al estilo de libros recientes como «Blood in the Machine» de Brian Merchant), y en foros como Reddit y Hacker News esta reinterpretación de los luditas genera siempre discusiones apasionadas: quienes defienden que los luditas eran en realidad los primeros sindicalistas frente a quienes subrayan que, a largo plazo, la mecanización elevó el nivel de vida global."
+      }
+    },
+    {
+      "id": "oglaf-fountain-of-doubt",
+      "number": 3,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Fountain of Doubt",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "originalUrl": "https://www.oglaf.com/fountain-of-doubt/",
+      "originalDate": "Del archivo (clásico de la serie)",
+      "images": [
+        {
+          "src": "/comics/2026-12-24/oglaf-fountain-of-doubt.webp",
+          "alt": "Oglaf Fountain of Doubt: un explorador con casco de conquistador y su compañera beben de una fuente de piedra en ruinas y dudan de si hace algo",
+          "caption": "Oglaf — «Fountain of Doubt»."
+        }
+      ],
+      "translation": {
+        "intro": "Traducción al castellano (en orden de lectura).",
+        "lines": [
+          { "panel": "Viñeta 1", "text": "(Sin texto. Un explorador con morrión de conquistador y su compañera beben agua de una fuente de piedra en ruinas en medio del bosque)." },
+          { "panel": "Viñeta 2", "text": "(Sin texto. Sostienen las tazas esperando que surta algún efecto mágico)." },
+          { "panel": "Viñeta 3", "speaker": "Compañera", "text": "«No creo que esta fuente haga nada.»" },
+          { "panel": "Viñeta 4", "speaker": "Explorador / Compañera", "text": "«Quizá sea la Fuente de la Duda.» · «¿Existe una fuente así?»" },
+          { "panel": "Viñeta 5", "text": "(Sin texto. Silencio tenso mientras ambos se miran dudando)." },
+          { "panel": "Viñeta 6", "speaker": "Explorador", "text": "«Es sutil, ¿verdad?»" },
+          { "panel": "Viñeta 7", "text": "(Sin texto. Se quedan mirando al frente y a sus tazas con expresión de escepticismo silencioso)." }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Without doubt there can be no faith. / It tastes watery, but almost too watery.",
+          "text": "«Sin duda no puede haber fe.» · Texto al pasar el ratón (title): «Sabe aguada, pero casi demasiado aguada.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne. Clásico de fantasía satírica, del archivo.",
+        "miVision": "Aunque Oglaf es famoso por su fantasía irreverente y picante, algunas de sus tiras más brillantes son joyas 100% blancas de lógica y comedia seca, y «Fountain of Doubt» es probablemente la reina de todas ellas.",
+        "loQueIntentaPlasmar": "Parodia el cliché clásico de las expediciones en busca de la Fuente de la Juventud (el casco de conquistador remite directamente a Ponce de León), pero lo gira hacia una paradoja epistemológica perfecta: si bebes de la Fuente de la Duda, la prueba de que funciona es precisamente que dudas de que exista o de que haya funcionado.",
+        "entreLineas": "Es un chiste autorreferencial impecable sobre el escepticismo, el efecto placebo y los sistemas de creencias infalsables. Cuanto más escépticos se vuelven los personajes, más confirman el poder de la fuente... sin poder estar jamás seguros de si es mágica o simplemente agua del grifo del bosque. El texto oculto («Sabe aguada, pero casi demasiado aguada») remata esa espiral de sospecha absurda donde hasta lo obvio se vuelve sospechoso.",
+        "quePiensaLaGente": "«Fountain of Doubt» aparece sistemáticamente en todas las listas de «mejores tiras de Oglaf para enseñar a alguien que no conoce el cómic». En comunidades de rol (D&D) se ha convertido casi en un tropo oficial que muchos másters meten en sus mazmorras para volver locos a sus jugadores."
+      }
+    },
+    {
+      "id": "xkcd-2347",
+      "number": 4,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Dependency",
+      "author": "Randall Munroe",
+      "type": "archivo",
+      "originalUrl": "https://xkcd.com/2347/",
+      "originalDate": "17 de agosto de 2020",
+      "images": [
+        {
+          "src": "/comics/2026-12-24/xkcd-2347-dependency.png",
+          "alt": "xkcd #2347 Dependency: una torre gigante de bloques titulada ALL MODERN DIGITAL INFRASTRUCTURE apoyada en un diminuto bloque inferior mantenido por una persona cualquiera en Nebraska desde 2003",
+          "caption": "xkcd #2347 — «Dependency»."
+        }
+      ],
+      "translation": {
+        "intro": "Traducción al castellano (en orden de lectura).",
+        "lines": [
+          { "panel": "Llave superior", "original": "ALL MODERN DIGITAL INFRASTRUCTURE", "text": "«TODA LA INFRAESTRUCTURA DIGITAL MODERNA»." },
+          { "panel": "Flecha al bloque diminuto", "original": "A PROJECT SOME RANDOM PERSON IN NEBRASKA HAS BEEN THANKLESSLY MAINTAINING SINCE 2003", "text": "«UN PROYECTO QUE UNA PERSONA CUALQUIERA EN NEBRASKA LLEVA MANTENIENDO SIN AGRADECIMIENTO ALGUNO DESDE 2003»." }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Someday ImageMagick will finally break for good and we'll have a long period of scrambling as we try to reassemble civilization from the rubble.",
+          "text": "«Algún día ImageMagick se romperá por fin de forma definitiva y pasaremos un largo periodo corriendo en círculos intentando reconstruir la civilización entre los escombros.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd #2347, de Randall Munroe. Del archivo, publicado el 17 de agosto de 2020.",
+        "miVision": "Con un solo diagrama minimalista parecido a una torre de Jenga, Randall Munroe retrata la vulnerabilidad más real y menos visible del mundo tecnológico moderno. Encima están bancos, hospitales, redes sociales, satélites y gigantes valorados en billones; abajo, sosteniendo media torre en equilibrio precario, hay una pequeña librería de código abierto mantenida gratis por un voluntario en su tiempo libre.",
+        "loQueIntentaPlasmar": "La fragilidad de toda la infraestructura digital moderna cuando depende de un proyecto minúsculo mantenido sin reconocimiento.",
+        "entreLineas": "La tira es graciosa precisamente porque no exagera casi nada. La historia reciente de internet le ha dado la razón una y otra vez: desde «left-pad» (11 líneas de código que rompieron medio ecosistema JavaScript en 2016) hasta «OpenSSL / Heartbleed», «Log4j» en 2021 o el intento de puerta trasera en «XZ Utils» en 2024 (donde un mantenedor exhausto y solo fue objetivo de una campaña de ingeniería social). El guiño a ImageMagick en el alt-text remata el retrato: software antiquísimo, complejísimo y ubicuo que procesa imágenes en medio planeta sin que casi nadie piense en quién lo mantiene.",
+        "quePiensaLaGente": "Es uno de los xkcd más citados de todos los tiempos. Aparece en presentaciones de ciberseguridad, congresos de ingeniería, informes gubernamentales sobre software libre y en cada crisis de dependencias que sacude a internet. Muchos desarrolladores confiesan que les da risa los primeros dos segundos y sudores fríos al tercero."
+      }
+    },
+    {
+      "id": "pbf-beautiful-universe",
+      "number": 5,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Beautiful Universe",
+      "author": "Nicholas Gurewitch",
+      "type": "sorpresa",
+      "originalUrl": "https://pbfcomics.com/comics/beautiful-universe/",
+      "originalDate": "21 de julio de 2026",
+      "images": [
+        {
+          "src": "/comics/2026-12-24/pbf-beautiful-universe.png",
+          "alt": "The Perry Bible Fellowship Beautiful Universe: un personaje con cabeza de telescopio admira las estrellas y su pareja con cabeza de microscopio le responde desde una charca admirando lo microscópico",
+          "caption": "The Perry Bible Fellowship — «Beautiful Universe»."
+        }
+      ],
+      "translation": {
+        "intro": "Traducción al castellano (en orden de lectura).",
+        "lines": [
+          { "panel": "Viñeta 1", "speaker": "Personaje-telescopio", "text": "«Es un universo tan hermoso, cariño»." },
+          { "panel": "Viñeta 2", "speaker": "Personaje-microscopio", "text": "«De verdad que lo es»." }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Por qué te lo traigo hoy: The Perry Bible Fellowship (PBF), creado por Nicholas Gurewitch (ganador de premios Eisner e Ignatz), es uno de los webcomics de culto más admirados de internet. Su sello es una economía narrativa brutal —a menudo dos, tres o cuatro viñetas pintadas con estilos distintos cada vez— que oscila entre el humor negro más afilado, el absurdo surrealista y chispazos de pura ternura poética como este. Si te gustan Existential Comics, xkcd y Oglaf, PBF encaja como anillo al dedo.",
+        "miVision": "En la primera viñeta vemos la parte superior de otro tubo óptico en primer plano y asumimos de inmediato que la pareja está mirando las mismas estrellas con otro telescopio. El plano abierto de la segunda viñeta desmonta esa suposición con dulzura: su pareja es un microscopio, chapoteando en el barro de una charca para maravillarse con las algas y los microorganismos.",
+        "loQueIntentaPlasmar": "La idea es preciosa: el asombro ante el universo no exige mirar en la misma dirección ni a la misma escala. Lo inmensamente grande (el cosmos) y lo inmensamente pequeño (una gota de estanque) comparten la misma belleza —hasta el agua de la charca refleja el cielo estrellado—, y dos personas pueden amar el mundo desde ópticas opuestas y aun así entenderse por completo.",
+        "entreLineas": "Qué dice y qué se lee entre líneas: el giro no es macabro, sino tierno. La primera viñeta nos hace creer que ambos miran el cielo; la segunda revela que cada uno contempla el mundo a una escala distinta y, aun así, coinciden.",
+        "quePiensaLaGente": "Como PBF suele tener fama de giros oscuros o crueles, cuando Gurewitch publica una tira tierna y luminosa como «Beautiful Universe» desarma por completo a su comunidad. Muchos lectores comentaron que les encantó sentirse «engañados» esperando un remate macabro y encontrarse en cambio con una metáfora tan cálida sobre la ciencia, la curiosidad y el amor entre mentes distintas."
+      },
+      "surpriseNote": "Esta es la sorpresa de hoy. Si te ha gustado The Perry Bible Fellowship y quieres que entre en tu lista diaria junto a Existential Comics, xkcd, The Oatmeal, Oglaf y El Roto, dímelo en el chat y lo añado."
+    }
+  ]
+}
