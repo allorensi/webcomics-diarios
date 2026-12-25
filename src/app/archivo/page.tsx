@@ -18,10 +18,10 @@ export default async function ArchivePage() {
   return (
     <>
       <SiteHeader editions={editions} />
-      <main className="mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6">
-        <section className="comic-frame p-5">
-          <h1 className="font-display text-4xl">Archivo del kiosco</h1>
-          <p className="mt-3 font-serif text-lg leading-8">
+      <main className="mx-auto max-w-[1440px] space-y-6 px-4 py-6 sm:px-6">
+        <section>
+          <h1 className="font-display text-4xl sm:text-5xl">Archivo del kiosco</h1>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-ink-soft">
             Recorre las ediciones por fecha y filtra los webcomics por serie o por tipo:
             Estreno, Archivo, Sorpresa o Especial.
           </p>

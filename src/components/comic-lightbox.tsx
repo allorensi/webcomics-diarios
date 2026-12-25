@@ -41,9 +41,9 @@ export function ComicLightbox({
     <>
       <div className="flex flex-col gap-4">
         {images.map((image, index) => (
-          <figure key={image.src} className="comic-frame overflow-hidden bg-white">
+          <figure key={image.src} className="overflow-hidden rounded-2xl border border-rule bg-[#f7f2ea]">
             {failed[index] ? (
-              <div className="flex min-h-56 flex-col items-center justify-center gap-3 bg-paper-2 p-6 text-center">
+              <div className="flex min-h-56 flex-col items-center justify-center gap-3 bg-card-2 p-6 text-center">
                 <p className="font-display text-xl">La imagen no se ha podido cargar</p>
                 <p className="max-w-md text-sm text-muted">{image.alt}</p>
               </div>
@@ -58,13 +58,13 @@ export function ComicLightbox({
                 <img
                   src={image.src}
                   alt={image.alt}
-                  className="mx-auto h-auto w-full bg-white object-contain"
+                  className="mx-auto h-auto w-full object-contain"
                   onError={() => setFailed((current) => ({ ...current, [index]: true }))}
                 />
               </button>
             )}
             {image.caption ? (
-              <figcaption className="border-t-2 border-rule px-3 py-2 text-sm text-muted">
+              <figcaption className="border-t border-rule bg-card px-3 py-2 text-sm text-muted">
                 {image.caption}
                 {images.length > 1 ? ` · ${index + 1}/${images.length}` : ""}
               </figcaption>
@@ -104,7 +104,7 @@ function LightboxOverlay({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex flex-col bg-black/92 text-white"
+      className="fixed inset-0 z-50 flex flex-col bg-[#0c0907]/95 text-[#f6efe6]"
       role="dialog"
       aria-modal="true"
       aria-label={`Visor de ${title}`}
@@ -125,7 +125,7 @@ function LightboxOverlay({
         <button
           type="button"
           onClick={onClose}
-          className="border-2 border-white px-3 py-1 text-sm font-semibold"
+          className="rounded-full border border-[#f6efe6]/40 px-3 py-1 text-sm font-semibold"
         >
           Cerrar
         </button>
@@ -142,14 +142,14 @@ function LightboxOverlay({
         <div className="flex justify-center gap-3 px-4 py-3">
           <button
             type="button"
-            className="border-2 border-white px-3 py-1 text-sm"
+            className="rounded-full border border-[#f6efe6]/40 px-3 py-1 text-sm"
             onClick={() => onIndex((index - 1 + images.length) % images.length)}
           >
             Anterior
           </button>
           <button
             type="button"
-            className="border-2 border-white px-3 py-1 text-sm"
+            className="rounded-full border border-[#f6efe6]/40 px-3 py-1 text-sm"
             onClick={() => onIndex((index + 1) % images.length)}
           >
             Siguiente

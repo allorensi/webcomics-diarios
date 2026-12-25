@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { TypeBadge } from "./type-badge";
+import { ComicPreviewCard } from "./comic-preview-card";
 import { COMIC_TYPES, TYPE_LABELS, type ComicType } from "@/lib/types";
 import type { ArchivedComic } from "@/lib/editions";
 import type { Edition } from "@/lib/types";
@@ -32,7 +32,7 @@ export function ArchiveBrowser({
 
   return (
     <div className="space-y-8">
-      <section className="comic-frame p-4 sm:p-5">
+      <section className="editorial-card p-4 sm:p-5">
         <h2 className="font-display text-2xl">Buscar en el kiosco</h2>
         <div className="mt-4 grid gap-3 md:grid-cols-3">
           <label className="flex flex-col gap-1 text-sm font-semibold">
@@ -41,7 +41,7 @@ export function ArchiveBrowser({
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Título, serie o autor"
-              className="panel-rule bg-card px-3 py-2 font-normal"
+              className="rounded-xl border border-rule bg-card-2 px-3 py-2 font-normal"
             />
           </label>
           <label className="flex flex-col gap-1 text-sm font-semibold">
@@ -49,7 +49,7 @@ export function ArchiveBrowser({
             <select
               value={series}
               onChange={(event) => setSeries(event.target.value)}
-              className="panel-rule bg-card px-3 py-2 font-normal"
+              className="rounded-xl border border-rule bg-card-2 px-3 py-2 font-normal"
             >
               <option value="todas">Todas las series</option>
               {seriesOptions.map((name) => (
@@ -64,7 +64,7 @@ export function ArchiveBrowser({
             <select
               value={type}
               onChange={(event) => setType(event.target.value as "todos" | ComicType)}
-              className="panel-rule bg-card px-3 py-2 font-normal"
+              className="rounded-xl border border-rule bg-card-2 px-3 py-2 font-normal"
             >
               <option value="todos">Todos los tipos</option>
               {COMIC_TYPES.map((comicType) => (
@@ -84,14 +84,14 @@ export function ArchiveBrowser({
 
       <section>
         <h2 className="mb-3 font-display text-2xl">Ediciones</h2>
-        <ol className="grid gap-3">
+        <ol className="grid gap-3 md:grid-cols-2">
           {editions.map((edition) => (
             <li key={edition.slug}>
-              <Link href={`/edicion/${edition.slug}`} className="comic-frame block p-4 hover:bg-paper-2">
-                <p className="text-xs font-bold uppercase tracking-wide text-muted">
+              <Link href={`/edicion/${edition.slug}`} className="editorial-card block p-4">
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-muted">
                   {edition.kind === "especial" ? "Especial" : "Diaria"} · {edition.date}
                 </p>
-                <h3 className="font-display text-2xl">{edition.title}</h3>
+                <h3 className="mt-1 font-display text-2xl">{edition.title}</h3>
                 <p className="mt-1 text-sm text-muted">{edition.comics.length} webcomics</p>
               </Link>
             </li>
@@ -101,23 +101,10 @@ export function ArchiveBrowser({
 
       <section>
         <h2 className="mb-3 font-display text-2xl">Webcomics publicados</h2>
-        <ul className="grid gap-3">
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {filtered.map((comic) => (
-            <li key={`${comic.editionSlug}-${comic.id}`} className="comic-frame p-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="panel-rule bg-paper-2 px-2 py-0.5 text-xs font-bold">{comic.series}</span>
-                <TypeBadge type={comic.type} />
-              </div>
-              <h3 className="mt-2 font-display text-xl">{comic.title}</h3>
-              <p className="text-sm text-muted">
-                {comic.author} · {comic.editionTitle}
-              </p>
-              <Link
-                href={`/edicion/${comic.editionSlug}#${comic.id}`}
-                className="mt-2 inline-block text-sm font-semibold underline"
-              >
-                Leer en su edición
-              </Link>
+            <li key={`${comic.editionSlug}-${comic.id}`}>
+              <ComicPreviewCard comic={comic} editionSlug={comic.editionSlug} />
             </li>
           ))}
         </ul>

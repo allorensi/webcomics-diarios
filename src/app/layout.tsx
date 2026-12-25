@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
-import { Fraunces, Source_Sans_3, Source_Serif_4 } from "next/font/google";
+import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import { ThemeScript } from "@/components/theme-script";
 import "./globals.css";
 
-const fraunces = Fraunces({
+const playfair = Playfair_Display({
   subsets: ["latin"],
-  variable: "--font-fraunces",
+  variable: "--font-playfair",
 });
 
-const sourceSans = Source_Sans_3({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-source-sans",
-});
-
-const sourceSerif = Source_Serif_4({
-  subsets: ["latin"],
-  variable: "--font-source-serif",
+  variable: "--font-jakarta",
 });
 
 export const metadata: Metadata = {
@@ -31,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="es"
-      className={`${fraunces.variable} ${sourceSans.variable} ${sourceSerif.variable} h-full antialiased`}
+      className={`${playfair.variable} ${jakarta.variable} dark h-full antialiased`}
       suppressHydrationWarning
     >
       <head>

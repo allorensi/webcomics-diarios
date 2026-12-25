@@ -1,32 +1,33 @@
-"use client";
-
-import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { formatEditionChip } from "@/lib/format";
 import type { Edition } from "@/lib/types";
 
 export function EditionSwitcher({
   editions,
   currentSlug,
 }: {
-  editions: Pick<Edition, "slug" | "title">[];
+  editions: Pick<Edition, "slug" | "title" | "date" | "kind">[];
   currentSlug?: string;
 }) {
-  const router = useRouter();
-
   return (
-    <label className="flex min-w-0 flex-col gap-1 text-sm sm:flex-row sm:items-center">
-      <span className="shrink-0 font-semibold">Saltar a una edición</span>
-      <select
-        value={currentSlug ?? editions[0]?.slug}
-        onChange={(event) => router.push(`/edicion/${event.target.value}`)}
-        className="panel-rule w-full min-w-0 max-w-full flex-1 bg-card px-3 py-2 text-sm"
-        aria-label="Elegir edición"
-      >
-        {editions.map((edition) => (
-          <option key={edition.slug} value={edition.slug}>
-            {edition.slug} · {edition.title}
-          </option>
-        ))}
-      </select>
-    </label>
+    <nav aria-label="Ediciones" className="flex min-w-0 gap-2 overflow-x-auto pb-1">
+      {editions.map((edition) => {
+        const active = edition.slug === currentSlug;
+        return (
+          <Link
+            key={edition.slug}
+            href={`/edicion/${edition.slug}`}
+            aria-current={active ? "page" : undefined}
+            className={`shrink-0 rounded-full border px-3 py-1.5 text-sm font-semibold transition ${
+              active
+                ? "border-accent bg-accent text-[#1a120c]"
+                : "border-rule bg-card text-ink-soft hover:border-accent hover:text-ink"
+            }`}
+          >
+            {formatEditionChip(edition)}
+          </Link>
+        );
+      })}
+    </nav>
   );
 }

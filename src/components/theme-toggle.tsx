@@ -2,16 +2,17 @@
 
 export function ThemeToggle() {
   function toggle() {
-    const next = !document.documentElement.classList.contains("dark");
-    document.documentElement.classList.toggle("dark", next);
-    localStorage.setItem("theme", next ? "dark" : "light");
+    const nextLight = document.documentElement.classList.contains("dark");
+    document.documentElement.classList.toggle("light", nextLight);
+    document.documentElement.classList.toggle("dark", !nextLight);
+    localStorage.setItem("theme", nextLight ? "light" : "dark");
   }
 
   return (
     <button
       type="button"
       onClick={toggle}
-      className="panel-rule bg-card px-3 py-1.5 text-sm font-semibold tracking-wide hover:bg-paper-2"
+      className="rounded-full border border-rule bg-card px-3 py-1.5 text-sm font-semibold text-ink-soft hover:border-accent hover:text-ink"
       aria-label="Cambiar entre modo día y modo noche"
     >
       <span className="dark:hidden">Modo noche</span>

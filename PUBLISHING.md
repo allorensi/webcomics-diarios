@@ -114,6 +114,8 @@ Las ediciones se ordenan de más reciente a más antigua. Si el mismo día hay u
 
 Los cinco bloques de `analysis` son obligatorios. Cada línea de `translation.lines` necesita `text`.
 
+El `id` de cada webcomic debe ser único dentro de su edición y usar minúsculas con guiones, porque también es el slug de la ficha: `/edicion/2026-12-26/xkcd-3350`.
+
 ## 4. Comprobar y publicar
 
 ```bash
@@ -128,4 +130,4 @@ git commit -m "Publicar edición 2026-12-26"
 git push
 ```
 
-Vercel despliega la nueva edición en `/`, `/edicion/2026-12-26` y `/archivo`.
+Vercel despliega la nueva edición en `/`, `/edicion/2026-12-26`, cada ficha `/edicion/2026-12-26/<id>` y `/archivo`.

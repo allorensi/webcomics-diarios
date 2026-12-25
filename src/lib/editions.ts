@@ -51,6 +51,32 @@ export async function getEdition(slug: string): Promise<Edition | undefined> {
   return editions.find((edition) => edition.slug === slug);
 }
 
+export async function getComic(
+  editionSlug: string,
+  comicSlug: string,
+): Promise<{ edition: Edition; comic: Comic } | undefined> {
+  const edition = await getEdition(editionSlug);
+  const comic = edition?.comics.find((item) => item.id === comicSlug);
+  if (!edition || !comic) {
+    return undefined;
+  }
+  return { edition, comic };
+}
+
+export function getAdjacentComics(
+  edition: Edition,
+  comicSlug: string,
+): { previous?: Comic; next?: Comic } {
+  const index = edition.comics.findIndex((comic) => comic.id === comicSlug);
+  if (index === -1) {
+    return {};
+  }
+  return {
+    previous: edition.comics[index - 1],
+    next: edition.comics[index + 1],
+  };
+}
+
 export async function getAdjacentEditions(slug: string): Promise<{
   previous?: Edition;
   next?: Edition;

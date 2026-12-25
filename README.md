@@ -4,10 +4,11 @@ El kiosco de webcomics de Alex: cada mañana, una edición con la imagen de cada
 
 ## Qué incluye
 
-- Portada `/` con la última edición
-- Permalink `/edicion/[slug]`
+- Portada `/` con la última edición en una parrilla de fichas
+- Permalink de edición `/edicion/[slug]`
+- Ficha de cada webcomic `/edicion/[slug]/[comicSlug]`
 - Archivo `/archivo` con búsqueda por serie y tipo
-- Modo noche, visor a pantalla completa y diseño adaptable
+- Tema editorial oscuro por defecto, modo día, visor a pantalla completa y diseño adaptable
 
 ## Desarrollo
 
@@ -25,7 +26,7 @@ npm start
 
 ## Publicar una edición
 
-Las ediciones viven en `content/editions/<slug>.json` y las imágenes en `public/comics/<slug>/`. El esquema y los pasos están en [PUBLISHING.md](./PUBLISHING.md).
+Las ediciones viven en `content/editions/<slug>.json` y las imágenes en `public/comics/<slug>/`. El `id` de cada webcomic es también su slug de ficha. El esquema y los pasos están en [PUBLISHING.md](./PUBLISHING.md).
 
 ## Despliegue
 
