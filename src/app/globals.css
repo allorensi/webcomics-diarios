@@ -161,6 +161,187 @@ body {
   background: #f4efe6;
 }
 
+.edition-breakdown {
+  --lila: #c9a4ee;
+  --lila-ink: #f3e8ff;
+  --verde: #7dcea0;
+  --verde-ink: #e5f8ec;
+  --naranja: #f0a868;
+  --naranja-ink: #ffe8d2;
+  margin-top: 0.35rem;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.light .edition-breakdown {
+  --lila: #6d3f9a;
+  --lila-ink: #4c2774;
+  --verde: #1f7a45;
+  --verde-ink: #145c32;
+  --naranja: #b86a2e;
+  --naranja-ink: #8a4a18;
+}
+
+.edition-breakdown table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.edition-breakdown-row {
+  --row-accent: var(--lila);
+  --row-ink: var(--lila-ink);
+}
+
+.edition-breakdown-fijos {
+  --row-accent: var(--verde);
+  --row-ink: var(--verde-ink);
+}
+
+.edition-breakdown-recomendaciones {
+  --row-accent: var(--naranja);
+  --row-ink: var(--naranja-ink);
+}
+
+.edition-breakdown-row + .edition-breakdown-row th,
+.edition-breakdown-row + .edition-breakdown-row td {
+  border-top: 1px solid color-mix(in srgb, var(--rule) 82%, var(--row-accent));
+}
+
+.edition-breakdown-row th,
+.edition-breakdown-row td {
+  vertical-align: top;
+  text-align: left;
+}
+
+.edition-breakdown-row th {
+  width: 12.25rem;
+  padding: 0.7rem 0.85rem 0.7rem 0.9rem;
+  background: color-mix(in srgb, var(--row-accent) 16%, var(--card));
+  border-left: 4px solid var(--row-accent);
+  color: var(--row-ink);
+  font-weight: 700;
+}
+
+.edition-breakdown-row td {
+  padding: 0.62rem 0.85rem 0.7rem;
+  background: color-mix(in srgb, var(--row-accent) 7%, var(--card));
+}
+
+.edition-breakdown-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
+.edition-breakdown-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.edition-breakdown-count {
+  display: inline-flex;
+  min-width: 1.45rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--row-accent) 55%, transparent);
+  background: color-mix(in srgb, var(--row-accent) 22%, var(--card));
+  padding: 0.05rem 0.42rem;
+  color: var(--row-ink);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.edition-breakdown-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.edition-breakdown-chip {
+  display: inline-flex;
+  max-width: 100%;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--row-accent) 32%, var(--rule));
+  background: color-mix(in srgb, var(--card) 78%, var(--row-accent));
+  padding: 0.18rem 0.58rem;
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.edition-breakdown-chip:hover {
+  border-color: var(--row-accent);
+  color: var(--ink);
+}
+
+.edition-breakdown-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  border-radius: 999px;
+  padding: 0.02rem 0.32rem;
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.edition-breakdown-kind::before {
+  content: "";
+  width: 0.38rem;
+  height: 0.38rem;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.edition-breakdown-kind-estreno {
+  background: color-mix(in srgb, var(--verde) 22%, transparent);
+  color: var(--verde-ink);
+}
+
+.edition-breakdown-kind-archivo {
+  background: color-mix(in srgb, var(--muted) 16%, transparent);
+  color: var(--muted);
+}
+
+@media (max-width: 639px) {
+  .edition-breakdown table,
+  .edition-breakdown tbody,
+  .edition-breakdown-row,
+  .edition-breakdown-row th,
+  .edition-breakdown-row td {
+    display: block;
+    width: 100%;
+  }
+
+  .edition-breakdown-row th {
+    border-left-width: 4px;
+    padding-bottom: 0.45rem;
+  }
+
+  .edition-breakdown-row td {
+    padding-top: 0.5rem;
+  }
+
+  .edition-breakdown-row + .edition-breakdown-row td {
+    border-top: 0;
+  }
+}
+
 .amber-pill {
   display: inline-flex;
   align-items: center;
