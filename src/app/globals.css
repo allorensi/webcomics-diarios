@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --paper: #faf8f3;
+  --paper-2: #f3efe4;
+  --ink: #18181b;
+  --ink-soft: #3f3f46;
+  --rule: #18181b;
+  --card: #fffdf8;
+  --muted: #6b6458;
+  --accent: #b45309;
+  --shadow: 4px 4px 0 #18181b;
+}
+
+.dark {
+  --paper: #141311;
+  --paper-2: #1c1a17;
+  --ink: #f4f0e6;
+  --ink-soft: #d6d0c4;
+  --rule: #f4f0e6;
+  --card: #1b1916;
+  --muted: #a8a093;
+  --accent: #f0b429;
+  --shadow: 4px 4px 0 #f4f0e6;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-rule: var(--rule);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-source-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-source-sans), "Segoe UI", sans-serif;
+  background-image:
+    radial-gradient(color-mix(in srgb, var(--ink) 10%, transparent) 0.7px, transparent 0.7px);
+  background-size: 9px 9px;
+}
+
+::selection {
+  background: #f0b429;
+  color: #18181b;
+}
+
+.comic-frame {
+  border: 3px solid var(--rule);
+  box-shadow: var(--shadow);
+  background: var(--card);
+}
+
+.panel-rule {
+  border: 2px solid var(--rule);
+}
+
+.badge-estreno { background: #059669; color: white; }
+.badge-archivo { background: #d97706; color: #18181b; }
+.badge-sorpresa { background: #7c3aed; color: white; }
+.badge-especial { background: #e11d48; color: white; }
+
+.dark .badge-archivo { color: #18181b; }
