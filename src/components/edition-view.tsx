@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ComicPosterCard } from "./comic-poster-card";
 import { ComicPreviewCard } from "./comic-preview-card";
 import { formatEditionDate } from "@/lib/editions";
 import type { Comic, Edition } from "@/lib/types";
@@ -37,7 +38,7 @@ export function EditionView({
       </section>
 
       <section aria-label="Webcomics de esta edición">
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:hidden">
+        <div className="edition-readable-grid grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {edition.comics.map((comic) => (
             <ComicPreviewCard
               key={comic.id}
@@ -48,12 +49,12 @@ export function EditionView({
           ))}
         </div>
 
-        <div className="hidden lg:flex lg:flex-col lg:gap-4">
+        <div className="edition-poster-rows">
           {desktopRows.map((row, rowIndex) => (
             <div key={`row-${rowIndex}`} className="comic-edition-row">
               {row.map((comic) => (
                 <div key={comic.id} className="comic-edition-item">
-                  <ComicPreviewCard
+                  <ComicPosterCard
                     comic={comic}
                     editionSlug={edition.slug}
                     editionDate={edition.date}

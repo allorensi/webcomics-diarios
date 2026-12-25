@@ -168,7 +168,198 @@ body {
   -webkit-line-clamp: 2;
 }
 
-@media (min-width: 1024px) {
+.edition-poster-rows {
+  display: none;
+}
+
+.comic-poster-card {
+  position: relative;
+  isolation: isolate;
+  height: 410px;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--rule) 55%, #0b0806);
+  background: #16110d;
+  box-shadow:
+    0 0 0 1px rgba(255, 244, 230, 0.06),
+    var(--shadow);
+}
+
+.light .comic-poster-card {
+  border-color: #b9a48e;
+  background: #efe4d4;
+  box-shadow:
+    0 0 0 1px rgba(90, 62, 36, 0.12),
+    0 12px 28px rgba(48, 32, 18, 0.14);
+}
+
+.comic-poster-image,
+.comic-poster-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.comic-poster-image {
+  object-fit: cover;
+  object-position: top center;
+  transform: scale(1.01);
+  transition:
+    filter 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.comic-poster-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  text-align: center;
+  color: var(--muted);
+  background: var(--card-2);
+}
+
+.comic-poster-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0;
+  background:
+    linear-gradient(180deg, rgba(10, 7, 5, 0.16) 0%, rgba(10, 7, 5, 0.34) 46%, rgba(10, 7, 5, 0.52) 100%);
+  transition: opacity 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.comic-poster-hit {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.comic-poster-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  padding: 1.35rem 1.4rem 1.25rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.comic-poster-copy {
+  display: flex;
+  min-width: 20.5rem;
+  width: 100%;
+  flex-direction: column;
+  color: #fff8f1;
+}
+
+.comic-poster-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+}
+
+.comic-poster-title {
+  margin-top: 0.7rem;
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+
+.comic-poster-teaser {
+  display: -webkit-box;
+  margin-top: 0.85rem;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: rgba(255, 248, 241, 0.92);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.4);
+}
+
+.comic-poster-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.comic-poster-cta,
+.comic-poster-heart {
+  pointer-events: none;
+  position: relative;
+  z-index: 4;
+}
+
+.comic-poster-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #1a120c;
+  padding: 0.55rem 1.05rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+.comic-poster-cta:hover {
+  background: var(--accent-2);
+}
+
+.comic-poster-author {
+  min-width: 0;
+  margin-left: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.78rem;
+  color: rgba(255, 248, 241, 0.72);
+}
+
+.comic-tags-poster {
+  margin-top: 0.85rem;
+}
+
+.comic-tags-poster .amber-pill {
+  background: color-mix(in srgb, var(--accent) 28%, rgba(12, 8, 6, 0.55));
+  color: #ffd7ae;
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.comic-tags-poster .topic-pill {
+  background: rgba(12, 8, 6, 0.38);
+  color: #f3e6d8;
+  border-color: rgba(255, 248, 241, 0.22);
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .edition-readable-grid {
+    display: none;
+  }
+
+  .edition-poster-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
   .comic-edition-row {
     display: flex;
     align-items: stretch;
@@ -179,51 +370,62 @@ body {
   .comic-edition-item {
     flex: 1 1 0%;
     min-width: 0;
+    transition: flex-grow 320ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .comic-edition-item .comic-preview-image {
-    aspect-ratio: auto;
-    height: 11.25rem;
-  }
-}
-
-@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
-  .comic-edition-item {
-    transition: flex-grow 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  .comic-edition-row:has(.comic-edition-item:hover, .comic-edition-item:focus-within)
+    .comic-edition-item:hover,
+  .comic-edition-row:has(.comic-edition-item:hover, .comic-edition-item:focus-within)
+    .comic-edition-item:focus-within {
+    flex-grow: 2.25;
   }
 
-  .comic-edition-row:has(.comic-edition-item:hover) .comic-edition-item {
-    flex-grow: 0.87;
-  }
-
-  .comic-edition-row:has(.comic-edition-item:hover) .comic-edition-item:hover {
-    flex-grow: 2;
-  }
-
-  .comic-edition-item:hover .comic-preview-card {
-    transform: translateY(-2px);
+  .comic-poster-card:hover,
+  .comic-poster-card:focus-within {
     border-color: var(--accent);
-    box-shadow: var(--glow);
+    box-shadow:
+      0 0 0 2px color-mix(in srgb, var(--accent) 82%, white),
+      0 0 0 6px color-mix(in srgb, var(--accent) 22%, transparent),
+      var(--glow);
   }
 
-  .comic-edition-item:hover .comic-preview-teaser {
-    -webkit-line-clamp: 4;
+  .comic-poster-card:hover .comic-poster-image,
+  .comic-poster-card:focus-within .comic-poster-image {
+    filter: blur(8px) brightness(0.32);
+    transform: scale(1.08);
+  }
+
+  .comic-poster-card:hover .comic-poster-scrim,
+  .comic-poster-card:focus-within .comic-poster-scrim,
+  .comic-poster-card:hover .comic-poster-overlay,
+  .comic-poster-card:focus-within .comic-poster-overlay {
+    opacity: 1;
+  }
+
+  .comic-poster-card:hover .comic-poster-overlay,
+  .comic-poster-card:focus-within .comic-poster-overlay {
+    transition-delay: 70ms;
+  }
+
+  .comic-poster-card:hover .comic-poster-cta,
+  .comic-poster-card:focus-within .comic-poster-cta,
+  .comic-poster-card:hover .comic-poster-heart,
+  .comic-poster-card:focus-within .comic-poster-heart {
+    pointer-events: auto;
   }
 }
 
 @media (hover: none), (pointer: coarse) {
-  .comic-edition-item {
-    flex: 1 1 0%;
-    transition: none;
-  }
-
-  .comic-edition-row:has(.comic-edition-item:hover) .comic-edition-item,
-  .comic-edition-row .comic-edition-item:hover {
-    flex-grow: 1;
-  }
-
-  .comic-edition-item .comic-preview-card:hover,
   .comic-preview-card:hover {
     transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .comic-edition-item,
+  .comic-poster-image,
+  .comic-poster-scrim,
+  .comic-poster-overlay {
+    transition: none;
   }
 }
