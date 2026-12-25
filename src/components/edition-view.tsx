@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ComicPreviewCard } from "./comic-preview-card";
+import { EditionBreakdown, hasEditionBreakdown } from "./edition-breakdown";
 import { FeaturedComicCard } from "./featured-comic-card";
 import { formatEditionDate } from "@/lib/editions";
 import type { Comic, Edition } from "@/lib/types";
@@ -36,7 +37,11 @@ export function EditionView({
         <h1 className="font-display text-3xl leading-tight first-letter:uppercase sm:text-4xl">
           {formatEditionDate(edition.date)}
         </h1>
-        <p className="max-w-3xl text-base leading-7 text-ink-soft">{edition.summary}</p>
+        {hasEditionBreakdown(edition.comics) ? (
+          <EditionBreakdown editionSlug={edition.slug} comics={edition.comics} />
+        ) : (
+          <p className="max-w-3xl text-base leading-7 text-ink-soft">{edition.summary}</p>
+        )}
       </section>
 
       {featuredComics.length > 0 ? (

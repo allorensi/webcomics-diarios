@@ -36,7 +36,7 @@ El `slug` debe coincidir con el nombre del archivo:
 
 Las ediciones se ordenan de más reciente a más antigua. Si el mismo día hay una diaria y una especial, la especial aparece primero.
 
-Una edición diaria se presenta en **15 fichas** en 3 filas de 5, salvo que haya un webcomic con `destacado: true`. En ese caso la portada muestra primero una fila propia a ancho completo y debajo las 15 fichas. El `summary` debe describir esa composición.
+Una edición diaria se presenta en **15 fichas** en 3 filas de 5, salvo que haya un webcomic con `destacado: true`. En ese caso la portada muestra primero una fila propia a ancho completo y debajo las 15 fichas. El `summary` sigue usándose en metadatos y en el archivo. En `/` y `/edicion/[slug]`, debajo de la fecha, la portada genera sola una tabla de color a partir de `comics`: destacado (`destacado: true`), favoritos fijos (`estreno` o `archivo` no destacados) y recomendaciones (`sorpresa`).
 
 La edición `2026-12-25` tiene **16 webcomics**: 1 Dilbert destacado a ancho completo, 10 favoritos fijos (incluido Work Chronicles) y 5 recomendaciones. Debajo de Dilbert quedan 3 filas exactas de 5.
 
