@@ -13,7 +13,7 @@ export function FavoriteButton({
   comic: Comic;
   editionSlug: string;
   editionDate: string;
-  variant?: "icon" | "pill" | "poster";
+  variant?: "icon" | "pill";
 }) {
   const { isFavorite, toggleFavorite, ready } = useFavorites();
   const active = ready && isFavorite(editionSlug, comic.id);
@@ -23,24 +23,6 @@ export function FavoriteButton({
     event.preventDefault();
     event.stopPropagation();
     toggleFavorite({ comic, editionSlug, editionDate });
-  }
-
-  if (variant === "poster") {
-    return (
-      <button
-        type="button"
-        onClick={onClick}
-        aria-label={label}
-        aria-pressed={active}
-        className={`comic-poster-heart inline-flex h-10 w-10 items-center justify-center rounded-full border transition ${
-          active
-            ? "border-accent bg-accent text-[#1a120c]"
-            : "border-white/40 bg-black/30 text-white hover:border-accent hover:text-accent"
-        }`}
-      >
-        <HeartIcon filled={active} />
-      </button>
-    );
   }
 
   if (variant === "pill") {
