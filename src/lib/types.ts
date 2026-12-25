@@ -45,6 +45,7 @@ export type Comic = {
   titleEs?: string;
   author: string;
   type: ComicType;
+  tematica: string;
   originalUrl: string;
   originalDate?: string;
   warning?: string;
@@ -72,29 +73,25 @@ export type Edition = {
   comics: Comic[];
 };
 
-export type FavoriteSeries = {
-  name: string;
-  slug: string;
-};
-
-export const FAVORITE_SERIES: FavoriteSeries[] = [
-  { name: "Existential Comics", slug: "existential-comics" },
-  { name: "xkcd", slug: "xkcd" },
-  { name: "The Oatmeal", slug: "the-oatmeal" },
-  { name: "Oglaf", slug: "oglaf" },
-  { name: "El Roto", slug: "el-roto" },
-  { name: "The Perry Bible Fellowship", slug: "the-perry-bible-fellowship" },
-  { name: "Mr. Lovenstein", slug: "mr-lovenstein" },
-  { name: "Hark! A Vagrant", slug: "hark-a-vagrant" },
-  { name: "War and Peas", slug: "war-and-peas" },
-];
-
 export const TYPE_LABELS: Record<ComicType, string> = {
   estreno: "Estreno",
   archivo: "Archivo",
   sorpresa: "Sorpresa",
   especial: "Especial",
 };
+
+export const TYPE_PILLS: Record<ComicType, string> = {
+  estreno: "✦ Estreno hoy",
+  archivo: "✦ Archivo",
+  sorpresa: "✦ Sorpresa del día",
+  especial: "✦ Especial",
+};
+
+export const RETENTION_DAYS = 7;
+
+export function seriesRibbonClass(seriesSlug: string): string {
+  return `ribbon-series-${seriesSlug}`;
+}
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -149,6 +146,7 @@ function parseComic(value: unknown, path: string): Comic {
   assert(isString(value.title), `${path}.title es obligatorio`);
   assert(isString(value.author), `${path}.author es obligatorio`);
   assert(isComicType(value.type), `${path}.type no es válido`);
+  assert(isString(value.tematica) && value.tematica.length > 0, `${path}.tematica es obligatorio`);
   assert(isString(value.originalUrl), `${path}.originalUrl es obligatorio`);
   assert(Array.isArray(value.images), `${path}.images debe ser un array`);
   assert(isRecord(value.translation), `${path}.translation es obligatorio`);
@@ -188,6 +186,7 @@ function parseComic(value: unknown, path: string): Comic {
     titleEs: isString(value.titleEs) ? value.titleEs : undefined,
     author: value.author,
     type: value.type,
+    tematica: value.tematica,
     originalUrl: value.originalUrl,
     originalDate: isString(value.originalDate) ? value.originalDate : undefined,
     warning: isString(value.warning) ? value.warning : undefined,

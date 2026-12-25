@@ -7,7 +7,8 @@ El kiosco de webcomics de Alex: cada mañana, una edición con la imagen de cada
 - Portada `/` con la última edición en una parrilla de fichas
 - Permalink de edición `/edicion/[slug]`
 - Ficha de cada webcomic `/edicion/[slug]/[comicSlug]`
-- Archivo `/archivo` con búsqueda por serie y tipo
+- Favoritos `/favoritos` con copia permanente en el navegador, ficha completa y exportación/importación JSON
+- Archivo `/archivo` con búsqueda por serie, tipo y temática, limitado a los últimos 7 días
 - Tema editorial oscuro por defecto, modo día, visor a pantalla completa y diseño adaptable
 
 ## Desarrollo

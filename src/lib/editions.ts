@@ -1,7 +1,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { cacheLife } from "next/cache";
-import { parseEdition, type Comic, type Edition } from "./types";
+import { parseEdition, RETENTION_DAYS, type Comic, type Edition } from "./types";
 
 const EDITIONS_DIR = path.join(process.cwd(), "content/editions");
 
@@ -28,13 +28,31 @@ async function readEditionFile(filename: string): Promise<Edition> {
   return edition;
 }
 
+function shiftIsoDate(date: string, days: number): string {
+  const [year, month, day] = date.split("-").map(Number);
+  const shifted = new Date(Date.UTC(year, month - 1, day + days));
+  return shifted.toISOString().slice(0, 10);
+}
+
+export function retainRecentEditions(editions: Edition[]): Edition[] {
+  if (editions.length === 0) {
+    return editions;
+  }
+  const latestDate = editions.reduce(
+    (latest, edition) => (edition.date > latest ? edition.date : latest),
+    editions[0].date,
+  );
+  const cutoff = shiftIsoDate(latestDate, -(RETENTION_DAYS - 1));
+  return editions.filter((edition) => edition.date >= cutoff);
+}
+
 export async function getAllEditions(): Promise<Edition[]> {
   "use cache";
   cacheLife("max");
 
   const files = (await readdir(EDITIONS_DIR)).filter((file) => file.endsWith(".json"));
   const editions = await Promise.all(files.map(readEditionFile));
-  return editions.sort(compareEditions);
+  return retainRecentEditions(editions.sort(compareEditions));
 }
 
 export async function getLatestEdition(): Promise<Edition> {
@@ -108,14 +126,6 @@ export async function getAllComics(): Promise<ArchivedComic[]> {
       editionDate: edition.date,
     })),
   );
-}
-
-export async function getSeriesCounts(): Promise<Record<string, number>> {
-  const comics = await getAllComics();
-  return comics.reduce<Record<string, number>>((counts, comic) => {
-    counts[comic.seriesSlug] = (counts[comic.seriesSlug] ?? 0) + 1;
-    return counts;
-  }, {});
 }
 
 export function formatEditionDate(date: string): string {

@@ -26,10 +26,26 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura).",
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "Cuervo 1", "text": "«Suspiro.»" },
-          { "panel": "Viñeta 2", "speaker": "Cuervo 1", "text": "«Nunca hay suficiente tiempo en un día, ¿sabes?»" },
-          { "panel": "Viñeta 3", "speaker": "Cuervo 2", "text": "«Hoy nos hemos pasado tres horas gritándole a un halcón.»" },
-          { "panel": "Viñeta 4", "speaker": "Cuervo 1", "text": "«Y ni siquiera había terminado la mitad de eso.»" }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Cuervo 1",
+            "text": "«Suspiro.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Cuervo 1",
+            "text": "«Nunca hay suficiente tiempo en un día, ¿sabes?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Cuervo 2",
+            "text": "«Hoy nos hemos pasado tres horas gritándole a un halcón.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Cuervo 1",
+            "text": "«Y ni siquiera había terminado la mitad de eso.»"
+          }
         ]
       },
       "analysis": {
@@ -39,7 +55,8 @@
         "entreLineas": "El chiste no está solo en la pérdida de tiempo, sino en la falta total de arrepentimiento. El cuervo no dice «vaya, qué tontería»; dice que le faltó tiempo para seguir gritándole al halcón. Es una sátira de la queja moderna sobre la falta de horas, que muchas veces esconde que el problema no es el reloj, sino en qué lo invertimos. El dibujo refuerza esa idea: los pájaros pasan de primeros planos expresivos a dos puntitos perdidos en un cielo inmenso, como si el tiempo fuera mucho más grande que sus preocupaciones.",
         "quePiensaLaGente": "False Knees tiene fama entre sus lectores de humor tranquilo, observacional y muy ligado a la naturaleza; sus protagonistas suelen ser aves, ardillas y otros animales con preocupaciones muy humanas. No he podido consultar comentarios públicos específicos sobre esta tira concreta (la búsqueda de conversaciones en Reddit devolvió un error de acceso), así que esta valoración se refiere a la recepción general de la serie y no a opiniones verificadas sobre el #444."
       },
-      "surpriseNote": "Recomendación de la edición especial. Si te gusta False Knees, se puede añadir a la lista diaria."
+      "surpriseNote": "Recomendación de la edición especial. Si te gusta False Knees, se puede añadir a la lista diaria.",
+      "tematica": "Humor observacional"
     },
     {
       "id": "poorly-drawn-lines-philosophy",
@@ -61,12 +78,35 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura). Tira «Cat and Doug».",
         "lines": [
-          { "panel": "Título de la tira", "original": "CAT AND DOUG", "text": "«El gato y Doug»." },
-          { "panel": "Viñeta 1", "speaker": "Doug", "text": "«Nunca te rindas.»" },
-          { "panel": "Viñeta 2", "speaker": "Gato", "text": "«¿Esa es tu filosofía de vida?»" },
-          { "panel": "Viñeta 3", "speaker": "Doug", "text": "«No. Es solo cómo me siento respecto a las cosas.»" },
-          { "panel": "Viñeta 4", "speaker": "Doug", "text": "«Renuncié a la filosofía hace mucho tiempo.»" },
-          { "panel": "Pie de la imagen", "text": "poorlydrawnlines.com." }
+          {
+            "panel": "Título de la tira",
+            "original": "CAT AND DOUG",
+            "text": "«El gato y Doug»."
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Doug",
+            "text": "«Nunca te rindas.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Gato",
+            "text": "«¿Esa es tu filosofía de vida?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Doug",
+            "text": "«No. Es solo cómo me siento respecto a las cosas.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Doug",
+            "text": "«Renuncié a la filosofía hace mucho tiempo.»"
+          },
+          {
+            "panel": "Pie de la imagen",
+            "text": "poorlydrawnlines.com."
+          }
         ]
       },
       "analysis": {
@@ -76,7 +116,8 @@
         "entreLineas": "Hay una ironía doble. Primero, «nunca te rindas» choca con «renuncié a la filosofía»: Doug sí se rindió, pero solo ante el pensamiento sistemático. Segundo, al decir que «nunca te rindas» es solo cómo se siente y no su filosofía, separa la actitud vital de la reflexión sobre ella; vive según un principio que se niega a teorizar. El remate funciona porque es a la vez absurdo y bastante reconocible: mucha gente actúa con convicciones firmes y, cuando se le pide explicarlas, responde que no le va la filosofía.",
         "quePiensaLaGente": "Poorly Drawn Lines es muy popular por su humor absurdo, sus animales parlantes y sus giros nihilistas o existenciales; la serie «Cat and Doug» es una de sus parejas recurrentes. La página original carga los comentarios mediante JavaScript y no he podido consultar opiniones específicas sobre «Philosophy», así que no atribuyo a esta tira una recepción concreta que no he verificado."
       },
-      "surpriseNote": "Recomendación de la edición especial. Si te gusta Poorly Drawn Lines, se puede añadir a la lista diaria."
+      "surpriseNote": "Recomendación de la edición especial. Si te gusta Poorly Drawn Lines, se puede añadir a la lista diaria.",
+      "tematica": "Filosofía"
     },
     {
       "id": "hark-a-vagrant-42",
@@ -98,13 +139,41 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura).",
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "Rótulo / Hombre / Mujer", "text": "«TURÍN, 1889». «Entonces, ¿está dentro?» · «Sí, está dentro, por así decirlo. La segunda puerta a la izquierda.»" },
-          { "panel": "Viñeta 2", "speaker": "Overbeck / Nietzsche", "text": "«¡Nietzsche, mi buen amigo!» · «¡Overbeck! ¿Recibiste mi carta?»" },
-          { "panel": "Viñeta 3", "speaker": "Overbeck / Nietzsche", "text": "«Sí, la recibí, Friedrich. Sí, cosas interesantes. Cosas interesantes.» · «¡Oh, perfecto!» · «Eso pensé yo también.»" },
-          { "panel": "Viñeta 4", "speaker": "Overbeck / Nietzsche", "text": "«Así que... ¿vas a, eh, empezar a disparar a los antisemitas?» · «¡Ah, bien, leíste esa parte!» · «La leí. Era difícil pasarla por alto.» · «¿Has estado enviando unas cuantas de estas cartas?»" },
-          { "panel": "Viñeta 5", "speaker": "Overbeck / Nietzsche", "text": "«Escucha, muchacho, creo que no estás bien. ¿Qué te parece si vuelves conmigo, eh? Haremos que te examinen y estarás como nuevo en nada.» · «¡Tonterías! ¡Ejecutar los males de la sociedad es lo que hay que hacer! Además...»" },
-          { "panel": "Viñeta 6", "speaker": "Nietzsche / Overbeck", "text": "«Tengo un ejército.» · «Ya veo.»" },
-          { "panel": "Nota bajo la tira", "speaker": "Carta real de Nietzsche a Overbeck", "text": "«4 de enero de 1889. Al amigo Overbeck y a su esposa. Aunque hasta ahora has demostrado poca fe en mi capacidad de pagar, sigo esperando demostrar que soy alguien que paga sus deudas; por ejemplo, a ti. Justo ahora estoy haciendo que fusilen a todos los antisemitas. Dioniso.»" }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Rótulo / Hombre / Mujer",
+            "text": "«TURÍN, 1889». «Entonces, ¿está dentro?» · «Sí, está dentro, por así decirlo. La segunda puerta a la izquierda.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Overbeck / Nietzsche",
+            "text": "«¡Nietzsche, mi buen amigo!» · «¡Overbeck! ¿Recibiste mi carta?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Overbeck / Nietzsche",
+            "text": "«Sí, la recibí, Friedrich. Sí, cosas interesantes. Cosas interesantes.» · «¡Oh, perfecto!» · «Eso pensé yo también.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Overbeck / Nietzsche",
+            "text": "«Así que... ¿vas a, eh, empezar a disparar a los antisemitas?» · «¡Ah, bien, leíste esa parte!» · «La leí. Era difícil pasarla por alto.» · «¿Has estado enviando unas cuantas de estas cartas?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Overbeck / Nietzsche",
+            "text": "«Escucha, muchacho, creo que no estás bien. ¿Qué te parece si vuelves conmigo, eh? Haremos que te examinen y estarás como nuevo en nada.» · «¡Tonterías! ¡Ejecutar los males de la sociedad es lo que hay que hacer! Además...»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Nietzsche / Overbeck",
+            "text": "«Tengo un ejército.» · «Ya veo.»"
+          },
+          {
+            "panel": "Nota bajo la tira",
+            "speaker": "Carta real de Nietzsche a Overbeck",
+            "text": "«4 de enero de 1889. Al amigo Overbeck y a su esposa. Aunque hasta ahora has demostrado poca fe en mi capacidad de pagar, sigo esperando demostrar que soy alguien que paga sus deudas; por ejemplo, a ti. Justo ahora estoy haciendo que fusilen a todos los antisemitas. Dioniso.»"
+          }
         ]
       },
       "analysis": {
@@ -114,7 +183,8 @@
         "entreLineas": "El título, con la grafía «Neitzsche», promete que «los hombres pretenciosos podrán citarme hasta la náusea», una pulla contra quienes usan a Nietzsche como adorno intelectual. La tira contrapone al Nietzsche citado y monumental con un hombre enfermo, vulnerable y atendido por un amigo preocupado. También hay una lectura política: en su derrumbe, Nietzsche se declara enemigo de los antisemitas, lo que choca con el uso posterior que el nazismo hizo de su obra, apropiación en la que tuvo un papel su hermana Elisabeth. Overbeck, con su «ya veo» final, representa la tristeza de quien quiere ayudar y sabe que no será escuchado.",
         "quePiensaLaGente": "Hark! A Vagrant es muy apreciada por lectores de historia y literatura por su capacidad de humanizar a grandes figuras sin ridiculizarlas del todo, y las recopilaciones en libro consolidaron a Kate Beaton como una autora de referencia del cómic histórico humorístico. No he encontrado comentarios públicos específicos verificables sobre esta tira #42, así que la recepción descrita es la de la serie en general."
       },
-      "surpriseNote": "Recomendación de la edición especial. Hark! A Vagrant forma parte de la lista de favoritos diarios."
+      "surpriseNote": "Recomendación de la edición especial. Hark! A Vagrant forma parte de la lista de favoritos diarios.",
+      "tematica": "Historia y filosofía"
     },
     {
       "id": "dinosaur-comics-2200",
@@ -137,12 +207,36 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura). El autor lo presenta como un cómic de «comprar el sol».",
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "T-Rex / Dios", "text": "«¿Cuánto costaría comprar el sol, Dios?» · «NO CREO QUE ESTÉ EN VENTA, TÍO.» · «En serio.»" },
-          { "panel": "Viñeta 2", "speaker": "Dios / T-Rex", "text": "«MMMM, 80 BILLONES DE DÓLARES.» · «¡Eso no es tanto!»" },
-          { "panel": "Viñeta 3", "speaker": "Dios / T-Rex", "text": "«ESPERA, NO ESPECIFIQUÉ DE QUÉ NACIÓN SON LOS DÓLARES.» · «¿Dólares Awesomebux de T-Rex? ¡Tengo montones de esos!» · «NO, CREO QUE SERÁN GODBUX, Y EL TIPO DE CAMBIO DE LOS DÓLARES GODBUX ES DE INFINITO A UNO.» · «¡Venga ya, tío! ¡No quiero que esto sea algo raro! Solo quiero SER EL DUEÑO del SOL.» (Al fondo aparece un Utahraptor)." },
-          { "panel": "Viñeta 4", "speaker": "Utahraptor / T-Rex", "text": "«Vaya. ¡Hay algo diabólico en eso!» · «¿Diabólicamente genial?»" },
-          { "panel": "Viñeta 5", "speaker": "Utahraptor / T-Rex / Ambos", "text": "«No. No, creo que es del tipo normal. Bueno, ¡en fin! ¡Qué suerte que seas lo bastante pobre como para que no todas tus ambiciones puedan hacerse realidad!» · «¡Je! ¡Supongo que sí!» · «¡Ja, ja, ja!»" },
-          { "panel": "Viñeta 6", "speaker": "T-Rex", "text": "«...Vaya.»" }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "T-Rex / Dios",
+            "text": "«¿Cuánto costaría comprar el sol, Dios?» · «NO CREO QUE ESTÉ EN VENTA, TÍO.» · «En serio.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Dios / T-Rex",
+            "text": "«MMMM, 80 BILLONES DE DÓLARES.» · «¡Eso no es tanto!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Dios / T-Rex",
+            "text": "«ESPERA, NO ESPECIFIQUÉ DE QUÉ NACIÓN SON LOS DÓLARES.» · «¿Dólares Awesomebux de T-Rex? ¡Tengo montones de esos!» · «NO, CREO QUE SERÁN GODBUX, Y EL TIPO DE CAMBIO DE LOS DÓLARES GODBUX ES DE INFINITO A UNO.» · «¡Venga ya, tío! ¡No quiero que esto sea algo raro! Solo quiero SER EL DUEÑO del SOL.» (Al fondo aparece un Utahraptor)."
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Utahraptor / T-Rex",
+            "text": "«Vaya. ¡Hay algo diabólico en eso!» · «¿Diabólicamente genial?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Utahraptor / T-Rex / Ambos",
+            "text": "«No. No, creo que es del tipo normal. Bueno, ¡en fin! ¡Qué suerte que seas lo bastante pobre como para que no todas tus ambiciones puedan hacerse realidad!» · «¡Je! ¡Supongo que sí!» · «¡Ja, ja, ja!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "T-Rex",
+            "text": "«...Vaya.»"
+          }
         ],
         "altText": {
           "label": "Texto alternativo / Alt-text",
@@ -157,7 +251,8 @@
         "entreLineas": "Que Dios invente los «Godbux» con cambio infinito sugiere que hay cosas que no tienen precio, por mucho dinero que se ofrezca. Utahraptor introduce la moral sin sermón: lo diabólico no es la grandeza del deseo, sino la voluntad de apropiarse de lo común. El texto alternativo, «...ay, eso me dolió», confirma que el insulto amable de la última viñeta le llega tarde pero certero. El propio autor comentó bajo la tira que era como el séptimo cómic de «comprar el sol» que empezaba, y bromeó con que quizá era un supervillano.",
         "quePiensaLaGente": "Dinosaur Comics tiene una comunidad fiel que valora precisamente su formato fijo y la creatividad de los diálogos; muchos lectores siguen la serie por las ocurrencias de T-Rex y por los textos alternativos, que suelen añadir un segundo chiste. No he podido verificar comentarios públicos concretos sobre el #2200, así que no le atribuyo una recepción específica."
       },
-      "surpriseNote": "Recomendación de la edición especial. Si te gusta Dinosaur Comics, se puede añadir a la lista diaria."
+      "surpriseNote": "Recomendación de la edición especial. Si te gusta Dinosaur Comics, se puede añadir a la lista diaria.",
+      "tematica": "Humor absurdo"
     },
     {
       "id": "war-and-peas-kevin",
@@ -179,11 +274,30 @@
       "translation": {
         "intro": "Traducción al castellano (en orden de lectura).",
         "lines": [
-          { "panel": "Viñeta 1", "speaker": "Kevin", "text": "«Dios, ¿qué tiempo va a hacer hoy?»" },
-          { "panel": "Viñeta 2", "speaker": "Voz desde el cielo", "text": "«Bien, Kevin. Muy soleado.»" },
-          { "panel": "Viñeta 3", "speaker": "Voz desde el cielo", "text": "«Desde luego, no vienen inundaciones ni nada.»" },
-          { "panel": "Viñeta 4", "speaker": "Kevin", "text": "«Genial.» (Detrás de él, los animales suben en fila al arca de Noé)." },
-          { "panel": "Pie de la imagen", "text": "War and Peas." }
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Kevin",
+            "text": "«Dios, ¿qué tiempo va a hacer hoy?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Voz desde el cielo",
+            "text": "«Bien, Kevin. Muy soleado.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Voz desde el cielo",
+            "text": "«Desde luego, no vienen inundaciones ni nada.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Kevin",
+            "text": "«Genial.» (Detrás de él, los animales suben en fila al arca de Noé)."
+          },
+          {
+            "panel": "Pie de la imagen",
+            "text": "War and Peas."
+          }
         ]
       },
       "analysis": {
@@ -193,7 +307,8 @@
         "entreLineas": "La frase «desde luego, no vienen inundaciones ni nada» es una negación que delata: nadie había hablado de inundaciones. Dios parece mentir a Kevin, o al menos tranquilizarle justo antes del diluvio, mientras el resto de la creación se prepara. Kevin, ajeno, se convierte en la imagen de quien confía en una autoridad que no le cuenta toda la verdad. El humor es oscuro porque el final de Kevin se intuye sin mostrarse, y ligero porque él se va con una pelota de playa y un «genial».",
         "quePiensaLaGente": "War and Peas tiene un público amplio en redes y en libro, y sus autores la incluyen entre sus mejores tiras: la página la etiqueta como parte de su selección «best-of-2020». Los comentarios de la web se cargan con JavaScript y no he podido consultar opiniones específicas sobre esta tira, así que esa selección es el único indicio de recepción que he verificado."
       },
-      "surpriseNote": "Recomendación de la edición especial. War and Peas forma parte de la lista de favoritos diarios."
+      "surpriseNote": "Recomendación de la edición especial. War and Peas forma parte de la lista de favoritos diarios.",
+      "tematica": "Humor negro"
     }
   ]
 }
