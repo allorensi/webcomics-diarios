@@ -1,8 +1,10 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import {
+  BlobNotFoundError,
   BlobPreconditionFailedError,
   get,
+  head,
   put,
 } from "@vercel/blob";
 import {
@@ -41,30 +43,50 @@ export function hasFavoritesBlobStorage(): boolean {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 }
 
-async function readBlobText(pathname: string): Promise<{ text: string; etag: string } | null> {
+async function readStoreEtag(): Promise<string | null> {
+  try {
+    const metadata = await head(FAVORITES_BLOB_PATH);
+    return metadata.etag || null;
+  } catch (error) {
+    if (error instanceof BlobNotFoundError) {
+      return null;
+    }
+    throw error;
+  }
+}
+
+async function readBlobText(pathname: string): Promise<string | null> {
   const result = await get(pathname, { access: "private", useCache: false });
   if (!result || result.statusCode !== 200 || !result.stream) {
     return null;
   }
-  return {
-    text: await new Response(result.stream).text(),
-    etag: result.blob.etag,
-  };
+  return new Response(result.stream).text();
 }
 
 export async function readFavoritesStore(): Promise<{ store: FavoritesStore; etag: string | null }> {
-  const blob = await readBlobText(FAVORITES_BLOB_PATH);
-  if (!blob) {
-    return { store: emptyFavoritesStore(), etag: null };
+  for (let attempt = 0; attempt < 4; attempt += 1) {
+    const etag = await readStoreEtag();
+    if (!etag) {
+      return { store: emptyFavoritesStore(), etag: null };
+    }
+    const text = await readBlobText(FAVORITES_BLOB_PATH);
+    const latestEtag = await readStoreEtag();
+    if (latestEtag !== etag) {
+      continue;
+    }
+    if (!text) {
+      return { store: emptyFavoritesStore(), etag };
+    }
+    try {
+      return {
+        store: parseFavoritesStore(JSON.parse(text) as unknown),
+        etag,
+      };
+    } catch {
+      return { store: emptyFavoritesStore(), etag };
+    }
   }
-  try {
-    return {
-      store: parseFavoritesStore(JSON.parse(blob.text) as unknown),
-      etag: blob.etag,
-    };
-  } catch {
-    return { store: emptyFavoritesStore(), etag: blob.etag };
-  }
+  throw new Error("No se pudo leer una versión estable del almacén de favoritos.");
 }
 
 async function writeFavoritesStore(store: FavoritesStore, etag: string | null): Promise<void> {
@@ -118,7 +140,9 @@ async function mutateStore(
     } catch (error) {
       const conflict =
         error instanceof BlobPreconditionFailedError ||
-        (error instanceof Error && /overwrite|exists|precondition/i.test(error.message));
+        (error instanceof Error &&
+          (error.name === "BlobPreconditionFailedError" ||
+            /overwrite|exists|precondition|etag mismatch/i.test(error.message)));
       if (!conflict || attempt === 5) {
         throw error;
       }
