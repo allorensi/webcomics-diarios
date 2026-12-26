@@ -18,7 +18,8 @@ export default async function FavoritesPage() {
           <h1 className="font-display text-4xl sm:text-5xl">Favoritos</h1>
           <p className="mt-3 max-w-3xl text-base leading-7 text-ink-soft">
             Los webcomics que guardas aquí se quedan para siempre, con su imagen,
-            traducción y análisis, aunque la edición diaria salga de la ventana de 7 días.
+            traducción y análisis, y se sincronizan entre el ordenador y el móvil
+            aunque la edición diaria salga de la ventana de 7 días.
           </p>
         </section>
         <FavoritesBrowser />

@@ -22,7 +22,7 @@ export function FavoritesBrowser() {
 
   async function onImportFile(file: File) {
     const raw = await file.text();
-    const result = importJson(raw);
+    const result = await importJson(raw);
     setMessage(result.ok ? `Se importaron ${result.count} favoritos.` : result.error);
   }
 
@@ -32,8 +32,8 @@ export function FavoritesBrowser() {
         <p className="text-sm text-muted">
           {ready
             ? favorites.length === 1
-              ? "1 webcomic guardado. Se conserva aunque la edición diaria se archive."
-              : `${favorites.length} webcomics guardados. Se conservan aunque la edición diaria se archive.`
+              ? "1 webcomic guardado. Se sincroniza entre dispositivos y se conserva aunque la edición diaria se archive."
+              : `${favorites.length} webcomics guardados. Se sincronizan entre dispositivos y se conservan aunque la edición diaria se archive.`
             : "Cargando favoritos…"}
         </p>
         <div className="flex flex-wrap items-center gap-2 text-sm">
@@ -72,7 +72,8 @@ export function FavoritesBrowser() {
           <p className="mt-3 max-w-2xl leading-7 text-ink-soft">
             Pulsa el corazón en cualquier ficha o en la página de un webcomic para
             guardarlo aquí. Cada favorito conserva su imagen, la traducción y el
-            análisis completo, aunque la edición diaria salga de la ventana de 7 días.
+            análisis completo, se sincroniza entre dispositivos y sigue disponible
+            aunque la edición diaria salga de la ventana de 7 días.
           </p>
         </section>
       ) : (

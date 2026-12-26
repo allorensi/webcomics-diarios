@@ -4,35 +4,27 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useMemo,
   useSyncExternalStore,
   type ReactNode,
 } from "react";
-import { comicTeaser, favoriteKey } from "./format";
-import type { Comic, ComicAnalysis, ComicImage, ComicTranslation, ComicType } from "./types";
+import { favoriteKey } from "./format";
+import {
+  FAVORITES_MIGRATED_KEY,
+  FAVORITES_PENDING_KEY,
+  FAVORITES_STORAGE_KEY,
+  isRecord,
+  parseFavoriteList,
+  parseSnapshot,
+  snapshotFromComic,
+  type FavoriteSnapshot,
+  type PendingFavoriteOp,
+} from "./favorites-snapshot";
+import type { Comic } from "./types";
 
-export const FAVORITES_STORAGE_KEY = "webcomics-diarios:favorites:v1";
-
-export type FavoriteSnapshot = {
-  key: string;
-  editionSlug: string;
-  editionDate: string;
-  comicSlug: string;
-  serie: string;
-  titulo: string;
-  autor: string;
-  tipo: ComicType;
-  tematica: string;
-  url: string;
-  images: ComicImage[];
-  resumen_card: string;
-  traduccion: ComicTranslation;
-  texto_alternativo?: ComicTranslation["altText"];
-  nota_traduccion?: string;
-  analisis: ComicAnalysis;
-  savedAt: string;
-  comic: Comic;
-};
+export { FAVORITES_STORAGE_KEY, snapshotFromComic };
+export type { FavoriteSnapshot };
 
 type FavoritesContextValue = {
   favorites: FavoriteSnapshot[];
@@ -45,112 +37,27 @@ type FavoritesContextValue = {
   }) => void;
   getFavorite: (key: string) => FavoriteSnapshot | undefined;
   exportJson: () => string;
-  importJson: (raw: string) => { ok: true; count: number } | { ok: false; error: string };
+  importJson: (raw: string) => Promise<{ ok: true; count: number } | { ok: false; error: string }>;
+};
+
+type FavoritesApiResponse = {
+  ok: boolean;
+  storage?: string;
+  favorites?: unknown;
+  message?: string;
 };
 
 const FavoritesContext = createContext<FavoritesContextValue | null>(null);
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray(value);
-}
-
-export function snapshotFromComic(
-  comic: Comic,
-  editionSlug: string,
-  editionDate: string,
-  savedAt = new Date().toISOString(),
-): FavoriteSnapshot {
-  return {
-    key: favoriteKey(editionSlug, comic.id),
-    editionSlug,
-    editionDate,
-    comicSlug: comic.id,
-    serie: comic.series,
-    titulo: comic.title,
-    autor: comic.author,
-    tipo: comic.type,
-    tematica: comic.tematica,
-    url: comic.originalUrl,
-    images: comic.images,
-    resumen_card: comic.resumenCard ?? comicTeaser(comic.analysis.miVision),
-    traduccion: comic.translation,
-    texto_alternativo: comic.translation.altText,
-    nota_traduccion: comic.translation.note,
-    analisis: comic.analysis,
-    savedAt,
-    comic,
-  };
-}
-
-function comicFromSnapshot(value: Record<string, unknown>): Comic | null {
-  if (isRecord(value.comic) && typeof value.comic.id === "string" && typeof value.comic.series === "string") {
-    return value.comic as Comic;
-  }
-  if (
-    typeof value.comicSlug !== "string" ||
-    typeof value.serie !== "string" ||
-    typeof value.titulo !== "string" ||
-    typeof value.autor !== "string" ||
-    typeof value.tematica !== "string" ||
-    typeof value.url !== "string" ||
-    !Array.isArray(value.images) ||
-    !isRecord(value.traduccion) ||
-    !isRecord(value.analisis)
-  ) {
-    return null;
-  }
-  const tipo = value.tipo;
-  if (tipo !== "estreno" && tipo !== "archivo" && tipo !== "sorpresa" && tipo !== "especial") {
-    return null;
-  }
-  return {
-    id: value.comicSlug,
-    number: typeof value.number === "number" ? value.number : 0,
-    series: value.serie,
-    seriesSlug: typeof value.seriesSlug === "string" ? value.seriesSlug : value.serie.toLowerCase(),
-    title: value.titulo,
-    author: value.autor,
-    type: tipo,
-    tematica: value.tematica,
-    originalUrl: value.url,
-    images: value.images as Comic["images"],
-    translation: value.traduccion as Comic["translation"],
-    analysis: value.analisis as Comic["analysis"],
-  };
-}
-
-function parseSnapshot(value: unknown): FavoriteSnapshot | null {
-  if (!isRecord(value)) return null;
-  if (typeof value.editionSlug !== "string" || typeof value.comicSlug !== "string") {
-    return null;
-  }
-  const comic = comicFromSnapshot(value);
-  if (!comic) return null;
-  const editionDate = typeof value.editionDate === "string" ? value.editionDate : "";
-  return snapshotFromComic(
-    comic,
-    value.editionSlug,
-    editionDate,
-    typeof value.savedAt === "string" ? value.savedAt : new Date().toISOString(),
-  );
-}
-
 const FAVORITES_EVENT = "webcomics-diarios:favorites";
 const EMPTY_FAVORITES: FavoriteSnapshot[] = [];
 let cachedRaw = "";
 let cachedFavorites: FavoriteSnapshot[] = EMPTY_FAVORITES;
+let syncEpoch = 0;
+let syncInFlight: Promise<void> | null = null;
 
 function parseRaw(raw: string): FavoriteSnapshot[] {
   try {
-    const parsed: unknown = JSON.parse(raw);
-    const list = Array.isArray(parsed)
-      ? parsed
-      : isRecord(parsed) && Array.isArray(parsed.favorites)
-        ? parsed.favorites
-        : [];
-    return list
-      .map(parseSnapshot)
-      .filter((item): item is FavoriteSnapshot => item !== null);
+    return parseFavoriteList(JSON.parse(raw) as unknown);
   } catch {
     return [];
   }
@@ -187,12 +94,187 @@ function writeStorage(favorites: FavoriteSnapshot[]) {
   window.dispatchEvent(new Event(FAVORITES_EVENT));
 }
 
+function readPending(): PendingFavoriteOp[] {
+  try {
+    const parsed: unknown = JSON.parse(localStorage.getItem(FAVORITES_PENDING_KEY) ?? "[]");
+    if (!Array.isArray(parsed)) {
+      return [];
+    }
+    return parsed.flatMap((item): PendingFavoriteOp[] => {
+      if (!isRecord(item) || (item.op !== "add" && item.op !== "remove")) {
+        return [];
+      }
+      if (item.op === "remove" && typeof item.key === "string") {
+        return [{ op: "remove", key: item.key }];
+      }
+      const favorite = parseSnapshot(item.favorite);
+      return favorite ? [{ op: "add", favorite }] : [];
+    });
+  } catch {
+    return [];
+  }
+}
+
+function writePending(ops: PendingFavoriteOp[]) {
+  localStorage.setItem(FAVORITES_PENDING_KEY, JSON.stringify(ops));
+}
+
+function enqueuePending(op: PendingFavoriteOp) {
+  const next = readPending().filter((item) => {
+    const key = item.op === "add" ? item.favorite.key : item.key;
+    const incoming = op.op === "add" ? op.favorite.key : op.key;
+    return key !== incoming;
+  });
+  next.push(op);
+  writePending(next);
+}
+
+function isMigrated(): boolean {
+  return localStorage.getItem(FAVORITES_MIGRATED_KEY) === "1";
+}
+
+function markMigrated() {
+  localStorage.setItem(FAVORITES_MIGRATED_KEY, "1");
+}
+
+async function readApi(response: Response): Promise<FavoritesApiResponse> {
+  try {
+    return (await response.json()) as FavoritesApiResponse;
+  } catch {
+    return { ok: false };
+  }
+}
+
+function applyServerFavorites(payload: FavoritesApiResponse, epoch: number) {
+  if (epoch !== syncEpoch || !payload.ok || !Array.isArray(payload.favorites)) {
+    return false;
+  }
+  writeStorage(parseFavoriteList(payload.favorites));
+  return true;
+}
+
+async function replayPending(): Promise<boolean> {
+  const pending = readPending();
+  if (pending.length === 0) {
+    return true;
+  }
+  for (const op of pending) {
+    const response =
+      op.op === "add"
+        ? await fetch("/api/favorites", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ favorite: op.favorite }),
+            cache: "no-store",
+          })
+        : await fetch(`/api/favorites?key=${encodeURIComponent(op.key)}`, {
+            method: "DELETE",
+            cache: "no-store",
+          });
+    const payload = await readApi(response);
+    if (payload.storage === "unavailable") {
+      return false;
+    }
+    if (!payload.ok) {
+      return false;
+    }
+  }
+  writePending([]);
+  return true;
+}
+
+async function syncFavoritesFromServer() {
+  const epoch = ++syncEpoch;
+  const local = getClientSnapshot();
+  try {
+    const replayed = await replayPending();
+    if (!replayed) {
+      return;
+    }
+
+    if (!isMigrated() && local.length > 0) {
+      const mergeResponse = await fetch("/api/favorites", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ favorites: local }),
+        cache: "no-store",
+      });
+      const merged = await readApi(mergeResponse);
+      if (merged.storage === "unavailable") {
+        return;
+      }
+      if (applyServerFavorites(merged, epoch)) {
+        markMigrated();
+      }
+      return;
+    }
+
+    const response = await fetch("/api/favorites", { cache: "no-store" });
+    const payload = await readApi(response);
+    if (payload.storage === "unavailable") {
+      return;
+    }
+    if (applyServerFavorites(payload, epoch)) {
+      markMigrated();
+    }
+  } catch {
+    // Keep the local cache if the network or API is unavailable.
+  }
+}
+
+function requestSync() {
+  if (!syncInFlight) {
+    syncInFlight = syncFavoritesFromServer().finally(() => {
+      syncInFlight = null;
+    });
+  }
+  return syncInFlight;
+}
+
+async function mutateRemote(
+  request: () => Promise<Response>,
+  fallbackOp: PendingFavoriteOp,
+) {
+  const epoch = ++syncEpoch;
+  try {
+    const response = await request();
+    const payload = await readApi(response);
+    if (payload.storage === "unavailable" || !payload.ok) {
+      enqueuePending(fallbackOp);
+      return;
+    }
+    writePending(readPending().filter((item) => {
+      const key = item.op === "add" ? item.favorite.key : item.key;
+      const done = fallbackOp.op === "add" ? fallbackOp.favorite.key : fallbackOp.key;
+      return key !== done;
+    }));
+    applyServerFavorites(payload, epoch);
+    markMigrated();
+  } catch {
+    enqueuePending(fallbackOp);
+  }
+}
+
 export function FavoritesProvider({ children }: { children: ReactNode }) {
   const favorites = useSyncExternalStore(subscribe, getClientSnapshot, getServerSnapshot);
   const ready = true;
 
-  const persist = useCallback((next: FavoriteSnapshot[]) => {
-    writeStorage(next);
+  useEffect(() => {
+    void requestSync();
+    const onFocus = () => {
+      void requestSync();
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === "visible") {
+        void requestSync();
+      }
+    };
+    window.addEventListener("focus", onFocus);
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      window.removeEventListener("focus", onFocus);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
   }, []);
 
   const isFavorite = useCallback(
@@ -205,12 +287,32 @@ export function FavoritesProvider({ children }: { children: ReactNode }) {
     (input: { comic: Comic; editionSlug: string; editionDate: string }) => {
       const key = favoriteKey(input.editionSlug, input.comic.id);
       const exists = favorites.some((item) => item.key === key);
-      const next = exists
-        ? favorites.filter((item) => item.key !== key)
-        : [snapshotFromComic(input.comic, input.editionSlug, input.editionDate), ...favorites];
-      persist(next);
+      if (exists) {
+        writeStorage(favorites.filter((item) => item.key !== key));
+        void mutateRemote(
+          () =>
+            fetch(`/api/favorites?key=${encodeURIComponent(key)}`, {
+              method: "DELETE",
+              cache: "no-store",
+            }),
+          { op: "remove", key },
+        );
+        return;
+      }
+      const favorite = snapshotFromComic(input.comic, input.editionSlug, input.editionDate);
+      writeStorage([favorite, ...favorites]);
+      void mutateRemote(
+        () =>
+          fetch("/api/favorites", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ favorite }),
+            cache: "no-store",
+          }),
+        { op: "add", favorite },
+      );
     },
-    [favorites, persist],
+    [favorites],
   );
 
   const getFavorite = useCallback(
@@ -221,20 +323,16 @@ export function FavoritesProvider({ children }: { children: ReactNode }) {
   const exportJson = useCallback(() => JSON.stringify(favorites, null, 2), [favorites]);
 
   const importJson = useCallback(
-    (raw: string) => {
+    async (raw: string) => {
       try {
         const parsed: unknown = JSON.parse(raw);
-        const list = Array.isArray(parsed)
-          ? parsed
-          : isRecord(parsed) && Array.isArray(parsed.favorites)
-            ? parsed.favorites
-            : null;
-        if (!list) {
+        const imported = parseFavoriteList(parsed);
+        if (
+          imported.length === 0 &&
+          !(Array.isArray(parsed) || (isRecord(parsed) && Array.isArray(parsed.favorites)))
+        ) {
           return { ok: false as const, error: "El JSON no contiene una lista de favoritos." };
         }
-        const imported = list
-          .map(parseSnapshot)
-          .filter((item): item is FavoriteSnapshot => item !== null);
         if (imported.length === 0) {
           return { ok: false as const, error: "No se encontró ningún favorito válido." };
         }
@@ -242,13 +340,35 @@ export function FavoritesProvider({ children }: { children: ReactNode }) {
         for (const item of imported) {
           merged.set(item.key, item);
         }
-        persist(Array.from(merged.values()));
+        writeStorage(Array.from(merged.values()));
+        const epoch = ++syncEpoch;
+        try {
+          const response = await fetch("/api/favorites", {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ favorites: imported }),
+            cache: "no-store",
+          });
+          const payload = await readApi(response);
+          if (payload.storage === "unavailable" || !payload.ok) {
+            for (const favorite of imported) {
+              enqueuePending({ op: "add", favorite });
+            }
+          } else {
+            applyServerFavorites(payload, epoch);
+            markMigrated();
+          }
+        } catch {
+          for (const favorite of imported) {
+            enqueuePending({ op: "add", favorite });
+          }
+        }
         return { ok: true as const, count: imported.length };
       } catch {
         return { ok: false as const, error: "No se pudo leer el JSON." };
       }
     },
-    [favorites, persist],
+    [favorites],
   );
 
   const value = useMemo(
