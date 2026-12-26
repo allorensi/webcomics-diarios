@@ -147,7 +147,7 @@ node scripts/prune-editions.mjs --dry-run
 node scripts/prune-editions.mjs
 ```
 
-El script borra los JSON de `content/editions/` y las carpetas `public/comics/<slug>/` cuya fecha quede fuera de esa ventana. Los webcomics que Alex haya guardado en **Favoritos** conservan su propia copia en el navegador (imagen, traducción y análisis) y siguen siendo legibles aunque la edición diaria se haya podado.
+El script borra los JSON de `content/editions/` y las carpetas `public/comics/<slug>/` cuya fecha quede fuera de esa ventana. Los webcomics que Alex haya guardado en **Favoritos** conservan su propia copia sincronizada (imagen permanente, traducción y análisis) y siguen siendo legibles aunque la edición diaria se haya podado.
 
 ## 6. Comprobar y publicar
 

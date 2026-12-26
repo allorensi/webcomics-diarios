@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * Borra ediciones y carpetas de imágenes fuera de la ventana de 7 días.
- * Los favoritos del navegador conservan su propia copia y no dependen de estos archivos.
+ * Los favoritos conservan su propia copia (texto en el almacén sincronizado e
+ * imágenes permanentes) y no dependen de estos archivos.
  *
  * Uso:
  *   node scripts/prune-editions.mjs
@@ -87,5 +88,5 @@ if (await exists(COMICS_DIR)) {
 }
 
 console.log(
-  "Los webcomics guardados en Favoritos conservan su propia copia en el navegador y siguen siendo legibles aunque se pode la edición.",
+  "Los webcomics guardados en Favoritos conservan su propia copia (ficha e imágenes permanentes) y siguen siendo legibles aunque se pode la edición.",
 );
