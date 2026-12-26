@@ -1,0 +1,992 @@
+{
+  "slug": "2026-12-26",
+  "date": "2026-12-26",
+  "kind": "diaria",
+  "title": "Webcomics del día — 26 de diciembre de 2026",
+  "summary": "Edición del 26 de diciembre con 16 webcomics: Dilbert destacado a ancho completo (consultoría desde el más allá), los 10 favoritos fijos de archivo (El Roto, xkcd, Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles) y 5 recomendaciones sorpresa (Indexed, SMBC, Gunshow, CommitStrip y Wondermark).",
+  "checkedAt": "26 de diciembre de 2026, 08:45 CET",
+  "comics": [
+    {
+      "id": "dilbert-2010-02-15-afterlife-consultant",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "Afterlife Consultant",
+      "titleEs": "Consultor del más allá",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Sátira corporativa",
+      "originalUrl": "https://dilbert.com/strip/2010-02-15",
+      "originalDate": "15 de febrero de 2010",
+      "destacado": true,
+      "resumenCard": "El jefe con pelo puntiagudo regresa del más allá convencido de que el infierno tiene mucho que enseñar sobre gestión empresarial… y se trae a un demonio como consultor para presionar a Dilbert con los informes de estado.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/dilbert-2010-02-15.gif",
+          "alt": "Tira de Dilbert en tres viñetas. El jefe con pelo puntiagudo cuenta a Catbert que estuvo muerto una semana y que el más allá le enseñó mucho sobre gestión, así que trajo a un consultor. En la tercera viñeta, Dilbert dice que podría retrasarse con su informe de estado y el jefe, con un pequeño diablo rojo sobre su escritorio, le pregunta si sabe a qué saben las langostas.",
+          "caption": "Consultoría infernal aplicada a los plazos de oficina"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Jefe con pelo puntiagudo",
+            "original": "Technically, I was dead for a week. But I was evicted from the afterlife and had to come back.",
+            "text": "«Técnicamente, estuve muerto una semana. Pero me desahuciaron del más allá y tuve que volver.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Jefe con pelo puntiagudo",
+            "original": "The afterlife has a lot to teach us about management. I brought home a consultant.",
+            "text": "«El más allá tiene mucho que enseñarnos sobre gestión. Me he traído a casa a un consultor.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Dilbert",
+            "original": "I might be late with my status report.",
+            "text": "«Puede que llegue tarde con mi informe de estado.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Jefe con pelo puntiagudo (con un diablillo rojo sobre la mesa)",
+            "original": "Do you know what locusts taste like?",
+            "text": "«¿Sabes a qué saben las langostas?»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, creado por Scott Adams en 1989, es la gran tira clásica sobre la absurda burocracia corporativa, los jefes incompetentes y los consultores que complican lo simple. En esta entrega de febrero de 2010 aparece también Catbert, el director de Recursos Humanos más sádico de la oficina.",
+        "miVision": "Un remate redondo de tres viñetas: convierte la obsesión empresarial por contratar consultores externos en una literalidad demoníaca. Que hasta el más allá desahucie al jefe ya es un chiste buenísimo, pero rematarlo con una plaga bíblica por un simple informe de estado es puro Dilbert clásico.",
+        "loQueIntentaPlasmar": "Scott Adams satiriza la cultura del management agresivo y las consultoras que prometen metodologías milagrosas basadas en el miedo, el castigo y el control obsesivo sobre entregables burocráticos triviales como un status report.",
+        "entreLineas": "El subtexto es delicioso: la gestión corporativa tóxica se parece tanto al infierno que un directivo mediocre vuelve de allí tomando apuntes en lugar de arrepentirse. Además, que se lo cuente a Catbert refuerza que en esa empresa la crueldad se considera una buena práctica de liderazgo.",
+        "quePiensaLaGente": "No consta un hilo destacado de comentarios públicos recientes para esta tira concreta del archivo de 2010, pero dentro de la etapa clásica de Dilbert los lectores suelen celebrar especialmente los arcos donde el jefe adopta consejos absurdos de consultores."
+      }
+    },
+    {
+      "id": "el-roto-2026-12-22-tinte-ideologico",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Tinte ideológico",
+      "titleEs": "Tinte ideológico",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "archivo",
+      "tematica": "Sátira política",
+      "originalUrl": "https://elpais.com/opinion/2026-12-22/el-roto-tinte-ideologico.html",
+      "originalDate": "22 de diciembre de 2026",
+      "resumenCard": "Una mujer observa su larga melena teñida de rojo intenso y anuncia que se le está yendo el tinte ideológico y que volverá a su color natural.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/el-roto-tinte-ideologico.jpg",
+          "alt": "Viñeta de El Roto en blanco y negro con un único toque de rojo intenso en el pelo de una mujer que se mira un mechón mientras dice: Se me está yendo el tinte ideológico y me voy a dejar mi color natural.",
+          "caption": "Tinte ideológico (El País, 22 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "intro": "Viñeta original en castellano.",
+        "lines": [
+          {
+            "panel": "Viñeta única",
+            "speaker": "Mujer sujetándose el pelo teñido de rojo",
+            "original": "SE ME ESTÁ YENDO EL TINTE IDEOLÓGICO Y ME VOY A DEJAR MI COLOR NATURAL",
+            "text": "«Se me está yendo el tinte ideológico y me voy a dejar mi color natural.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto (Andrés Rábago) publica su viñeta diaria en El País combinando economía extrema de trazo, una paleta casi siempre monocroma con un único golpe de color simbólico y frases de una lucidez cortante.",
+        "miVision": "Una viñeta magistral por su sencillez visual. El único color de todo el dibujo es ese rojo vibrante que cae como una melena postiza: con una sola frase cotidiana de peluquería, El Roto resume el desencanto político y el fin de muchas poses militantes.",
+        "loQueIntentaPlasmar": "Señalar cómo ciertas adscripciones ideológicas funcionan más como estética, moda o barniz superficial que como convicción profunda, y cómo con el paso del tiempo (o el desgaste político) la gente abandona el disfraz.",
+        "entreLineas": "La elección del rojo no es casual en la tradición política europea, pero la metáfora del «color natural» va más allá de un solo bando: sugiere tanto la fatiga ante los dogmas como el retorno a un pragmatismo —o a un conservadurismo silencioso— que siempre estuvo debajo del tinte.",
+        "quePiensaLaGente": "No hay un recuento abierto verificable de comentarios de esta entrega concreta en la web de El País (que requiere suscripción para comentar), aunque es el tipo de viñeta ambigua de El Roto que suele generar lecturas enfrentadas entre desencantados y militantes."
+      }
+    },
+    {
+      "id": "xkcd-927-standards",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Standards",
+      "titleEs": "Estándares",
+      "author": "Randall Munroe",
+      "type": "archivo",
+      "tematica": "Tecnología y humor",
+      "originalUrl": "https://xkcd.com/927/",
+      "originalDate": "20 de julio de 2011",
+      "resumenCard": "Hay 14 estándares en competencia. Alguien propone crear un estándar universal que los unifique a todos. Resultado inmediato: ahora hay 15 estándares en competencia.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/xkcd-927-standards.png",
+          "alt": "Tira clásica de xkcd en tres viñetas titulada How Standards Proliferate. Viñeta 1: Hay 14 estándares en competencia. Viñeta 2: Dos personas deciden crear un estándar universal. Viñeta 3: Pronto: hay 15 estándares en competencia.",
+          "caption": "xkcd #927 — Standards, una de las tiras más citadas de la historia de la informática"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título superior",
+            "original": "HOW STANDARDS PROLIFERATE: (SEE: A/C CHARGERS, CHARACTER ENCODINGS, INSTANT MESSAGING, ETC.)",
+            "text": "«Cómo proliferan los estándares: (véase cargadores de corriente, codificaciones de caracteres, mensajería instantánea, etc.).»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "original": "SITUATION: THERE ARE 14 COMPETING STANDARDS.",
+            "text": "«Situación: hay 14 estándares en competencia.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Cueball y Ponytail",
+            "original": "14?! RIDICULOUS! WE NEED TO DEVELOP ONE UNIVERSAL STANDARD THAT COVERS EVERYONE'S USE CASES. / YEAH!",
+            "text": "«¿14?! ¡Ridículo! Necesitamos desarrollar un único estándar universal que cubra los casos de uso de todo el mundo.» — «¡Sí!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "original": "SOON: SITUATION: THERE ARE 15 COMPETING STANDARDS.",
+            "text": "«Al poco tiempo — Situación: hay 15 estándares en competencia.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Fortunately, the charging one has been solved now that we've all standardized on mini-USB. Or is it micro-USB? Shit.",
+          "text": "«Por suerte, lo de los cargadores ya se resolvió ahora que todos nos hemos estandarizado en mini-USB. ¿O era micro-USB? Mierda.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es el webcomic de referencia sobre ciencia, programación, matemáticas y lógica cotidiana. El número 927 es posiblemente uno de los cinco xkcd más citados de todos los tiempos en ingeniería de software.",
+        "miVision": "Una joya de precisión casi matemática. En tres viñetas minimalistas condensa una ley universal de la tecnología y de las organizaciones humanas: el entusiasmo por unificarlo todo suele acabar añadiendo una capa más al caos.",
+        "loQueIntentaPlasmar": "Munroe ilustra por qué los estándares rara vez mueren cuando aparece uno «definitivo»: cada estándar viejo tiene sistemas heredados, intereses comerciales y usuarios cautivos, así que el nuevo estándar universal simplemente se suma a la lista.",
+        "entreLineas": "El alt-text de 2011 ha envejecido como el buen vino: entonces Munroe bromeaba con la confusión entre mini-USB y micro-USB, y quince años después hemos pasado por Lightning y USB-C (con decenas de subespecificaciones incompatibles en cables). La tira es profética.",
+        "quePiensaLaGente": "Es un clásico absoluto en comunidades de ingeniería, Hacker News y Reddit: cada vez que se anuncia un nuevo formato, protocolo o framework que promete «unificarlo todo», alguien enlaza xkcd 927 en los primeros cinco minutos."
+      }
+    },
+    {
+      "id": "existential-comics-19-germans-play-monopoly",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "The Germans Play Monopoly",
+      "titleEs": "Los alemanes juegan al Monopoly",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Filosofía y juegos",
+      "originalUrl": "https://existentialcomics.com/comic/19",
+      "originalDate": "28 de abril de 2014",
+      "resumenCard": "Freud, Carnap, Nietzsche y Karl Marx se sientan a jugar al Monopoly: el psicoanálisis, el positivismo lógico y la voluntad de poder acaban saltando por los aires cuando Marx cae en el hotel de Freud.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/existential-19-1.jpg",
+          "alt": "Primera parte de The Germans Play Monopoly: Freud, Carnap y Nietzsche discuten sobre las fichas, los ferrocarriles y la estrategia del rebaño alrededor de un tablero de Monopoly.",
+          "caption": "Parte 1: Freud psicoanaliza las fichas, Carnap defiende los ferrocarriles y Nietzsche rechaza la «estrategia del rebaño»"
+        },
+        {
+          "src": "/comics/2026-12-26/existential-19-2.jpg",
+          "alt": "Segunda parte de The Germans Play Monopoly: Carnap acusa a Freud de no ser empírico, Freud toca el tema de la madre de Carnap y luego Marx cae en el hotel de Freud en Boardwalk y vuelca la mesa gritando REVOLUTION!",
+          "caption": "Parte 2: el turno decisivo de Karl Marx"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Pág. 1 — Viñeta 1",
+            "speaker": "Sigmund Freud",
+            "original": "You know the car is the most phallic of the pieces; it doesn't surprise me that it is the most popular, or that you've chosen it, Carnap.",
+            "text": "«Sabes que el coche es la pieza más fálica de todas; no me sorprende que sea la más popular, ni que tú la hayas elegido, Carnap.»"
+          },
+          {
+            "panel": "Pág. 1 — Viñeta 2",
+            "speaker": "Rudolf Carnap",
+            "original": "You know, Freud, have you ever thought to yourself: 'Maybe, just maybe, every single person on earth isn't totally obsessed with penises — maybe it's just me?!'",
+            "text": "«¿Sabes, Freud?, ¿nunca has pensado para tus adentros: “A lo mejor, solo a lo mejor, no todo el mundo en la Tierra está completamente obsesionado con los penes… ¡a lo mejor solo soy yo!”?»"
+          },
+          {
+            "panel": "Pág. 1 — Viñeta 3",
+            "speaker": "Freud",
+            "original": "And yet, I noticed that you aggressively traded so you could own every railroad.",
+            "text": "«Y sin embargo, me he fijado en que negociaste agresivamente para hacerte con todos los ferrocarriles.»"
+          },
+          {
+            "panel": "Pág. 1 — Viñeta 4",
+            "speaker": "Carnap / Friedrich Nietzsche",
+            "original": "Because they are worth more together! / I was happy to be rid of them, they are a lesser type of cards — unable to ascend to the highest level.",
+            "text": "Carnap: «¡Porque juntos valen más!» — Nietzsche: «Yo me alegré de librarme de ellos; son un tipo inferior de cartas, incapaces de ascender al nivel más alto.»"
+          },
+          {
+            "panel": "Pág. 1 — Viñeta 5",
+            "speaker": "Freud",
+            "original": "You know the point of the game isn't to get one of every color, right, Nietzsche?",
+            "text": "«Sabes que el objetivo del juego no es conseguir una propiedad de cada color, ¿verdad, Nietzsche?»"
+          },
+          {
+            "panel": "Pág. 1 — Viñeta 6",
+            "speaker": "Nietzsche",
+            "original": "My property portfolio may be weak, but my will is strong. At least I don't just follow the herd strategy of buying everything I land on...",
+            "text": "«Puede que mi cartera de propiedades sea débil, pero mi voluntad es fuerte. Al menos no sigo sin más la estrategia del rebaño de comprar todo en lo que caigo…»"
+          },
+          {
+            "panel": "Pág. 1 — Viñeta 7",
+            "speaker": "Freud / Nietzsche",
+            "original": "Oh yes, please, conflate your obsession with being different with a personal strength some more — we never tire of it! You are terrible at Monopoly: yet another sign that you are the Übermensch! I have never seen so many unresolved complexes in my life. / Coming from the man who stole half my ideas, and then claimed to have never read me.",
+            "text": "Freud: «Oh, sí, por favor, vuelve a confundir tu obsesión por ser diferente con una fortaleza personal, ¡no nos cansamos nunca! Eres pésimo al Monopoly: ¡otra señal más de que eres el superhombre! Nunca había visto tantos complejos sin resolver en mi vida.» — Nietzsche: «Lo dice el hombre que me robó la mitad de mis ideas y luego afirmó no haberme leído jamás.»"
+          },
+          {
+            "panel": "Pág. 2 — Viñeta 1",
+            "speaker": "Carnap / Freud",
+            "original": "You know your theories don't describe anything at all, right, Freud? It's all unverifiable, unempirical nonsense, and totally meaningless. / As meaningless as your relationship with your mother?",
+            "text": "Carnap: «Sabes que tus teorías no describen nada en absoluto, ¿verdad, Freud? Son todo tonterías inverificables, nada empíricas y totalmente carentes de sentido.» — Freud: «¿Tan carentes de sentido como tu relación con tu madre?»"
+          },
+          {
+            "panel": "Pág. 2 — Viñeta 2",
+            "speaker": "Carnap / Freud",
+            "original": "She had a lot to deal with! She did the best she could! / Ah, yes, and now we are making some progress.",
+            "text": "Carnap: «¡Ella tenía mucho con lo que lidiar! ¡Hizo lo mejor que pudo!» — Freud: «Ah, sí, ahora ya estamos haciendo algún progreso.»"
+          },
+          {
+            "panel": "Pág. 2 — Viñeta 3",
+            "speaker": "Nietzsche / Karl Marx",
+            "original": "Your turn, Marx. / Very well.",
+            "text": "Nietzsche: «Tu turno, Marx.» — Marx: «Muy bien.»"
+          },
+          {
+            "panel": "Pág. 2 — Viñetas 4 y 5",
+            "speaker": "Freud",
+            "original": "Oh, look at that: a six. That puts you on... let's see... oh my, yes, right on Boardwalk — and with my hotel to boot. And it looks as if you are a bit cash poor at the moment, poor Marx. Time to start mortgaging, I'm afraid.",
+            "text": "«Oh, mira eso: un seis. Eso te coloca en… veamos… oh, vaya, sí, justo en el Paseo del Prado (Boardwalk), y además con mi hotel. Y parece que ahora mismo andas un poco falto de liquidez, pobre Marx. Me temo que toca empezar a hipotecar.»"
+          },
+          {
+            "panel": "Pág. 2 — Viñeta 6",
+            "speaker": "Freud",
+            "original": "The great economic theorist, and yet here we are. You never were any good at personal finance, were you?",
+            "text": "«El gran teórico de la economía, y aun así mira dónde estamos. Nunca se te dieron bien las finanzas personales, ¿verdad?»"
+          },
+          {
+            "panel": "Pág. 2 — Viñetas 7 y 8",
+            "speaker": "Karl Marx (volcando la mesa)",
+            "original": "REVOLUTION!",
+            "text": "«¡REVOLUCIÓN!»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "I'm not sure what they expected, it was inevitable really.",
+          "text": "«No estoy seguro de qué esperaban; en realidad era inevitable.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, escrito y dibujado por Corey Mohler, pone a filósofos históricos en situaciones cotidianas o de juegos de mesa para caricaturizar sus ideas con rigor académico y mucha retranca.",
+        "miVision": "Una de las entregas tempranas más memorables de la serie. Cada jugador encarna su filosofía hasta el absurdo: el positivista lógico Carnap intentando descalificar a Freud por falta de verificación empírica, Nietzsche despreciando las reglas por ser «de rebaño» y Marx haciendo literalmente lo único que puede hacer cuando el capital monopolista le ahoga: volcar el tablero.",
+        "loQueIntentaPlasmar": "Mohler utiliza el Monopoly —que originalmente nació como un juego crítico con el monopolio rentista— como teatro perfecto para enfrentar el psicoanálisis, el empirismo lógico del Círculo de Viena, el individualismo nietzscheano y el materialismo histórico.",
+        "entreLineas": "Los guiños biográficos son oro puro: Nietzsche acusa a Freud de haberle copiado ideas sobre el inconsciente sin citarlo (un debate real en la historia de las ideas), y Freud le pincha a Marx recordándole sus apuros reales con las finanzas personales (Marx dependió económicamente de Engels durante años).",
+        "quePiensaLaGente": "Es una de las tiras favoritas del archivo clásico de Existential Comics y suele reaparecer en hilos de filosofía en Reddit y redes cada vez que alguien comenta lo rápido que el Monopoly arruina amistades."
+      }
+    },
+    {
+      "id": "the-oatmeal-screen-addicted",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "Screen-addicted couples",
+      "titleEs": "Parejas adictas a las pantallas",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Tecnología y humor negro",
+      "originalUrl": "https://theoatmeal.com/comics/screen_addicted",
+      "originalDate": "Archivo de The Oatmeal",
+      "resumenCard": "Tumbada en la cama leyendo el móvil, una mujer comenta un artículo sobre cómo las parejas adictas a las pantallas notan menos los cambios en su pareja… mientras a su lado yace un esqueleto.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/oatmeal-screen-addicted.png",
+          "alt": "Viñeta única de The Oatmeal: una mujer en la cama mirando su teléfono móvil a oscuras dice que un artículo afirma que las parejas adictas a las pantallas notan menos cambios en su pareja. En el lado izquierdo de la cama, sobre la almohada, hay un esqueleto con moscas.",
+          "caption": "Screen-addicted couples (The Oatmeal)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta única",
+            "speaker": "Mujer mirando el móvil en la cama",
+            "original": "It says here that screen-addicted couples are less likely to notice changes in their partner.",
+            "text": "«Aquí dice que las parejas adictas a las pantallas tienen menos probabilidades de notar cambios en su pareja.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal, de Matthew Inman, combina ensayos ilustrados con viñetas de golpe seco y trazo grotesco que exageran nuestras neurosis contemporáneas hasta el absurdo.",
+        "miVision": "Un gag visual instantáneo y brutal. No necesita ni segunda viñeta: la mirada hipnotizada hacia el brillo del teléfono contrasta con el esqueleto cubierto de moscas justo en la almohada de al lado.",
+        "loQueIntentaPlasmar": "Inman caricaturiza el «phubbing» y el aislamiento doméstico que provocan los móviles en la cama: leemos estudios y titulares sobre el daño de las pantallas precisamente desde la pantalla que nos desconecta de quien tenemos al lado.",
+        "entreLineas": "La ironía más fina está en el verbo «notar cambios» (notice changes): suele usarse para un corte de pelo o un estado de ánimo, y llevarlo al extremo macabro de la descomposición total subraya hasta qué punto automatizamos la presencia del otro.",
+        "quePiensaLaGente": "No hay un hilo de comentarios públicos enlazado directamente en la página de The Oatmeal para esta viñeta, aunque es el estilo de humor negro y crítica digital de Inman que más suele circular en redes por su lectura inmediata."
+      }
+    },
+    {
+      "id": "pbf-substitute-torture",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Substitute Torture",
+      "titleEs": "Torturador sustituto",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Humor negro y absurdo",
+      "originalUrl": "https://pbfcomics.com/comics/substitute-torture/",
+      "originalDate": "4 de noviembre de 2026",
+      "resumenCard": "Un demonio suplente anuncia que hoy sustituye al Amo Satán en el infierno… y un condenado levanta la mano con la clásica jugada escolar de «el profe titular suele darnos descanso ahora».",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/pbf-substitute-torture.png",
+          "alt": "Tira en dos viñetas de PBF Comics con estilo sombrío amarillo y negro. En la primera, un demonio rojo con látigo dice que el Amo Satán está fuera y él será el torturador sustituto; un alma condenada levanta la mano. En la segunda, el condenado dice que el Amo Satán suele dejarles hacer un descanso a esa hora.",
+          "caption": "Substitute Torture (PBF Comics)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Demonio sustituto",
+            "original": "MASTER SATAN IS AWAY TODAY. I WILL BE YOUR TORTURER UNTIL HE RETURNS",
+            "text": "«El Amo Satán está fuera hoy. Yo seré vuestro torturador hasta que regrese.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Condenado levantando la mano",
+            "original": "Master Satan usually lets us have a break around now.",
+            "text": "«El Amo Satán suele dejarnos hacer un descanso sobre esta hora.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship (PBF), de Nicholas Gurewitch, es una obra maestra del humor negro y surrealista que cambia de estilo gráfico según la tira para maximizar el contraste cómico.",
+        "miVision": "Genialidad pura en solo dos viñetas. La postura del demonio suplente en el segundo panel —ese instante de duda sutil, bajando un poco la tensión del látigo— captura a la perfección la vulnerabilidad universal del profesor sustituto.",
+        "loQueIntentaPlasmar": "Gurewitch traslada al infierno la dinámica más reconocible de cualquier aula: el instante en que los alumnos detectan a un suplente y prueban suerte intentando colarle una norma inventada.",
+        "entreLineas": "La tipografía también cuenta el chiste: el demonio habla con letras infernales, pentagrama incluido en la O de «torturer», mientras el condenado responde con una tipografía escolar inocente y redondeada. El contraste entre el horror apocalíptico y la picaresca de colegio es desarmante.",
+        "quePiensaLaGente": "Al ser una entrega reciente de noviembre de 2026 sin caja de comentarios abierta en la propia web, no hay un hilo oficial en PBF, pero es el tipo de premisa universal que suele arrasar entre lectores que alguna vez han sido alumnos o profesores sustitutos."
+      }
+    },
+    {
+      "id": "oglaf-tsa2026",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "TSA 2026 (True Slut Adventures)",
+      "titleEs": "TSA 2026 (Aventuras picantes navideñas)",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Humor absurdo adulto",
+      "originalUrl": "https://www.oglaf.com/TSA2026/",
+      "originalDate": "20 de diciembre de 2026",
+      "warning": "Humor adulto e irreverente (sin desnudez gráfica), propio de Oglaf.",
+      "resumenCard": "Un elfo declara que el sexo navideño es cruel para distinguirlo del de San Valentín, «que es totalmente vainilla»… y un cucurucho de helado ofendido aparece para reivindicar que la vainilla es una especia.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/oglaf-tsa2026.jpg",
+          "alt": "Tira monocroma azul de Oglaf titulada True Slut Adventures. Un elfo explica que el sexo navideño es cruel para diferenciarse del de San Valentín, que es totalmente vainilla. Un cucurucho de helado de vainilla aparece ofendido diciendo que técnicamente la vainilla es una especia, se queda bloqueado y unas escaleras con piernas corren a ayudarle.",
+          "caption": "TSA 2026 — Oglaf (20 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Cabecera",
+            "original": "True Slut Adventures / SLUT CUP!",
+            "text": "«True Slut Adventures (Aventuras picantes)» — Vasito animado: «¡Vasito picante!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje con muérdago / Elfo",
+            "original": "It's December! Time for Christmas sex!! / So spit in my mouth and push me down the stairs!",
+            "text": "Personaje: «¡Es diciembre! ¡Hora del sexo navideño!» — Elfo: «¡Así que escúpeme en la boca y empújame escaleras abajo!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Personaje / Elfo",
+            "original": "What? / Yeah, Christmas sex is really mean",
+            "text": "Personaje: «¿Qué?» — Elfo: «Sí, el sexo navideño es súper cruel.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Elfo",
+            "original": "To distinguish it from Valentines Day sex / Which is totally vanilla",
+            "text": "«Para distinguirlo del sexo de San Valentín… que es totalmente “vainilla” (soso/convencional).»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Cucurucho de helado de vainilla / Personaje",
+            "original": "OFFENDED! Technically vanilla is a spice! / Well show us your spicy moves then",
+            "text": "¡OFENDIDO! Cucurucho: «¡Técnicamente la vainilla es una especia!» — Personaje: «Pues enséñanos tus movimientos picantes, entonces.»"
+          },
+          {
+            "panel": "Viñetas 5 y 6",
+            "speaker": "Cucurucho de vainilla",
+            "original": "Umm... I should have thought this through",
+            "text": "«Emm… debería haber pensado esto mejor.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Unas escaleras con piernas",
+            "original": "BUT THEN! Quick! Spit in my mouth and fall down me!",
+            "text": "¡PERO ENTONCES! Escaleras: «¡Rápido! ¡Escúpeme en la boca y cáete rodando por mí!»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "original": "UGH! AHN! OGH!",
+            "text": "«¡UGH! ¡AHN! ¡OGH!» (El cucurucho rueda escaleras abajo desparramándose.)"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Cucurucho desparramado / Elfo",
+            "original": "Thanks stairs. You've made vanilla sexy again / Will you be okay in time for Valentines Day? / NO",
+            "text": "Cucurucho: «Gracias, escaleras. Habéis vuelto a hacer que la vainilla sea sexy.» — Elfo: «¿Estarás recuperado a tiempo para San Valentín?» — Cucurucho: «NO.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Halloween sex is better / Pepper will be doing Valentine's day 2027. Expect sneezing.",
+          "text": "Alt: «El sexo de Halloween es mejor.» — Title: «La pimienta hará San Valentín 2027. Esperad estornudos.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne, nació como fantasía erótica cómica y evolucionó hacia un humor surrealista, desvergonzado y lleno de juegos de palabras literales. Esta entrega navideña reciente pertenece a su subserie «True Slut Adventures».",
+        "miVision": "Absurdo desatado de principio a fin. El giro de que un cucurucho de helado salga de la nada a corregir el uso figurado de «vanilla» porque botánicamente es una especia —y que unas escaleras solidarias acudan al rescate— es puro surrealismo marca de la casa.",
+        "loQueIntentaPlasmar": "Jugar con la polisemia en inglés de «vanilla» (soso/convencional en sexo) y «spice/spicy» (especia y picante), llevándolo al terreno del cartoon clásico donde los objetos cobran vida para defender su honor.",
+        "entreLineas": "El chiste también se ríe de la pedantería de internet: el típico comentario de «técnicamente, la vainilla es una especia exótica y complejísima» que aparece siempre que alguien usa la palabra para decir «aburrido».",
+        "quePiensaLaGente": "Oglaf no aloja comentarios en su web, aunque los especiales estacionales de Trudy Cooper y Doug Bayne suelen ser muy celebrados por los lectores habituales por su ritmo frenético y sus alt-texts."
+      }
+    },
+    {
+      "id": "mr-lovenstein-35941-most-beautiful",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "Most Beautiful",
+      "titleEs": "La más guapa",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Humor negro familiar",
+      "originalUrl": "https://tapas.io/episode/35941",
+      "originalDate": "Archivo de Mr. Lovenstein",
+      "resumenCard": "Un padre entrega un ramo de flores «para la chica más guapa del mundo». Su hija sonríe emocionada… hasta que llega el silencio incómodo y el golpe final.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/mrlovenstein-most-beautiful.jpg",
+          "alt": "Tira en cuatro viñetas en blanco y negro de Mr. Lovenstein. Un padre da flores diciendo Para la chica más guapa del mundo y la hija dice Gracias papá. Tras dos viñetas de silencio en que la sonrisa de ella se borra, el padre le dice: ¿A qué esperas? Llévaselo a tu hermana.",
+          "caption": "Most Beautiful (Mr. Lovenstein)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Padre / Hija",
+            "original": "To the most beautiful girl in the world. / Thanks Dad!",
+            "text": "Padre: «Para la chica más guapa del mundo.» — Hija: «¡Gracias, papá!»"
+          },
+          {
+            "panel": "Viñetas 2 y 3",
+            "text": "(Silencio incómodo. La hija sonríe sujetando el ramo mientras el padre la mira serio; poco a poco, a ella se le borra la sonrisa.)"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Padre",
+            "original": "What are you waiting for? Take that to your sister.",
+            "text": "«¿A qué esperas? Llévaselo a tu hermana.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein, creado por J. L. Westover, destaca por sus tiras breves de cuatro viñetas donde la comedia nace casi siempre de los silencios incómodos, las expresiones faciales mínimas y la crueldad inesperada.",
+        "miVision": "Un ejemplo de libro de cómo el ritmo hace el chiste. Si la cuarta viñeta fuera la segunda, tendría la mitad de gracia; esas dos viñetas mudas en medio —donde el lector ve cómo se apaga la ilusión de la hija— son oro puro.",
+        "loQueIntentaPlasmar": "Subvertir el cliché tierno del regalo paternal para convertirlo en un golpe seco de favoritismo familiar, un tabú que todos los padres niegan pero que casi todos los hermanos sospechan alguna vez.",
+        "entreLineas": "El dibujo minimalista en blanco y negro de la etapa clásica de Westover demuestra que bastan dos cejas y una línea curva en la boca para contar un microdrama emocional completo.",
+        "quePiensaLaGente": "No consta un hilo verificable de comentarios recientes de este episodio concreto en nuestra lectura, aunque las tiras clásicas de Mr. Lovenstein basadas en silencios incómodos suelen estar entre las más compartidas en redes."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-259-great-gatsbys",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Great Gatsbys",
+      "titleEs": "Grandes Gatsbys",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Literatura y humor",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=259",
+      "originalDate": "Archivo clásico de Hark! A Vagrant",
+      "resumenCard": "Kate Beaton desmonta «El gran Gatsby» en nueve minitiras hilarantes: la luz verde, el cartel del Dr. Eckleburg, el bebé olvidado de Daisy y la supuesta imparcialidad de Nick Carraway.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/hark-259-gatsby.png",
+          "alt": "Páginas de Hark! A Vagrant con nueve tiras cortas parodiando El gran Gatsby de F. Scott Fitzgerald: Dream Girl, Like Tom's a Good Father, In the Valley of Ashes, Green Light, The Real Jay Gatsby, That's Pretty Old, Later She Dumps Him, Just as Good the Second Time y Nick's Lunch Date.",
+          "caption": "Great Gatsbys (#259), uno de los especiales literarios más celebrados de Kate Beaton"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "1. La chica de ensueño (Dream Girl)",
+            "original": "I'm in love with Daisy / Yeah, I guess she is hot and rich / And high class / It's not that! It's her personality / Except when she's vain and shallow / Which, granted, is most of the time",
+            "text": "Gatsby: «Estoy enamorado de Daisy.» — Nick: «Sí, supongo que está buena y es rica… y de clase alta.» — Gatsby: «¡No es eso! Es su personalidad… salvo cuando es vana y superficial… lo cual, reconozcámoslo, es casi todo el tiempo.»"
+          },
+          {
+            "panel": "2. Como si Tom fuera un buen padre",
+            "original": "Daisy! Where is our daughter? / Huh? / Our baby / What baby",
+            "text": "Tom: «¡Daisy! ¿Dónde está nuestra hija?» — Daisy: «¿Eh?» — Tom: «Nuestro bebé.» — Daisy (sentada prácticamente encima del bebé): «¿Qué bebé?»"
+          },
+          {
+            "panel": "3. En el Valle de las Cenizas",
+            "original": "DR. T. J. ECKLEBURG OCULIST / That billboard gives me the creeps / It's so... judgmental. It's like the eyes of God are watching us. / What about the one behind it? / FUCK THE JAZZ AGE / Well I have no idea what that one is about",
+            "text": "Cartel: «DR. T. J. ECKLEBURG, OCULISTA». — «Ese cartel me da escalofríos. Es tan… acusador. Es como si nos observaran los ojos de Dios.» — «¿Y el que hay detrás?» (Cartel gigante detrás: «QUE LE DEN A LA ERA DEL JAZZ».) — «Bueno, de ese no tengo ni idea de qué va.»"
+          },
+          {
+            "panel": "4. La luz verde (Green Light)",
+            "original": "Man, Gatsby is so intense when he stares at that light. / I wonder what it's all about / ... / I wish that green light didn't give me seizures",
+            "text": "Nick (pensando): «Madre mía, qué intenso se pone Gatsby cuando mira fijamente esa luz. Me pregunto qué significará.» — Gatsby (pensando): «Ojalá esa luz verde no me diera ataques epilépticos.»"
+          },
+          {
+            "panel": "5. El verdadero Jay Gatsby",
+            "original": "I heard Gatsby got his money from the Germans / I heard he's a Russian count / Well I heard he's some kind of harsh metaphor / What! / I don't think I like this guy / Good party though",
+            "text": "«He oído que Gatsby sacó su dinero de los alemanes.» — «Yo oí que es un conde ruso.» — «Pues yo oí que es una especie de metáfora feroz.» — «¡Qué!» — «No creo que me caiga bien este tipo.» — «Aunque la fiesta está muy bien.»"
+          },
+          {
+            "panel": "6. Eso es bastante antiguo",
+            "original": "You can never be like us, Gatsby. We're old money. / Well, how old? / So old / Old as balls",
+            "text": "Tom: «Nunca podrás ser como nosotros, Gatsby. Somos dinero viejo (de abolengo).» — Gatsby: «Bueno, ¿cuánto de viejo?» — Daisy: «Muy viejo.» — Tom: «Viejo de cojones.»"
+          },
+          {
+            "panel": "7. Luego ella le deja",
+            "original": "I'm just a nice guy, I don't really judge anybody / That's why I can date you, Jordan, even though you are an asshole / And I can be friends with Tom even though he's a racist, and Daisy even— / You're too kind",
+            "text": "Nick: «Yo solo soy un buen tipo, en realidad no juzgo a nadie. Por eso puedo salir contigo, Jordan, aunque seas una imbécil. Y puedo ser amigo de Tom aunque sea racista, y de Daisy aunque…» — Jordan: «Eres demasiado amable.»"
+          },
+          {
+            "panel": "8. Igual de bueno la segunda vez",
+            "original": "So, Gatsby, did you see Tom and Daisy's baby? / What baby",
+            "text": "Nick: «Oye, Gatsby, ¿viste al bebé de Tom y Daisy?» — Gatsby: «¿Qué bebé?» (Viñeta final: Gatsby y Daisy besándose en el sofá mientras el bebé se cae al suelo.)"
+          },
+          {
+            "panel": "9. La comida de Nick",
+            "original": "Gatsby! Whenever you're done in the pool, I'm starvin' here / But I mean, take your time! / For God's sake!",
+            "text": "Nick (gritando junto a la piscina donde flota Gatsby muerto en la colchoneta): «¡Gatsby! Cuando termines en la piscina, que me muero de hambre aquí… ¡Pero vamos, tómate tu tiempo! ¡Por el amor de Dios!»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant, de Kate Beaton, convirtió la historia y la literatura universal en comedia afiladísima. Aunque la serie original concluyó, sus especiales literarios siguen siendo insuperables.",
+        "miVision": "Una clase magistral de crítica literaria disfrazada de gags rapidísimos. El remate de la tercera tira («QUE LE DEN A LA ERA DEL JAZZ» detrás del cartel del Dr. Eckleburg) y la séptima —desenmascarando la falsa neutralidad moral de Nick Carraway— son brillantes.",
+        "loQueIntentaPlasmar": "Beaton pincha el globo de solemnidad con el que suele estudiarse «El gran Gatsby» en el instituto: expone lo egoístas que son casi todos los personajes, lo ridícula que resulta la idealización de Daisy y lo mucho que Fitzgerald abusa de los símbolos obvios.",
+        "entreLineas": "Basta haber leído la novela una vez para ver que cada broma apunta a un detalle real del texto: la hija de Daisy casi no existe en la trama, Nick jura al principio del libro que «no juzga» mientras despelleja a todo el mundo y los invitados de Gatsby disfrutan de su champán mientras le despellejan.",
+        "quePiensaLaGente": "Esta entrega (#259) es una de las más célebres de Hark! A Vagrant y muchísimos profesores de literatura inglesa la citan o comparten en clase porque resume las tensiones reales de la novela mejor que muchos apuntes."
+      }
+    },
+    {
+      "id": "war-and-peas-jumping-jocks",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "Jumping Jocks, Not Jacks",
+      "titleEs": "Saltando deportistas, no saltos de tijera",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Humor picante y brujas",
+      "originalUrl": "https://warandpeas.com/2026/12/13/jumping-jocks-not-jacks-witch-comic/",
+      "originalDate": "13 de diciembre de 2026",
+      "resumenCard": "La bruja de War and Peas sale arregladísima diciendo que va a hacer «jumping jocks». Su gato negro intenta corregirla creyendo que habla de gimnasia… y se arrepiente al instante.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/warandpeas-jumping-jocks.jpg",
+          "alt": "Tira en cuatro viñetas de War and Peas: una bruja vestida para salir responde a su gato negro que va a hacer jumping jocks. El gato le pregunta si no querrá decir jumping jacks, y ella sale sonriendo diciendo que no y que no la esperen despiertos, mientras el gato murmura qué asco.",
+          "caption": "Jumping Jocks, Not Jacks (War and Peas)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Gato negro (desde el sofá)",
+            "original": "Where are you going, all dressed up?",
+            "text": "«¿Adónde vas tan arreglada?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Bruja",
+            "original": "I'm gonna go do some jumping jocks.",
+            "text": "«Voy a salir a hacer unos cuantos “jumping jocks” (literalmente: tirarme a unos cuantos deportistas/cachas).»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Gato negro",
+            "original": "Don't you mean jumping jacks?",
+            "text": "«¿No querrás decir “jumping jacks” (saltos de tijera)?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Bruja / Gato negro",
+            "original": "Nope! Don't wait up! / ew...",
+            "text": "Bruja: «¡Nop! ¡No me esperéis despiertos!» — Gato (en bajito): «puaj…»"
+          }
+        ],
+        "note": "El juego de palabras original enfrenta «jumping jacks» (el ejercicio físico de saltos de tijera) con «jumping jocks» (donde «jocks» son chicos deportistas/musculosos y «jump» tiene doble sentido sexual en inglés coloquial)."
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas, creado por el dúo alemán Elizabeth Pich y Jonathan Kunz, alterna humor negro, sátira moderna y las andanzas de su bruja desinhibida y su gato negro cínico.",
+        "miVision": "Un juego de palabras limpio, rápido y súper fiel a la personalidad de la bruja, que siempre disfruta desconcertando a su gato y al compañero de piso vampiro que duerme en el sofá.",
+        "loQueIntentaPlasmar": "Romper el arquetipo tradicional de la bruja ascética o malvada para mostrarla como una mujer moderna, descarada y sin complejos, frente al puritanismo gruñón de su mascota.",
+        "entreLineas": "El pequeño «ew…» del gato en la esquina inferior derecha —mientras el vampiro sigue roncando plácidamente— remata el gag doméstico: a veces los amigos o compañeros de piso saben demasiado sobre nuestros planes de noche.",
+        "quePiensaLaGente": "No consta un recuento verificable de comentarios de esta tira concreta en la web de War and Peas, pero las viñetas de la bruja y el gato están entre las más populares de la serie en Instagram y Reddit."
+      }
+    },
+    {
+      "id": "work-chronicles-halo-effect",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Halo effect",
+      "titleEs": "El efecto halo",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Sátira laboral",
+      "originalUrl": "https://www.workchronicles.com/p/comic-halo-effect-036",
+      "originalDate": "21 de diciembre de 2026",
+      "resumenCard": "Dos entrevistadores revisan currículums: uno recomienda a Bob porque «transmite seguridad». Cuando el otro pregunta si además es competente, sale corriendo porque se le olvidó comprobarlo.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/workchronicles-halo-effect.jpg",
+          "alt": "Tira en cuatro viñetas de Work Chronicles sobre entrevistas de trabajo. Uno pregunta quién gusta para el puesto; el otro dice Bob, porque tiene confianza. Al preguntar si es competente, el segundo se marcha diciendo que olvidó comprobar algo.",
+          "caption": "Halo effect (Work Chronicles, 21 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Entrevistador 1",
+            "original": "WHO DO YOU LIKE FOR THE POSITION?",
+            "text": "«¿Quién te gusta para el puesto?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Entrevistador 2",
+            "original": "I LIKE BOB. HE'S CONFIDENT.",
+            "text": "«Me gusta Bob. Tiene mucha seguridad en sí mismo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Entrevistador 1",
+            "original": "BUT IS HE COMPETENT?",
+            "text": "«¿Pero es competente?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Entrevistador 1 / Entrevistador 2",
+            "original": "WHERE ARE YOU GOING? / I FORGOT TO CHECK SOMETHING.",
+            "text": "Entrevistador 1: «¿Adónde vas?» — Entrevistador 2: «Se me olvidó comprobar una cosa.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles retrata con humor seco y trazos minimalistas los sesgos, reuniones absurdas y dinámicas de oficina del mundo corporativo actual.",
+        "miVision": "Dardo directo al centro de la diana. Cualquiera que haya pasado por procesos de selección sabe que el carisma y la labia en una entrevista eclipsan con demasiada facilidad la capacidad real de hacer el trabajo.",
+        "loQueIntentaPlasmar": "El título lo dice todo: el «efecto halo» es el sesgo cognitivo por el que una única cualidad llamativa (en este caso, la seguridad o el aplomo) nos lleva a asumir automáticamente otras cualidades positivas que nunca comprobamos.",
+        "entreLineas": "Es también una explicación involuntaria de por qué abundan los perfiles mediocres en puestos de responsabilidad: entrevistar bien y trabajar bien son habilidades distintas, pero muchas empresas solo miden la primera.",
+        "quePiensaLaGente": "No consta un resumen abierto de comentarios de Substack para esta publicación concreta, aunque este tipo de tiras de Work Chronicles sobre entrevistas suele generar muchísima identificación entre profesionales en LinkedIn y Reddit."
+      }
+    },
+    {
+      "id": "indexed-hanlons-razor",
+      "number": 12,
+      "series": "Indexed",
+      "seriesSlug": "indexed",
+      "title": "Hanlon's Razor broke the internet.",
+      "titleEs": "La navaja de Hanlon rompió internet.",
+      "author": "Jessica Hagy",
+      "type": "sorpresa",
+      "tematica": "Lógica y sátira social",
+      "originalUrl": "https://thisisindexed.com/2026/11/hanlons-razor-broke-the-internet/",
+      "originalDate": "17 de noviembre de 2026",
+      "resumenCard": "Dos gráficos circulares dibujados a rotulador en una ficha rayada comparan malicia e incompetencia: da igual cuál ocupe el 90 % del pastel, el resultado debajo de la llave siempre es el mismo: fracaso.",
+      "surpriseNote": "Recomendación sorpresa del día: Indexed, de Jessica Hagy, lleva años condensando filosofía cotidiana y sátira social en diagramas de Venn y gráficos mínimos sobre fichas de cartulina.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/indexed-hanlons-razor.jpg",
+          "alt": "Ficha rayada de Indexed con dos gráficos de tarta dibujados a mano. En el primero la gran porción es a y la pequeña b; en el segundo al revés. Ambos tienen debajo una llave marcada como c. Leyenda inferior: a = malice, b = incompetence, c = failure.",
+          "caption": "Hanlon's Razor broke the internet. (Indexed, Jessica Hagy)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título de la entrega",
+            "original": "Hanlon's Razor broke the internet.",
+            "text": "«La navaja de Hanlon rompió internet.»"
+          },
+          {
+            "panel": "Gráfico izquierdo",
+            "original": "a (porción grande) + b (porción pequeña) = c",
+            "text": "«a (mayoría: malicia) + b (minoría: incompetencia) → c (fracaso).»"
+          },
+          {
+            "panel": "Gráfico derecho",
+            "original": "b (porción grande) + a (porción pequeña) = c",
+            "text": "«b (mayoría: incompetencia) + a (minoría: malicia) → c (fracaso).»"
+          },
+          {
+            "panel": "Leyenda inferior",
+            "original": "a = malice   b = incompetence   c = failure",
+            "text": "«a = malicia   b = incompetencia   c = fracaso.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Indexed es el veterano webcomic de Jessica Hagy hecho únicamente con rotulador negro sobre fichas rayadas (index cards). Su marca es la síntesis extrema mediante diagramas, ejes cartesianos y gráficos circulares.",
+        "miVision": "Elegancia pura, muy en la línea intelectual de xkcd. En menos de diez palabras desmonta el eterno debate de internet sobre si quienes estropean las cosas lo hacen por maldad o por torpeza: para quien sufre las consecuencias, el pastel entero sigue llamándose «fracaso».",
+        "loQueIntentaPlasmar": "La navaja de Hanlon aconseja «no atribuir nunca a la malicia lo que se explica adecuadamente por la estupidez». Hagy señala el límite práctico de ese aforismo: distinguir las proporciones de maldad e incompetencia no cambia el desastre final.",
+        "entreLineas": "El detalle más fino es que en ninguno de los dos círculos el otro ingrediente desaparece del todo: siempre queda una cuña de malicia dentro de la incompetencia y una cuña de incompetencia dentro de la malicia.",
+        "quePiensaLaGente": "No hay comentarios públicos visibles en la página de esta ficha concreta de Indexed, aunque la obra de Jessica Hagy es muy apreciada entre lectores de humor analítico y visualización de datos."
+      }
+    },
+    {
+      "id": "smbc-pray-4",
+      "number": 13,
+      "series": "Saturday Morning Breakfast Cereal (SMBC)",
+      "seriesSlug": "smbc",
+      "title": "Pray",
+      "titleEs": "Rezar",
+      "author": "Zach Weinersmith",
+      "type": "sorpresa",
+      "tematica": "Humor negro",
+      "originalUrl": "https://www.smbc-comics.com/comic/pray-4",
+      "originalDate": "25 de diciembre de 2026",
+      "resumenCard": "Hank llama a su ex Sally para confesarle que se está muriendo y ella promete rezar por él… pero cada noche sus plegarias van en una dirección muy concreta.",
+      "surpriseNote": "Recomendación sorpresa del día: entrega recién salida de SMBC (Zach Weinersmith), un maestro del giro seco y el humor negro inteligente.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/smbc-pray-4.webp",
+          "alt": "Tira en tres viñetas de SMBC. Hank llama por teléfono a Sally para decirle que se está muriendo; Sally responde que rezará por él. En la tercera viñeta, de noche junto a la cama, Sally reza: Querido Dios, por favor termina el trabajo.",
+          "caption": "Pray (SMBC, 25 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hank (al teléfono)",
+            "original": "Hey, I know our years together were rough, and, well I just want you to know, Sally, that... I'm dying.",
+            "text": "«Oye, sé que nuestros años juntos fueron duros y, bueno, solo quiero que sepas, Sally, que… me estoy muriendo.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Sally (al teléfono)",
+            "original": "Oh Hank, I'll pray for you!",
+            "text": "«¡Oh, Hank, rezaré por ti!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Cartela / Sally rezando de noche junto a la cama",
+            "original": "NIGHTLY... / Dear God, please finish the job.",
+            "text": "Cartela: «Cada noche…» — Sally: «Querido Dios, por favor, termina el trabajo.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "FATALITYYY",
+          "text": "«¡FATALITYYY!» (en referencia al golpe de gracia de Mortal Kombat)"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Saturday Morning Breakfast Cereal (SMBC), de Zach Weinersmith, es uno de los webcomics diarios más prolíficos e ingeniosos de la red, famoso por alternar física, economía, filosofía y humor negro relámpago.",
+        "miVision": "Un chiste clásico ejecutado con precisión quirúrgica. El contraste entre la fórmula social más amable y automática («rezaré por ti») y la sinceridad despiadada de la plegaria nocturna funciona al instante.",
+        "loQueIntentaPlasmar": "Jugar con la ambigüedad literal de la frase «I'll pray for you»: decimos que vamos a rezar por alguien sin especificar jamás qué estamos pidiendo exactamente en esa oración.",
+        "entreLineas": "El plano cenital oscuro de la tercera viñeta —con Sally arrodillada sola en una cama doble con dos almohadas intactas— refuerza de forma sutil cuánto rencor ha sobrevivido a esos «años duros» que Hank intenta maquillar por teléfono.",
+        "quePiensaLaGente": "Al haberse publicado ayer mismo (25 de diciembre de 2026) y no haber consultado un hilo específico de comentarios externos, no podemos resumir reacciones concretas de lectores a esta tira."
+      }
+    },
+    {
+      "id": "gunshow-648-on-fire",
+      "number": 14,
+      "series": "Gunshow",
+      "seriesSlug": "gunshow",
+      "title": "On Fire (This is Fine)",
+      "titleEs": "En llamas (Todo va bien)",
+      "author": "KC Green",
+      "type": "sorpresa",
+      "tematica": "Absurdo y cultura internet",
+      "originalUrl": "https://gunshowcomic.com/648",
+      "originalDate": "9 de enero de 2013",
+      "resumenCard": "La tira original completa de seis viñetas de la que nació el mítico meme «This is fine»: la mayoría solo conoce las dos primeras, pero las cuatro siguientes son un descenso grotesco y genial a la negación absoluta.",
+      "surpriseNote": "Recomendación sorpresa del día: Gunshow, de KC Green, cuna de uno de los memes más universales del siglo XXI — visto aquí en su versión íntegra original.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/gunshow-648-on-fire.png",
+          "alt": "Tira original de seis viñetas de Gunshow #648 por KC Green. Un perro con sombrero está sentado bebiendo café en una habitación envuelta en llamas diciendo This is fine, I'm okay with the events that are unfolding currently, That's okay, things are going to be okay, mientras su brazo y su cara se derriten literalmente por el fuego.",
+          "caption": "Gunshow #648 — On Fire (KC Green, 2013): las seis viñetas originales completas"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "text": "(Un perro con sombrero sentado tranquilamente frente a una taza de café mientras toda la habitación arde en llamas.)"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Perro",
+            "original": "THIS IS FINE.",
+            "text": "«Esto está bien.» (También célebre como «Todo va bien.»)"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Perro (dando un sorbo al café)",
+            "original": "I'M OKAY WITH THE EVENTS THAT ARE UNFOLDING CURRENTLY.",
+            "text": "«Estoy conforme con los acontecimientos que se están desarrollando actualmente.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "text": "(El sombrero empieza a arder y la carne de su brazo izquierdo se derrite mientras sigue bebiendo café.)"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Perro (dejando la taza con el brazo ya desollado)",
+            "original": "THAT'S OKAY, THINGS ARE GOING TO BE OKAY.",
+            "text": "«No pasa nada, las cosas van a salir bien.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "text": "(Su cara entera se derrite entre las llamas con una mueca desencajada.)"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Gunshow (2008–2014), de KC Green, fue uno de los webcomics de humor absurdo más influyentes de internet. Su episodio #648, «On Fire», dio origen al célebre meme del perro «This is fine».",
+        "miVision": "Ver la tira entera cambia la experiencia por completo. Internet recortó solo las dos primeras viñetas para hablar de estrés leve, pero el cómic real de KC Green es mucho más salvaje: una sátira grotesca sobre mantener la calma fingida hasta derretirse literalmente.",
+        "loQueIntentaPlasmar": "El absurdo del autoengaño y la pasividad ante una catástrofe evidente, expresado además con un lenguaje burocrático y aséptico («los acontecimientos que se están desarrollando actualmente») que choca frontalmente con el incendio.",
+        "entreLineas": "El contraste entre la formalidad robótica de la tercera viñeta y el horror corporal de las viñetas 4 a 6 explica por qué la tira ha sobrevivido más de una década como metáfora política, climática, laboral y emocional.",
+        "quePiensaLaGente": "Es uno de los webcomics más famosos y reinterpretados de la cultura digital; cada vez que alguien descubre las cuatro viñetas finales inéditas para el público general, suele sorprenderse de lo oscuro y brillante que era el remate original."
+      }
+    },
+    {
+      "id": "commitstrip-teams-meeting",
+      "number": 15,
+      "series": "CommitStrip",
+      "seriesSlug": "commitstrip",
+      "title": "Once upon a Teams meeting…",
+      "titleEs": "Érase una vez una reunión de Teams…",
+      "author": "CommitStrip",
+      "type": "sorpresa",
+      "tematica": "Teletrabajo y tecnología",
+      "originalUrl": "https://www.commitstrip.com/2022/09/13/once-upon-a-teams-meeting/",
+      "originalDate": "13 de septiembre de 2022",
+      "resumenCard": "Un programador presume entusiasmado de lo eficiente que es su reunión de Teams con 22 personas en 3 continentes… hasta que le preguntan de qué están hablando.",
+      "surpriseNote": "Recomendación sorpresa del día: CommitStrip, un webcomic francés de culto sobre la vida cotidiana de programadores y equipos tecnológicos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/commitstrip-teams-meeting.jpg",
+          "alt": "Tira en seis viñetas de CommitStrip: un desarrollador con auriculares junto a un portátil en una terraza presume de estar en una reunión de Teams con 22 personas en 3 continentes y 5 husos horarios. Cuando su amigo le pregunta de qué hablan, responde: Ni idea, no estoy escuchando, estoy programando.",
+          "caption": "Once upon a Teams meeting… (CommitStrip)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Amigo",
+            "original": "Hey, sorry, are you in a call?",
+            "text": "«Oye, perdona, ¿estás en una llamada?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Programador",
+            "original": "Yeah, don't worry, I'm muted",
+            "text": "«Sí, no te preocupes, estoy silenciado.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Programador",
+            "original": "It's funny how COVID changed the way we work, like everyone suddenly realized that we can do so much stuff on video-calls!",
+            "text": "«Es curioso cómo la COVID cambió nuestra forma de trabajar, como si de repente todo el mundo se hubiera dado cuenta de que podemos hacer un montón de cosas por videollamada.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Programador",
+            "original": "Here, I'm in a Teams meeting with 22 people on 3 continents, across 5 time-zones, and everything is going smoothly! / It's so much more efficient!",
+            "text": "«Mira, estoy en una reunión de Teams con 22 personas en 3 continentes y 5 husos horarios distintos, ¡y todo va sobre ruedas! ¡Es muchísimo más eficiente!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Amigo",
+            "original": "Wait, there are 22 of you on the same call? What are you even discussing?!",
+            "text": "«Espera, ¿sois 22 en la misma llamada? ¿De qué demonios estáis hablando?!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Programador",
+            "original": "I dunno, I'm not listening, I'm coding",
+            "text": "«Ni idea, no estoy escuchando, estoy programando.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "CommitStrip nació en Francia como el diario humorístico de la vida del desarrollador de software y ganó lectores en todo el mundo por retratar con cariño e ironía las manías del sector tech.",
+        "miVision": "Cualquiera que trabaje en remoto se verá reflejado en esa sexta viñeta con una sonrisa culpable. El discurso grandilocuente sobre la «eficiencia global» se desploma en una sola frase honesta.",
+        "loQueIntentaPlasmar": "Denunciar la inflación de macrorreuniones por videollamada que dejó el teletrabajo: como invitar a 22 personas ya no requiere reservar una sala enorme, se mete a medio departamento en llamadas donde el 80 % está en silencio haciendo otra cosa.",
+        "entreLineas": "La verdadera ironía es que el programador cree de verdad que el sistema es «más eficiente» precisamente porque el botón de silencio le permite recuperar el tiempo de trabajo que la reunión le intenta robar.",
+        "quePiensaLaGente": "No hemos consultado comentarios concretos de esta entrada del archivo de 2022, aunque CommitStrip es un clásico muy compartido en canales de Slack de equipos de ingeniería."
+      }
+    },
+    {
+      "id": "wondermark-1592-term-after-term",
+      "number": 16,
+      "series": "Wondermark",
+      "seriesSlug": "wondermark",
+      "title": "#1592; Term After Term",
+      "titleEs": "#1592; Mandato tras mandato",
+      "author": "David Malki !",
+      "type": "sorpresa",
+      "tematica": "Sátira política y burocracia",
+      "originalUrl": "https://wondermark.com/c/1592/",
+      "originalDate": "8 de diciembre de 2026",
+      "resumenCard": "Dos damas victorianas discuten sobre la reelección de la interventora de su liga de pickleball: jamás ha logrado nada visible, pero su defensora asegura que eso prueba que es una genia moviendo hilos en la sombra.",
+      "surpriseNote": "Recomendación sorpresa del día: Wondermark, de David Malki !, un webcomic inconfundible que recicla grabados del siglo XIX para lanzar sátiras modernas brillantísimas.",
+      "images": [
+        {
+          "src": "/comics/2026-12-26/wondermark-1592.jpg",
+          "alt": "Tira en cuatro viñetas de Wondermark hecha con grabados victorianos coloreados: dos mujeres tomando el té discuten sobre la reelección de Prellica Smort como interventora de su liga de pickleball, pese a no tener logros visibles ni asistir a reuniones de Zoom.",
+          "caption": "Wondermark #1592 — Term After Term (David Malki !)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Dama de la derecha / Dama de la izquierda",
+            "original": "I can't believe our pickleball league reelected Prellica Smort as comptroller! / Aw, Prell isn't so bad! She's done a great job! / She even got that Award of Excellence from the Pickleball Comptrollers Association she founded and is the sole member of",
+            "text": "Derecha: «¡No me puedo creer que nuestra liga de pickleball haya reelegido a Prellica Smort como interventora!» — Izquierda: «¡Ay, Prell no es tan mala! ¡Ha hecho un gran trabajo! Incluso recibió aquel Premio a la Excelencia de la Asociación de Interventores de Pickleball que ella misma fundó y de la que es la única socia.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Derecha / Izquierda",
+            "original": "She's never done anything to demonstrate mastery of the discipline of comptrol! / So she's not flashy. / She's always telling us the real work is done behind the scenes. / And I believe it! She's got all the traits of an effective puppet master. Long fingers, scoliosis",
+            "text": "Derecha: «¡Jamás ha hecho nada que demuestre dominio de la disciplina del control financiero!» — Izquierda: «Bueno, no es ostentosa.» — Derecha: «Siempre nos dice que el verdadero trabajo se hace entre bambalinas.» — Izquierda: «¡Y me lo creo! Tiene todos los rasgos de una maestra titiritera eficaz: dedos largos, escoliosis…»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Derecha / Izquierda",
+            "original": "She was listed on the refreshments committee, but she never joined a single Zoom meeting. / A true power broker makes people come to her. That's what her book says. / I tried to text her, but I think she's got me blocked! / Clearly she's too focused on effective governance to spend time entertaining wild opinions from constituents",
+            "text": "Derecha: «Figuraba en el comité de refrigerios, pero no se conectó ni a una sola reunión de Zoom.» — Izquierda: «Una verdadera estratega del poder hace que la gente acuda a ella. Eso dice su libro.» — Derecha: «Intenté escribirle un mensaje, ¡pero creo que me tiene bloqueada!» — Izquierda: «Está claro que está demasiado centrada en la gobernanza eficaz como para perder el tiempo atendiendo opiniones descabelladas de los votantes.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Derecha / Izquierda",
+            "original": "I guess I expect an elected official to have, you know, any accomplishments. / If you could perceive all the complex high-level moves Prell is doing, she wouldn't be savvy enough for the job! / You clearly need to get onto her mailing list.",
+            "text": "Derecha: «Supongo que de un cargo electo espero que tenga, no sé, algún logro.» — Izquierda: «Si pudieras percibir todas las complejas maniobras de alto nivel que está haciendo Prell, ¡no sería lo bastante astuta para el puesto! Claramente necesitas suscribirte a su lista de correo.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Wondermark, obra de David Malki !, lleva más de dos décadas creando collages con ilustraciones del siglo XIX para construir diálogos de una acidez contemporánea deliciosa.",
+        "miVision": "Una joya de sátira política disfrazada de chisme de club vecinal. Lo más brillante es cómo la defensora convierte cada prueba de incompetencia o pasotismo en un síntoma de genialidad estratégica («si pudieras percibir sus maniobras, no sería lo bastante astuta»).",
+        "loQueIntentaPlasmar": "Parodiar la retórica del «ajedrez en 4D», los premios autoconcedidos, los libros de liderazgo vacíos y la fe ciega de los seguidores incondicionales que justifican a cualquier cargo electo o directivo sin resultados reales.",
+        "entreLineas": "El choque entre el decorado victoriano (tazas de té, sombreros de encaje) y los términos ultramodernos (pickleball, Zoom, bloqueos de móvil, mailing list) hace que la estupidez de la burocracia y el culto al líder parezcan tan antiguos como inevitables.",
+        "quePiensaLaGente": "No hemos consultado comentarios públicos específicos de esta entrega reciente de diciembre de 2026, pero Wondermark goza de un público muy fiel precisamente por este tipo de sátiras verbales afiladas."
+      }
+    }
+  ]
+}
