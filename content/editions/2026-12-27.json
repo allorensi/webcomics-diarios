@@ -1,0 +1,1055 @@
+{
+  "slug": "2026-12-27",
+  "date": "2026-12-27",
+  "kind": "diaria",
+  "title": "Webcomics del día — 27 de diciembre de 2026",
+  "summary": "Edición del 27 de diciembre con 16 webcomics: Dilbert destacado a ancho completo (una reunión de la que no se sale nunca), los 10 favoritos fijos (El Roto con la viñeta de hoy, y de archivo xkcd, Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles) y 5 recomendaciones sorpresa (Toothpaste For Dinner, Left-Handed Toons, Savage Chickens, Cyanide and Happiness y Sarah's Scribbles).",
+  "checkedAt": "27 de diciembre de 2026, 08:55 CET",
+  "comics": [
+    {
+      "id": "dilbert-1994-02-14-marketing-meeting",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "Trapped in This Meeting Forever",
+      "titleEs": "Atrapados para siempre en esta reunión",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Sátira corporativa",
+      "originalUrl": "https://dilbert.com/strip/1994-02-14",
+      "originalDate": "14 de febrero de 1994",
+      "destacado": true,
+      "resumenCard": "Dilbert y Wally planean qué contarle esta vez al tipo de marketing para hacerle sentir impotencia, desesperación y miedo. Eligen una explicación técnica absurda: el multiplexor por división de tiempo ha abierto un agujero en el tejido del espacio… y están atrapados en esa reunión para siempre.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/dilbert-1994-02-14.gif",
+          "alt": "Tira de Dilbert de 1994 en tres viñetas. En la primera, un compañero con gafas pregunta a Dilbert qué le contarán esta vez al tipo de marketing, y Dilbert se ríe. En la segunda, Dilbert propone hacerle sentir impotencia, desesperación y miedo. En la tercera, el compañero de marketing, calvo y con gafas, escucha cómo le explican que el multiplexor por división de tiempo abrió un agujero en el tejido del espacio y que están atrapados en esa reunión para siempre.",
+          "caption": "Ingeniería creativa para sabotear una reunión con marketing"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Compañero con gafas",
+            "original": "What shall we tell the guy from marketing this time?",
+            "text": "«¿Qué le contamos esta vez al tipo de marketing?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Dilbert",
+            "original": "Hee Hee",
+            "text": "«Ji, ji.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Dilbert",
+            "original": "Let's see if we can make him feel a sense of helpless desperation and fear.",
+            "text": "«A ver si conseguimos que sienta una sensación de impotencia, desesperación y miedo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Compañero con gafas (al de marketing)",
+            "original": "The time-division multiplexer opened a hole in the fabric of space.",
+            "text": "«El multiplexor por división de tiempo abrió un agujero en el tejido del espacio.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Dilbert",
+            "original": "We're trapped in this meeting forever.",
+            "text": "«Estamos atrapados en esta reunión para siempre.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, de Scott Adams, retrata desde 1989 la vida de oficina: ingenieros pacientes, jefes absurdos y departamentos que no se entienden entre sí. Esta tira del 14 de febrero de 1994 pertenece a la etapa clásica, cuando el humor se apoyaba en la jerga técnica y en el desprecio mutuo entre ingeniería y marketing.",
+        "miVision": "Una tira pequeña y muy eficaz. Lo mejor es que la broma técnica no va dirigida al lector, sino que los ingenieros la usan como arma: inventan una catástrofe cósmica con vocabulario de telecomunicaciones solo para amargar a alguien de marketing. Y el remate, «estamos atrapados en esta reunión para siempre», funciona en dos planos, porque cualquiera que haya sufrido una reunión interminable sabe que no hace falta ningún agujero en el espacio.",
+        "loQueIntentaPlasmar": "Adams muestra cómo el conocimiento especializado puede convertirse en una herramienta de poder y de pequeña crueldad dentro de la empresa. Los ingenieros no explican: intimidan, y disfrutan haciéndolo.",
+        "entreLineas": "La risa de Dilbert en la primera viñeta anticipa que no se trata de informar, sino de divertirse a costa del otro. El «esta vez» sugiere que es una costumbre, casi un juego recurrente. El tipo de marketing, calvo y con cara de circunstancias, queda como víctima de una jerga que no puede rebatir.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta tira concreta en el archivo. En general, las tiras clásicas de Dilbert sobre reuniones interminables y sobre el choque entre ingeniería y marketing están entre las más citadas por lectores que reconocen su propia oficina."
+      }
+    },
+    {
+      "id": "el-roto-2026-12-27-algoritmo",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Algoritmo",
+      "titleEs": "El algoritmo os hará libres",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "estreno",
+      "tematica": "Sátira social y tecnológica",
+      "originalUrl": "https://elpais.com/opinion/2026-12-27/el-roto-algoritmo.html",
+      "originalDate": "27 de diciembre de 2026",
+      "resumenCard": "Un hombre trajeado mira absorto su teléfono mientras una mano le abre la tapa de los sesos y le coloca dentro otro móvil, como si le instalaran el algoritmo directamente en la cabeza. Encima, la frase: «El algoritmo os hará libres».",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/el-roto-algoritmo.jpg",
+          "alt": "Viñeta de El Roto en blanco y negro. Un hombre con traje y corbata sostiene un teléfono móvil y lo mira con expresión ausente. La parte superior de su cabeza está abierta como una tapa, y una mano introduce dentro otro teléfono. De la cabeza salen trazos ondulados. Arriba se lee: EL ALGORITMO OS HARÁ LIBRES.",
+          "caption": "Algoritmo (El País, 27 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "intro": "Viñeta original en castellano.",
+        "lines": [
+          {
+            "panel": "Viñeta única",
+            "speaker": "Texto superior",
+            "original": "EL ALGORITMO OS HARÁ LIBRES",
+            "text": "«El algoritmo os hará libres.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto (Andrés Rábago) publica a diario en El País viñetas de trazo sobrio y frases breves que condensan una crítica social, política o moral. Suele trabajar con imágenes simbólicas muy reconocibles y con lemas que invierte para desmontarlos.",
+        "miVision": "Una imagen potentísima: la cabeza abierta como la tapa de un aparato y el móvil metido dentro convierten la adicción a la pantalla en una intervención quirúrgica. El hombre no parece sufrir; mira su teléfono con una calma casi satisfecha, y eso hace la viñeta más inquietante.",
+        "loQueIntentaPlasmar": "La frase parodia el lema evangélico «la verdad os hará libres» y también los eslóganes publicitarios que prometen emancipación a través de la tecnología. El Roto sugiere lo contrario: que el algoritmo no libera, sino que ocupa el lugar del pensamiento propio.",
+        "entreLineas": "El traje sitúa al personaje como ciudadano integrado, profesional, no como un marginado. La mano que opera viene de fuera, anónima, como un poder que no vemos. Los trazos que salen de la cabeza pueden leerse como ideas que se escapan o como señales que entran: en ambos casos, la mente ya no es del todo suya.",
+        "quePiensaLaGente": "La viñeta es de hoy y no hay un recuento público verificable de reacciones. Es el tipo de imagen de El Roto sobre tecnología y control que suele circular mucho y generar lecturas coincidentes: la promesa de libertad digital como nueva forma de dependencia."
+      }
+    },
+    {
+      "id": "xkcd-1053-ten-thousand",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Ten Thousand",
+      "titleEs": "Diez mil",
+      "author": "Randall Munroe",
+      "type": "archivo",
+      "tematica": "Ciencia, conocimiento y humor",
+      "originalUrl": "https://xkcd.com/1053/",
+      "originalDate": "9 de mayo de 2012",
+      "resumenCard": "Un cálculo rápido demuestra que, por cada cosa que «todo el mundo sabe», unas 10.000 personas en Estados Unidos la oyen cada día por primera vez. Por eso conviene no burlarse de quien pregunta: así uno se pierde la alegría de contárselo.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/xkcd-1053.png",
+          "alt": "Cómic de xkcd en dos viñetas. La primera contiene un texto y unas fórmulas: la fracción que ha oído algo al nacer es 0 %, hacia los 30 años es casi el 100 %, la tasa de natalidad de EE. UU. es de unos 4.000.000 al año, y el número de personas que lo oyen por primera vez es de unas 10.000 al día. La segunda muestra a dos figuras de palo: una pregunta qué es lo de la Coca-Cola Light con Mentos y la otra, entusiasmada, le dice que es una de las 10.000 afortunadas de hoy.",
+          "caption": "Ten Thousand (xkcd #1053)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Narrador",
+            "original": "I try not to make fun of people for admitting they don't know things.",
+            "text": "«Intento no burlarme de la gente por admitir que no sabe cosas.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Narrador",
+            "original": "Because for each thing \"everyone knows\" by the time they're adults, every day there are, on average, 10,000 people in the US hearing about it for the first time.",
+            "text": "«Porque, por cada cosa que “todo el mundo sabe” al llegar a adulto, cada día hay, de media, 10.000 personas en EE. UU. que la oyen por primera vez.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Cálculo",
+            "original": "Fraction who have heard of it at birth = 0% / Fraction who have heard of it by 30 ≈ 100% / US birth rate ≈ 4,000,000/year / Number hearing about it for the first time ≈ 10,000/day",
+            "text": "«Fracción que lo ha oído al nacer = 0 % / Fracción que lo ha oído a los 30 ≈ 100 % / Natalidad en EE. UU. ≈ 4.000.000/año / Número que lo oye por primera vez ≈ 10.000/día.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Narrador",
+            "original": "If I make fun of people, I train them not to tell me when they have those moments. And I miss out on the fun.",
+            "text": "«Si me burlo de la gente, la enseño a no contarme cuándo tiene esos momentos. Y me pierdo la diversión.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Persona 1",
+            "original": "\"Diet coke and mentos thing\"? What's that?",
+            "text": "«¿Lo de la Coca-Cola Light y los Mentos? ¿Qué es eso?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Persona 2",
+            "original": "Oh man! Come on, we're going to the grocery store.",
+            "text": "«¡Anda ya! Venga, vamos al supermercado.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Persona 1",
+            "original": "Why?",
+            "text": "«¿Por qué?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Persona 2",
+            "original": "You're one of today's lucky 10,000.",
+            "text": "«Eres una de las 10.000 afortunadas de hoy.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Saying 'what kind of an idiot doesn't know about the Yellowstone supervolcano' is so much more boring than telling someone about the Yellowstone supervolcano for the first time.",
+          "text": "«Decir “¿qué clase de idiota no sabe lo del supervolcán de Yellowstone?” es mucho más aburrido que contarle a alguien lo del supervolcán de Yellowstone por primera vez.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es uno de los webcomics más influyentes, conocido por mezclar ciencia, matemáticas, informática y humor seco con figuras de palo. «Ten Thousand», de mayo de 2012, se volvió una referencia habitual en internet para defender la curiosidad frente al desdén.",
+        "miVision": "Es de esos xkcd que cambian un poco la manera de tratar a los demás. El cálculo es deliberadamente aproximado, casi una estimación de servilleta, pero basta para darle la vuelta a la vergüenza de no saber algo: cada día hay miles de personas descubriendo lo mismo, y acompañarlas es más divertido que ridiculizarlas.",
+        "loQueIntentaPlasmar": "Munroe defiende una actitud generosa ante la ignorancia ajena. No saber algo no es un defecto moral, sino una etapa por la que todos pasamos con cada conocimiento, y quien se burla se cierra la puerta a compartir el entusiasmo del descubrimiento.",
+        "entreLineas": "El ejemplo elegido, el experimento de la Coca-Cola Light con Mentos, es perfecto porque es cultura popular y espectáculo a la vez: la persona 2 no solo explica, quiere ir corriendo a enseñarlo. El texto alternativo remata la idea con otro ejemplo, el supervolcán de Yellowstone, y subraya que la burla es, además, aburrida.",
+        "quePiensaLaGente": "La expresión «lucky 10,000» se ha usado durante años en foros y conversaciones técnicas como recordatorio amable cuando alguien pregunta algo básico. Es una de las tiras de xkcd más citadas precisamente por ese mensaje."
+      }
+    },
+    {
+      "id": "existential-comics-250-brief-history-of-metaphysics",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "A Brief History of Metaphysics",
+      "titleEs": "Breve historia de la metafísica",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Filosofía",
+      "originalUrl": "https://existentialcomics.com/comic/250",
+      "originalDate": "Archivo de Existential Comics",
+      "resumenCard": "Doce filósofos, de Tales a Kant, proclaman cada uno qué es «todo»: agua, fuego, átomos, formas, Dios, mónadas, noúmenos… Hasta que Wittgenstein, en 1922, zanja que la especulación metafísica es una estupidez y que todo ha sido una enorme pérdida de tiempo.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/existential-250.png",
+          "alt": "Cómic de Existential Comics en doce viñetas, en tres filas de cuatro. Cada viñeta muestra a un filósofo con su nombre y fecha debajo y un bocadillo: Tales (todo es agua), Heráclito (todo es fuego), Demócrito (todo son átomos), Platón (todo son formas), Plotino (todo es el Uno), Averroes (todo es emanación), Descartes (todo es mente o cuerpo), Spinoza (todo es Dios), Berkeley (todo son ideas), Leibniz (todo son mónadas) y Kant (todo son noúmenos). En la última, Wittgenstein dice que la especulación metafísica es estúpida y que todo ha sido una enorme pérdida de tiempo.",
+          "caption": "A Brief History of Metaphysics (Existential Comics #250)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Tales, 600 a. C.",
+            "original": "Everything is water.",
+            "text": "«Todo es agua.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Heráclito, 500 a. C.",
+            "original": "Everything is fire.",
+            "text": "«Todo es fuego.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Demócrito, 400 a. C.",
+            "original": "Everything is atoms.",
+            "text": "«Todo son átomos.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Platón, 300 a. C.",
+            "original": "Everything is forms.",
+            "text": "«Todo son formas.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Plotino, 250",
+            "original": "Everything is the One.",
+            "text": "«Todo es el Uno.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Averroes, 1180",
+            "original": "Everything is emanation.",
+            "text": "«Todo es emanación.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Descartes, 1641",
+            "original": "Everything is mind or body.",
+            "text": "«Todo es mente o cuerpo.»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Spinoza, 1677",
+            "original": "Everything is God.",
+            "text": "«Todo es Dios.»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Berkeley, 1713",
+            "original": "Everything is ideas.",
+            "text": "«Todo son ideas.»"
+          },
+          {
+            "panel": "Viñeta 10",
+            "speaker": "Leibniz, 1714",
+            "original": "Everything is monads.",
+            "text": "«Todo son mónadas.»"
+          },
+          {
+            "panel": "Viñeta 11",
+            "speaker": "Kant, 1781",
+            "original": "Everything is noumena.",
+            "text": "«Todo son noúmenos.»"
+          },
+          {
+            "panel": "Viñeta 12",
+            "speaker": "Wittgenstein, 1922",
+            "original": "Actually, it turns out metaphysical speculation is stupid, and this has all been a huge waste of time.",
+            "text": "«En realidad, resulta que la especulación metafísica es una estupidez, y todo esto ha sido una enorme pérdida de tiempo.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Also...everything is facts.",
+          "text": "«Además… todo son hechos.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, pone a dialogar a filósofos de todas las épocas en situaciones cotidianas o en resúmenes deliberadamente simplificados de sus ideas. «A Brief History of Metaphysics» recorre en doce viñetas más de dos mil años de intentos por decir de qué está hecho, en el fondo, todo.",
+        "miVision": "Un gag de acumulación muy bien construido. La fórmula «todo es…» se repite hasta volverse cómica por sí sola, y cada filósofo parece convencido de haber encontrado la respuesta definitiva. El corte final de Wittgenstein funciona porque rompe el patrón justo cuando el lector ya espera otra definición.",
+        "loQueIntentaPlasmar": "El cómic resume, con mucha ironía, la ambición de la metafísica por hallar un principio único de la realidad, y la reacción del primer Wittgenstein y del positivismo lógico: muchas de esas grandes afirmaciones serían, según esa crítica, sinsentidos o problemas mal planteados.",
+        "entreLineas": "Las simplificaciones son caricaturas, pero reconocibles: el agua de Tales, el fuego de Heráclito, las mónadas de Leibniz. Que Wittgenstein aparezca con gesto de fastidio y las manos abiertas refuerza el tono de «ya basta». El texto alternativo, «además… todo son hechos», guiña al arranque del Tractatus, donde el mundo es la totalidad de los hechos, no de las cosas.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables en la página del cómic. Entre lectores de filosofía, este tipo de repaso histórico de Existential Comics suele valorarse como divulgación humorística, aunque las reducciones a una frase sean, por fuerza, injustas con cada autor."
+      }
+    },
+    {
+      "id": "the-oatmeal-rat-rage",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "Rage",
+      "titleEs": "Rabia",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Humor absurdo",
+      "originalUrl": "https://theoatmeal.com/comics/rat_rage",
+      "originalDate": "Archivo de The Oatmeal",
+      "resumenCard": "Dos ratas están dentro de una jaula, sentadas como en una sesión de terapia. La rata paciente empieza, dramática: «A pesar de toda mi rabia…», y la terapeuta, con libreta en mano, la anima: «Continúa».",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/oatmeal-rat-rage.png",
+          "alt": "Viñeta de The Oatmeal sobre fondo rosa. Dentro de una jaula metálica con asa, una rata gris está tumbada en un diván con las patas levantadas y dice: DESPITE ALL MY RAGE ... Frente a ella, otra rata sentada en un sillón sostiene una libreta y responde: Go on.",
+          "caption": "Rage (The Oatmeal)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta única",
+            "speaker": "Rata paciente, en el diván",
+            "original": "Despite all my rage ...",
+            "text": "«A pesar de toda mi rabia…»"
+          },
+          {
+            "panel": "Viñeta única",
+            "speaker": "Rata terapeuta",
+            "original": "Go on.",
+            "text": "«Continúa.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal, de Matthew Inman, combina tiras largas y viñetas breves con humor absurdo, animales parlantes y observaciones sobre la vida moderna. Esta viñeta, titulada «Rage», es de las mínimas: una sola imagen, dos frases y un juego de palabras.",
+        "miVision": "Un chiste de una sola capa, pero muy limpio. La gracia está en ver a una rata en terapia empezando una frase que cualquier aficionado al rock reconoce como el inicio de «Bullet with Butterfly Wings», de Smashing Pumpkins: «Despite all my rage I am still just a rat in a cage». La rata no necesita terminar; la jaula ya lo dice todo.",
+        "loQueIntentaPlasmar": "Inman juega con la literalidad: la famosa metáfora de sentirse «una rata en una jaula» se convierte aquí en una rata de verdad, en una jaula de verdad, contándoselo a su terapeuta.",
+        "entreLineas": "El «continúa» de la terapeuta es clave, porque invita a completar mentalmente la letra. La postura de la paciente, tumbada y gesticulando, parodia la escena clásica del diván, y el fondo rosa suave contrasta con la palabra «rabia».",
+        "quePiensaLaGente": "No hay comentarios públicos verificables asociados a esta viñeta concreta. El juego depende de reconocer la canción, así que suele gustar especialmente a quien la tiene en la cabeza y sonríe al completar la frase."
+      }
+    },
+    {
+      "id": "pbf-sisyphus-myth",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Sisyphus Myth",
+      "titleEs": "El mito de Sísifo",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Humor absurdo y mitología",
+      "originalUrl": "https://pbfcomics.com/comics/sisyphus-myth/",
+      "originalDate": "Archivo de The Perry Bible Fellowship (reeditado en la web en marzo de 2023)",
+      "resumenCard": "Un dios condena a un mortal a empujar una roca cuesta arriba para siempre. Tiempo después, Sísifo ha convertido el castigo en un gimnasio: culturistas, levantadores de pesas y un puesto de «Sisyfitness» donde se apunta la clientela.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/pbf-sisyphus.png",
+          "alt": "Cómic de The Perry Bible Fellowship en tonos sepia. Arriba, una mano divina señala a un hombre pequeño y le condena a empujar una roca cuesta arriba para siempre. En medio, el hombre carga la enorme roca ladera arriba, junto a un pergamino que dice LATER... Abajo, la ladera se ha llenado de gente musculosa levantando piedras y haciendo ejercicio alrededor de la gran roca, con un puesto rotulado SISYFITNESS.",
+          "caption": "Sisyphus Myth (The Perry Bible Fellowship)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Voz divina (mano que señala)",
+            "original": "Mortal. I condemn you to push a boulder uphill forever",
+            "text": "«Mortal. Te condeno a empujar una roca cuesta arriba para siempre.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Sin diálogo",
+            "original": "(Sísifo carga la enorme roca cuesta arriba.)",
+            "text": "(Sísifo carga la enorme roca cuesta arriba.)"
+          },
+          {
+            "panel": "Cartela",
+            "original": "Later...",
+            "text": "«Más tarde…»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Cartel del puesto",
+            "original": "Sisyfitness",
+            "text": "«Sisyfitness» (juego con Sísifo y fitness)."
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship, de Nicholas Gurewitch, es famoso por sus historias cortas de dibujo muy cuidado, humor negro y giros inesperados. Muchas de sus entregas parten de mitos, cuentos o situaciones reconocibles y las llevan a un desenlace absurdo.",
+        "miVision": "Una reinterpretación divertidísima del castigo eterno. El mito de Sísifo suele leerse como símbolo del esfuerzo inútil; aquí el esfuerzo se vuelve moda, negocio y culto al cuerpo. La última viñeta está llena de detalles: gente levantando piedras, un forzudo posando, alguien empujando la gran roca y hasta una figura en lo alto.",
+        "loQueIntentaPlasmar": "Gurewitch se burla de la capacidad humana de convertir cualquier cosa, incluso un castigo divino, en oportunidad, espectáculo o estilo de vida. También hay una lectura amable: lo que era condena puede acabar siendo comunidad y ejercicio.",
+        "entreLineas": "El nombre «Sisyfitness» condensa el chiste: el sufrimiento repetitivo de Sísifo encaja demasiado bien con la repetición del gimnasio. El dios que condena desaparece; en la escena final ya no hay castigo visible, sino clientela. La condena se ha normalizado hasta parecer una actividad elegida.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables en la página de esta entrega. PBF tiene una comunidad fiel que suele celebrar precisamente estos giros en los que una premisa solemne termina en un disparate cotidiano."
+      }
+    },
+    {
+      "id": "oglaf-buoyancy",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Buoyancy",
+      "titleEs": "Flotabilidad",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Humor absurdo",
+      "originalUrl": "https://www.oglaf.com/buoyancy/",
+      "originalDate": "16 de noviembre de 2025",
+      "resumenCard": "Tras un naufragio no quedan botes salvavidas, así que un oficial propone subirse al «cocodrilo de escape». Los náufragos descubren que el cocodrilo fue el único superviviente del hundimiento y, en vez de sospechar, concluyen entusiasmados que habría que sustituir todos los botes por cocodrilos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/oglaf-buoyancy.jpg",
+          "alt": "Tira de Oglaf en tonos morados y azulados. Un oficial anuncia que no quedan botes salvavidas y ordena subir al cocodrilo de escape. Tres náufragos dudan, aceptan y se sientan sobre el cocodrilo, que flota. Luego aparecen remando en un bote mientras el cocodrilo nada a su lado. Al final, en el muelle, el cocodrilo descansa mientras dos oficiales comentan que fue el único superviviente del naufragio y proponen reemplazar todos los botes salvavidas por cocodrilos.",
+          "caption": "Buoyancy (Oglaf, 16 de noviembre de 2025)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Oficial",
+            "original": "All the lifeboats are gone!",
+            "text": "«¡No queda ningún bote salvavidas!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Náufrago",
+            "original": "That seems way more dangerous than a lifeboat",
+            "text": "«Eso parece mucho más peligroso que un bote salvavidas.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Oficial",
+            "original": "Climb onto the escape crocodile!",
+            "text": "«¡Subíos al cocodrilo de escape!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Náufragos",
+            "original": "Well yeah- that's why it's still here / Fiiine",
+            "text": "«Bueno, sí… por eso sigue aquí.» — «Vaaale.»"
+          },
+          {
+            "panel": "Viñetas 3 a 6",
+            "speaker": "Sin diálogo",
+            "original": "(Los tres se sientan sobre el cocodrilo, que flota tranquilamente; después reman en un bote mientras el cocodrilo nada junto a ellos.)",
+            "text": "(Los tres se sientan sobre el cocodrilo, que flota tranquilamente; después reman en un bote mientras el cocodrilo nada junto a ellos.)"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Oficiales en el muelle",
+            "original": "Escape crocodile was the only survivor of the wreck",
+            "text": "«El cocodrilo de escape fue el único superviviente del naufragio.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Oficiales en el muelle",
+            "original": "Amazing. Let's replace all lifeboats with them",
+            "text": "«Increíble. Sustituyamos todos los botes salvavidas por ellos.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / título al pasar el ratón",
+          "original": "Alt: Longboat / Title: Non-slip surface on crocodile makes it extra safe",
+          "text": "Alt: «Barco largo.» — Título: «La superficie antideslizante del cocodrilo lo hace aún más seguro.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne, es un webcomic de fantasía y humor absurdo, a menudo subido de tono, que disfruta llevando una premisa ridícula hasta sus últimas consecuencias lógicas. «Buoyancy», de noviembre de 2025, es una de sus tiras de aventuras marítimas con un giro burocrático.",
+        "miVision": "El chiste está en la conclusión triunfal del final. Que el cocodrilo sea el único superviviente debería hacer saltar todas las alarmas, pero los oficiales lo interpretan como prueba de eficacia. Es una sátira perfecta de las decisiones que confunden «sobrevivió» con «salvó a alguien».",
+        "loQueIntentaPlasmar": "Cooper y Bayne se ríen de la lógica institucional que extrae conclusiones entusiastas de datos incompletos, y de paso del lenguaje de la seguridad: el cocodrilo de escape se presenta como equipamiento, con su supuesta superficie antideslizante.",
+        "entreLineas": "En las viñetas intermedias, los náufragos acaban en un bote de remos mientras el cocodrilo nada a su lado, lo que sugiere que el animal no era tan imprescindible. Aun así, el relato oficial del muelle lo convierte en héroe. El título, «Flotabilidad», suena a informe técnico sobre un cocodrilo.",
+        "quePiensaLaGente": "Oglaf no muestra comentarios en su web, así que no hay reacciones públicas verificables de esta tira. El humor de falsa lógica y remate institucional es una de las marcas reconocibles de la serie."
+      }
+    },
+    {
+      "id": "mr-lovenstein-36779-free-hugs",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "Free* Hugs",
+      "titleEs": "Abrazos gratis*",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Humor negro y sátira del consumo",
+      "originalUrl": "https://tapas.io/episode/36779",
+      "originalDate": "14 de abril de 2014",
+      "resumenCard": "Alguien ofrece abrazos gratis con un cartel. Tras el abrazo, cobra veinte dólares y le da la vuelta al cartel: la letra pequeña explica que aceptar un abrazo «gratis» te inscribe en un programa con cuota mensual, tasa de alta y penalización por cancelación.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/mrlovenstein-free-hugs.jpg",
+          "alt": "Tira de Mr. Lovenstein en seis viñetas. Un chico sostiene un cartel de FREE HUGS ante otro. Se abrazan. Después el del cartel dice «That'll be twenty bucks» y le da la vuelta. El reverso muestra un asterisco junto a FREE y un texto legal: consentir un abrazo gratis inscribe automáticamente en el programa triple advantage hugging, con 15 dólares mensuales, 20 de alta y 50 de cancelación, firmado por The Free Hugs Bureau, Inc.",
+          "caption": "Free* Hugs (Mr. Lovenstein, 14 de abril de 2014)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Cartel",
+            "original": "Free hugs",
+            "text": "«Abrazos gratis.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Sin diálogo",
+            "original": "(Los dos se abrazan.)",
+            "text": "(Los dos se abrazan.)"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "El del cartel",
+            "original": "That'll be twenty bucks.",
+            "text": "«Son veinte pavos.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Reverso del cartel",
+            "original": "Free* hugs",
+            "text": "«Abrazos gratis*.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Sin diálogo",
+            "original": "(El otro mira el reverso del cartel, desconcertado.)",
+            "text": "(El otro mira el reverso del cartel, desconcertado.)"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Letra pequeña",
+            "original": "*Consenting to one 'free hug' automatically enrolls you into the triple advantage hugging program. This program has a $15 monthly fee, an additional $20 activation fee upon initial enrollment, and a $50 cancellation fee.",
+            "text": "«*Consentir un “abrazo gratis” te inscribe automáticamente en el programa de abrazos triple ventaja. Este programa tiene una cuota mensual de 15 $, una tasa de activación adicional de 20 $ al inscribirse y una penalización de 50 $ por cancelación.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Firma",
+            "original": "The Free Hugs Bureau, Inc.",
+            "text": "«The Free Hugs Bureau, Inc.» (la Oficina de Abrazos Gratis, S. A.)."
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein, de J. L. Westover, es un webcomic de trazo sencillo y humor seco, a menudo negro, que retuerce situaciones amables hasta volverlas incómodas o absurdas. «Free* Hugs» es de 2014.",
+        "miVision": "El asterisco del título ya avisa, pero el golpe llega después del abrazo, cuando la ternura se convierte en factura. La letra pequeña está redactada con la solemnidad de un contrato de telefonía o de gimnasio, y esa imitación del lenguaje legal es lo que hace reír.",
+        "loQueIntentaPlasmar": "Westover satiriza las ofertas «gratis» que esconden suscripciones, permanencias y penalizaciones. Incluso un gesto afectuoso puede ser la puerta de entrada a un modelo de negocio abusivo.",
+        "entreLineas": "El abrazo ocurre antes de que el cliente pueda leer las condiciones, igual que muchos servicios se aceptan antes de entender el contrato. La firma «The Free Hugs Bureau, Inc.» inventa una institución que burocratiza el cariño. La cara del abrazado en la quinta viñeta, mirando el papel, es la del consumidor que descubre la trampa demasiado tarde.",
+        "quePiensaLaGente": "No hay un recuento de comentarios verificable que pueda citar de esta entrega. El chiste de las suscripciones ocultas es muy reconocible y suele conectar con cualquiera que haya intentado darse de baja de un servicio."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-181-diogenes",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Diogenes",
+      "titleEs": "Diógenes",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Historia y humor",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=181",
+      "originalDate": "Archivo clásico de Hark! A Vagrant",
+      "resumenCard": "Una mujer encuentra a un hombre barbudo viviendo dentro de un contenedor de reciclaje. Él resulta ser Diógenes, que defiende su cubo como su hogar, rechaza que le den la botella al reciclador y, cuando un transeúnte le dice que se busque un trabajo, responde que está ocupado.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/hark-181.png",
+          "alt": "Cómic de Hark! A Vagrant sobre Diógenes. Una mujer sostiene una botella y luego la tira hacia un contenedor marcado RECYCLE ONLY, de donde sale un «HEY». Un hombre barbudo asoma del contenedor y protesta que ese cubo es su casa. Ella se disculpa y le ofrece dar la botella al reciclador, y él contesta que solo si ella se larga. Después ella se pregunta si estará haciendo algo indebido ahí dentro. Al final, un hombre trajeado le dice al barbudo que se busque un trabajo, y él responde que está ocupado.",
+          "caption": "Diogenes (Hark! A Vagrant #181)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Voz desde el contenedor",
+            "original": "Hey",
+            "text": "«¡Eh!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Mujer",
+            "original": "Oh I'm sorry!",
+            "text": "«¡Ay, perdona!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Hombre que asoma del contenedor",
+            "original": "What's the big idea",
+            "text": "«¿Pero qué te has creído?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Mujer",
+            "original": "Oh - Diogenes",
+            "text": "«Ah… Diógenes.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Diógenes",
+            "original": "This tub is my home you fat bint!",
+            "text": "«¡Este cubo es mi casa, so gorda!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Mujer",
+            "original": "Sorry",
+            "text": "«Perdona.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Mujer",
+            "original": "Could you give this to the recycling man when he comes?",
+            "text": "«¿Podrías darle esto al del reciclaje cuando venga?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Diógenes",
+            "original": "Only if you beat it",
+            "text": "«Solo si te largas.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Mujer",
+            "original": "I hope he isn't masturbating in there",
+            "text": "«Espero que no se esté masturbando ahí dentro.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Hombre trajeado",
+            "original": "Get a job",
+            "text": "«Búscate un trabajo.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Hombre trajeado",
+            "original": "Man who am I kidding",
+            "text": "«Bah, a quién quiero engañar.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Diógenes",
+            "original": "I'm busy",
+            "text": "«Estoy ocupado.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant, de Kate Beaton, relee la historia, la literatura y los personajes célebres con un dibujo suelto y un humor irreverente. En esta entrega, subtitulada en la propia página como el hombre más gruñón y maloliente de Grecia, aparece Diógenes el cínico, famoso por vivir con lo mínimo y por su desprecio de las convenciones.",
+        "miVision": "Beaton traslada el tonel de Diógenes a un contenedor de reciclaje moderno, y el choque funciona enseguida. Diógenes sigue siendo insolente, territorial y nada interesado en quedar bien. La última viñeta, con el «estoy ocupado», conserva su fama de filósofo que no se deja sermonear.",
+        "loQueIntentaPlasmar": "El cómic juega con la leyenda de Diógenes: la vida austera, la franqueza brutal y la indiferencia ante el juicio social. Puesto en un contenedor de reciclaje, el filósofo antiguo parece un sintecho contemporáneo, y eso permite reírse también de cómo miramos a quien vive fuera de las normas.",
+        "entreLineas": "La mujer intenta ser educada y práctica, incluso ecológica, pero Diógenes responde con insultos. El hombre trajeado que le dice que se busque un trabajo se desdice en voz baja, como si él tampoco creyera en su propio consejo. La sospecha de la mujer sobre lo que ocurre dentro del cubo alude, en tono grosero, a las anécdotas antiguas sobre la falta de pudor de Diógenes.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables en la página de esta entrega. Las tiras históricas de Kate Beaton suelen gustar por mezclar erudición ligera con diálogos deliberadamente maleducados y actuales."
+      }
+    },
+    {
+      "id": "war-and-peas-nerd",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "Nerd",
+      "titleEs": "Empollón",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Humor negro y animales",
+      "originalUrl": "https://warandpeas.com/2026/11/29/cat-refuses-grim-reaper-comic/",
+      "originalDate": "29 de noviembre de 2026",
+      "resumenCard": "La Muerte visita a Mister Fluffles para decirle que su nombre está en la lista. El gato, tumbado en su cojín, se burla de sus gafas y se niega a irse a ninguna parte llamándola empollona. La Muerte se marcha pensando que odia a los gatos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/warandpeas-nerd.jpg",
+          "alt": "Cómic vertical de War and Peas. La Muerte, encapuchada y con gafas, sostiene una guadaña y una lista, y dice a un gato naranja llamado Mister Fluffles que su nombre está en la lista. El gato pregunta qué ha pasado y ella explica que al parecer lo ha atacado una manada de perros. El gato se ríe de sus gafas, dice que se está haciendo vieja y le ordena que se largue, y luego afirma que no va a ir a ninguna parte y la llama empollona. En la última viñeta, de noche, la Muerte se aleja pensando: I hate cats.",
+          "caption": "Nerd (War and Peas, 29 de noviembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "La Muerte",
+            "original": "Mister Fluffles, your name is on the list",
+            "text": "«Mister Fluffles, tu nombre está en la lista.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Mister Fluffles",
+            "original": "Really? What happened?",
+            "text": "«¿En serio? ¿Qué ha pasado?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "La Muerte",
+            "original": "Apparently, you've been mauled by a pack of dogs.",
+            "text": "«Al parecer, te ha atacado una manada de perros.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Mister Fluffles",
+            "original": "What's with the fucking glasses?",
+            "text": "«¿Y qué pasa con esas putas gafas?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Mister Fluffles",
+            "original": "Haha",
+            "text": "«Ja, ja.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "La Muerte",
+            "original": "I'm getting old.",
+            "text": "«Me estoy haciendo vieja.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "La Muerte",
+            "original": "Come on, move it.",
+            "text": "«Venga, muévete.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Mister Fluffles",
+            "original": "I'm not going anywhere, you fucking nerd.",
+            "text": "«No voy a ir a ninguna parte, puto empollón.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "La Muerte (pensamiento)",
+            "original": "I hate cats.",
+            "text": "«Odio a los gatos.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas, de Elizabeth Pich y Jonathan Kunz, es un webcomic alemán de humor negro, absurdo y a menudo protagonizado por animales con muy mala leche. Esta entrega del 29 de noviembre de 2026 enfrenta a la Muerte con un gato.",
+        "miVision": "El gato se comporta exactamente como un gato: indiferente, insolente y convencido de que las normas no van con él, ni siquiera la de morirse. La Muerte, en cambio, aparece vulnerable, con gafas y admitiendo que se hace mayor, lo que invierte la jerarquía habitual.",
+        "loQueIntentaPlasmar": "El cómic exagera la fama de los gatos como criaturas altivas e ingobernables hasta el punto de que ni la Muerte consigue llevárselos. El humor sale de esa negativa rotunda y del insulto final.",
+        "entreLineas": "La causa de la muerte, una manada de perros, añade otra rivalidad animal clásica. Que la Muerte necesite gafas humaniza a un personaje que debería imponer respeto, y el gato lo detecta enseguida para burlarse. El pensamiento final, «odio a los gatos», es la rendición de quien ha perdido la discusión.",
+        "quePiensaLaGente": "No hay un recuento público verificable de comentarios de esta entrega. War and Peas suele tener buena acogida entre lectores que disfrutan del humor animal cruel y de los personajes que se niegan a cooperar."
+      }
+    },
+    {
+      "id": "work-chronicles-imposter-syndrome",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Imposter syndrome",
+      "titleEs": "Síndrome del impostor",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Sátira laboral",
+      "originalUrl": "https://www.workchronicles.com/p/comic-imposter-syndrome-7e8",
+      "originalDate": "14 de diciembre de 2026",
+      "resumenCard": "La jefa llama a Bob a su despacho. Él da por hecho que le van a despedir porque ella se ha dado cuenta de que contratarle fue un error. Pero le felicita y le sube el sueldo… y Bob concluye que solo es cuestión de días que descubra que es un error.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/workchronicles-imposter.png",
+          "alt": "Cómic de Work Chronicles en seis viñetas. La jefa, etiquetada MANAGER, pregunta a Bob si puede hablar con él en su despacho. Bob piensa que le van a despedir y que ella se ha dado cuenta de que fue un error contratarle. En el despacho, ella le dice que está haciendo un gran trabajo y que le va a subir el sueldo. Bob, cabizbajo, piensa que quedan menos días para que se dé cuenta de que es un error.",
+          "caption": "Imposter syndrome (Work Chronicles, 14 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Jefa",
+            "original": "Bob, can I speak to you in my office?",
+            "text": "«Bob, ¿puedo hablar contigo en mi despacho?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Bob (pensamiento)",
+            "original": "Oh no. I'm going to get fired.",
+            "text": "«Oh, no. Me van a despedir.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Bob (pensamiento)",
+            "original": "She realises it was a mistake to hire me.",
+            "text": "«Se ha dado cuenta de que fue un error contratarme.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Jefa",
+            "original": "Bob, you're doing a great job.",
+            "text": "«Bob, estás haciendo un gran trabajo.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Jefa",
+            "original": "I'm giving you a raise!",
+            "text": "«¡Te voy a subir el sueldo!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Bob (pensamiento)",
+            "original": "Oh no. More days until she realises I'm a mistake.",
+            "text": "«Oh, no. Quedan menos días para que se dé cuenta de que soy un error.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles publica viñetas breves sobre la vida de oficina, con personajes minimalistas y pensamientos internos que revelan inseguridades, malentendidos y absurdos laborales. «Imposter syndrome» es del 14 de diciembre de 2026.",
+        "miVision": "El mecanismo es muy reconocible: una frase neutra de la jefa basta para que Bob construya el peor escenario. Lo más triste y gracioso es que ni el elogio ni el aumento corrigen esa lectura; el síndrome del impostor reinterpreta el éxito como un aplazamiento.",
+        "loQueIntentaPlasmar": "El cómic muestra cómo la inseguridad laboral puede ser independiente de los hechos. Bob no evalúa lo que ocurre, sino lo que teme que ocurra, y cualquier resultado confirma su miedo.",
+        "entreLineas": "La llamada al despacho es ambigua a propósito, y Bob la llena con su propia ansiedad. En la última viñeta su expresión decae justo cuando debería alegrarse. El aumento, que objetivamente alarga su estancia y reconoce su trabajo, se convierte para él en menos días de margen antes de ser descubierto.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables que pueda citar de esta entrega. El síndrome del impostor es un tema muy compartido en entornos profesionales, y este tipo de viñeta suele generar identificación inmediata."
+      }
+    },
+    {
+      "id": "toothpaste-for-dinner-are-u-mad-at-me",
+      "number": 12,
+      "series": "Toothpaste For Dinner",
+      "seriesSlug": "toothpaste-for-dinner",
+      "title": "are u mad at me",
+      "titleEs": "¿estás enfadado conmigo?",
+      "author": "Drew",
+      "type": "sorpresa",
+      "tematica": "Humor absurdo y relaciones",
+      "originalUrl": "https://toothpastefordinner.com/122126",
+      "originalDate": "21 de diciembre de 2026",
+      "resumenCard": "Una figura enfurruñada, con los brazos cruzados, está junto a una lápida en la que pone «ARE U MAD AT ME?». La pregunta de pareja, escrita en lenguaje de mensaje de texto, queda dirigida a alguien que ya no puede contestar.",
+      "surpriseNote": "Recomendación sorpresa del día: Toothpaste For Dinner, de Drew, un webcomic de dibujo mínimo y frases en minúsculas que convierte situaciones cotidianas en giros raros y secos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/toothpastfordinner-are-u-mad-at-me.gif",
+          "alt": "Viñeta de Toothpaste For Dinner en blanco y negro. A la izquierda hay una lápida con la inscripción ARE U MAD AT ME? A la derecha, un personaje redondeado con el ceño fruncido y los brazos cruzados mira hacia la lápida.",
+          "caption": "are u mad at me (Toothpaste For Dinner, 21 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta única",
+            "speaker": "Inscripción de la lápida",
+            "original": "Are u mad at me?",
+            "text": "«¿Estás enfadado conmigo?»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Toothpaste For Dinner es el webcomic de Drew, con dibujos de línea muy simple, textos informales y un humor que suele nacer de una sola imagen acompañada de una frase. Esta entrega es del 21 de diciembre de 2026.",
+        "miVision": "Una viñeta de pocas líneas y mucha incomodidad. La pregunta «¿estás enfadado conmigo?» es de las más comunes en una relación, pero puesta en una lápida se vuelve imposible de responder. El personaje vivo, cruzado de brazos y con cara de enfado, parece confirmar la sospecha sin decir nada.",
+        "loQueIntentaPlasmar": "Drew lleva al extremo la ansiedad de no saber qué piensa el otro. La muerte no cierra la duda: la deja escrita, en un tono de mensaje de texto, como si la conversación siguiera pendiente.",
+        "entreLineas": "La ortografía «u» en lugar de «you» rebaja la solemnidad de la lápida y la acerca a un chat. No queda claro quién está enfadado ni quién pregunta, y esa ambigüedad es parte del chiste: el vivo parece molesto, y la lápida parece la que reclama una respuesta.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega. El estilo de Toothpaste For Dinner suele apreciarse por ese humor lacónico en el que una imagen basta para sugerir una historia entera."
+      }
+    },
+    {
+      "id": "left-handed-toons-1914-standard-model-of-ario-theory",
+      "number": 13,
+      "series": "Left-Handed Toons",
+      "seriesSlug": "left-handed-toons",
+      "title": "The Standard Model of Ario Theory",
+      "titleEs": "El modelo estándar de la teoría de Ario",
+      "author": "Drew Fairweather (Drew)",
+      "type": "sorpresa",
+      "tematica": "Humor friki y pseudociencia",
+      "originalUrl": "http://www.lefthandedtoons.com/1914/",
+      "originalDate": "27 de junio de 2018",
+      "resumenCard": "Si Mario y Luigi visten colores complementarios, y Wario y Waluigi también, la lógica del diagrama exige una tercera pareja: 3ario y 3uigi, vestidos de azul y naranja, de cuyas propiedades se sabe muy poco.",
+      "surpriseNote": "Recomendación sorpresa del día: Left-Handed Toons, de Drew, autor también de Toothpaste For Dinner, con un humor de falsa erudición que trata disparates como si fueran teorías científicas.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/lefthandedtoons-ario-uigi.gif",
+          "alt": "Cómic de Left-Handed Toons. Arriba, un texto explica que las dos parejas conocidas Ario/Uigi visten colores complementarios, lo que implica una tercera pareja de azul y naranja. En el centro, un diagrama enfrenta a Luigi con Wario y a Mario con Waluigi mediante círculos de colores complementarios, con dos siluetas con interrogantes. Abajo se lee que poco se sabe de 3ario y 3uigi, dibujados como una figura alta y delgada de azul y otra baja y robusta de naranja, con la nota (artist depiction).",
+          "caption": "The Standard Model of Ario Theory (Left-Handed Toons #1914)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Texto superior",
+            "original": "The two known Ario/Uigi pairs are dressed in complementary colors. This implies the existence of a third pair that wears blue and orange.",
+            "text": "«Las dos parejas Ario/Uigi conocidas visten colores complementarios. Esto implica la existencia de una tercera pareja que viste de azul y naranja.»"
+          },
+          {
+            "panel": "Texto inferior",
+            "original": "Little is known about the properties of this proposed 3ario and 3uigi.",
+            "text": "«Poco se sabe de las propiedades de estos 3ario y 3uigi propuestos.»"
+          },
+          {
+            "panel": "Pie",
+            "original": "(artist depiction)",
+            "text": "«(representación artística)». "
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Left-Handed Toons, de Drew Fairweather, comparte con Toothpaste For Dinner el gusto por el humor conceptual, pero a menudo adopta el tono de un artículo científico o de una teoría conspirativa dibujada a mano. Esta entrega es del 27 de junio de 2018.",
+        "miVision": "Es un chiste de nerd hecho con mucha seriedad falsa. El diagrama de colores complementarios imita los esquemas de física de partículas, y el nombre «modelo estándar» eleva una tontería sobre los hermanos de Nintendo a categoría de teoría. La pareja inventada, alta y flaca una, baja y gorda la otra, respeta la silueta de Luigi y Mario pero con los colores cambiados.",
+        "loQueIntentaPlasmar": "El cómic parodia la tentación de encontrar patrones donde solo hay diseño de personajes, y el lenguaje científico que presenta hipótesis como si fueran descubrimientos.",
+        "entreLineas": "«Ario/Uigi» trata los sufijos de Mario/Wario y Luigi/Waluigi como si fueran familias de partículas. Los signos de interrogación en las siluetas y la coletilla «representación artística» imitan las ilustraciones de objetos teóricos que nadie ha observado. El «3» delante de los nombres sugiere una tercera generación, como en el modelo estándar.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables que pueda citar de esta entrega. Este tipo de humor de falsa ciencia friki suele funcionar muy bien con lectores que conocen a los personajes y disfrutan de las teorías absurdas expuestas con rigor aparente."
+      }
+    },
+    {
+      "id": "savage-chickens-list-weirdo",
+      "number": 14,
+      "series": "Savage Chickens",
+      "seriesSlug": "savage-chickens",
+      "title": "List Weirdo",
+      "titleEs": "El raro de las listas",
+      "author": "Doug Savage",
+      "type": "sorpresa",
+      "tematica": "Humor navideño",
+      "originalUrl": "https://www.savagechickens.com/2026/12/list-weirdo.html",
+      "originalDate": "23 de diciembre de 2026",
+      "resumenCard": "Un pollito le reprocha a Papá Noel que le llame travieso: el raro no es él, sino quien elabora listas inquietantes que juzgan a todo el mundo.",
+      "surpriseNote": "Recomendación sorpresa del día: Savage Chickens, de Doug Savage, dibuja en notas adhesivas pollitos y otros personajes con un humor breve, seco y a menudo navideño en estas fechas.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/savagechickens-list-weirdo.jpg",
+          "alt": "Viñeta de Savage Chickens dibujada en una nota adhesiva. A la izquierda, un pollito mira hacia arriba. A la derecha, Papá Noel, con barba y gorro, le mira. El bocadillo del pollito dice: YOU THINK I'M NAUGHTY? I'M NOT THE ONE MAKING CREEPY LISTS THAT JUDGE EVERYBODY!",
+          "caption": "List Weirdo (Savage Chickens, 23 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta única",
+            "speaker": "Pollito",
+            "original": "You think I'm naughty? I'm not the one making creepy lists that judge everybody!",
+            "text": "«¿Crees que soy travieso? ¡Yo no soy el que hace listas espeluznantes que juzgan a todo el mundo!»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Savage Chickens, de Doug Savage, son viñetas dibujadas sobre notas adhesivas, con personajes mínimos y diálogos cortos. «List Weirdo» se publicó el 23 de diciembre de 2026.",
+        "miVision": "El pollito le da la vuelta a la moral navideña con una frase. La lista de niños buenos y traviesos, que solemos aceptar como algo entrañable, aparece de pronto como un sistema de vigilancia y juicio. La acusación es descarada y bastante justa.",
+        "loQueIntentaPlasmar": "Doug Savage se ríe de la tradición de Papá Noel como juez del comportamiento infantil, y de la facilidad con la que se etiqueta a alguien de «malo» mientras se ignora lo raro del mecanismo que lo clasifica.",
+        "entreLineas": "Papá Noel no responde; solo mira, lo que deja al pollito con la última palabra. El adjetivo «creepy» desplaza la lista del terreno festivo al de lo inquietante, como un registro secreto sobre todo el mundo. El título, «List Weirdo», podría aplicarse tanto al pollito como a Santa.",
+        "quePiensaLaGente": "La página invita a comentar, pero no hay un recuento verificable de reacciones que pueda citar. Las viñetas navideñas de Savage Chickens suelen gustar por darle voz insolente a personajes pequeños frente a figuras de autoridad."
+      }
+    },
+    {
+      "id": "cyanide-and-happiness-hows-your-day",
+      "number": 15,
+      "series": "Cyanide and Happiness",
+      "seriesSlug": "cyanide-and-happiness",
+      "title": "How's Your Day?",
+      "titleEs": "¿Qué tal tu día?",
+      "author": "Kris Wilson",
+      "type": "sorpresa",
+      "tematica": "Humor negro",
+      "originalUrl": "https://explosm.net/comics/hows-your-day",
+      "originalDate": "20 de diciembre de 2026",
+      "resumenCard": "En una farmacia, un cliente compra una caja de medicina para hemorroides. El dependiente le pregunta sonriente qué tal le va el día, y en la última viñeta la sonrisa desaparece: la respuesta, aunque no se dice, se adivina.",
+      "surpriseNote": "Recomendación sorpresa del día: Cyanide and Happiness, el webcomic de Explosm, maestro del humor negro breve y de los silencios incómodos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/cyanide-medicine.png",
+          "alt": "Cómic de Cyanide and Happiness en cuatro viñetas. Un cliente con camiseta verde está en el mostrador de una farmacia frente a un dependiente de azul. El cliente deja una caja que dice HEMORRHOID MEDICINE. El dependiente sonríe y pregunta HOW'S YOUR DAY GOING? En la última viñeta, el dependiente ya no sonríe y ambos se miran en silencio junto a la caja.",
+          "caption": "How's Your Day? (Cyanide and Happiness, 20 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Caja",
+            "original": "Hemorrhoid medicine",
+            "text": "«Medicina para las hemorroides.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Dependiente",
+            "original": "How's your day going?",
+            "text": "«¿Qué tal te va el día?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Sin diálogo",
+            "original": "(El dependiente deja de sonreír. Silencio incómodo.)",
+            "text": "(El dependiente deja de sonreír. Silencio incómodo.)"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Cyanide and Happiness, de Explosm, es conocido por su humor negro, sus personajes de cabeza redonda y sus remates que dependen tanto de lo que no se dice como del diálogo. Esta entrega, «How's Your Day?», es de Kris Wilson y se publicó el 20 de diciembre de 2026.",
+        "miVision": "El chiste es casi todo silencio. La pregunta amable del dependiente choca con el producto que acaba de ver, y la última viñeta muestra el instante en que él mismo se da cuenta de lo inoportuno de preguntar. No hace falta respuesta.",
+        "loQueIntentaPlasmar": "El cómic se ríe de las fórmulas de cortesía automáticas en situaciones en las que la respuesta evidente es embarazosa. La cordialidad comercial se vuelve una trampa.",
+        "entreLineas": "La caja está etiquetada con toda claridad, así que el dependiente no puede alegar ignorancia. Su sonrisa de la tercera viñeta es profesional; la cara neutra de la cuarta es la comprensión tardía. El cliente permanece de espaldas, y su silencio deja que el lector complete la incomodidad.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega. El humor de Cyanide and Happiness basado en situaciones cotidianas llevadas a lo escatológico o lo incómodo es una de sus señas de identidad."
+      }
+    },
+    {
+      "id": "sarahs-scribbles-time-traveling",
+      "number": 16,
+      "series": "Sarah's Scribbles",
+      "seriesSlug": "sarahs-scribbles",
+      "title": "Time Traveling",
+      "titleEs": "Viaje en el tiempo",
+      "author": "Sarah Andersen",
+      "type": "sorpresa",
+      "tematica": "Humor cotidiano",
+      "originalUrl": "https://sarahcandersen.com/post/771485008851566592/context-i-wrotedrew-this-in-2020-lol-happy-new",
+      "originalDate": "Publicado el 1 de enero de 2025 (la autora indica que lo dibujó en 2020)",
+      "resumenCard": "Sarah viaja en el tiempo, ve un paisaje en ruinas y se alegra de no vivir «miles de años en el futuro». La última viñeta revela que ese futuro es 2025.",
+      "surpriseNote": "Recomendación sorpresa del día: Sarah's Scribbles, de Sarah Andersen, un webcomic autobiográfico y expresivo sobre ansiedades cotidianas, con un humor muy reconocible.",
+      "images": [
+        {
+          "src": "/comics/2026-12-27/sarahsscribbles-time-traveling.jpg",
+          "alt": "Cómic de Sarah's Scribbles titulado TIME TRAVELING, en cuatro viñetas. Sarah aparece en un paisaje gris y ruinoso y exclama Woah! Luego dice que aquello es muy sombrío. Después se alegra de no vivir miles de años en el futuro. En la última viñeta, un personaje calvo y sonriente responde: This is 2025.",
+          "caption": "Time Traveling (Sarah's Scribbles)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "original": "Time traveling",
+            "text": "«Viaje en el tiempo.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Sarah",
+            "original": "Woah!",
+            "text": "«¡Guau!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Sarah",
+            "original": "This sure is grim.",
+            "text": "«Esto sí que es sombrío.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Sarah",
+            "original": "Glad I don't live thousands of years in the future.",
+            "text": "«Menos mal que no vivo miles de años en el futuro.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Personaje calvo",
+            "original": "This is 2025.",
+            "text": "«Estamos en 2025.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Sarah's Scribbles, de Sarah Andersen, retrata con humor las inseguridades, la pereza, la ansiedad y las pequeñas miserias de la vida diaria. Esta tira, «Time Traveling», fue publicada el 1 de enero de 2025, y la autora aclaró que la había dibujado en 2020.",
+        "miVision": "El giro es sencillo y cruel. Sarah interpreta el paisaje devastado como un futuro lejano, lo que le permite sentirse a salvo en su propio tiempo. La corrección final le quita ese consuelo: el desastre no está a miles de años, está en 2025.",
+        "loQueIntentaPlasmar": "Andersen juega con la idea de que el futuro distópico ya no es ciencia ficción lejana. El alivio de «menos mal que no me toca» se desmonta en una sola frase.",
+        "entreLineas": "Que la autora diga que lo dibujó en 2020 añade una capa: el año 2025 era entonces un futuro cercano, y al publicarlo en enero de 2025 el chiste ya coincidía con el presente. El personaje de la última viñeta sonríe, lo que hace el remate todavía más seco.",
+        "quePiensaLaGente": "No hay un recuento verificable de comentarios que pueda citar. Las tiras de Sarah Andersen suelen compartirse mucho cuando capturan una ansiedad generacional con un dibujo simple y un remate breve."
+      }
+    }
+  ]
+}
