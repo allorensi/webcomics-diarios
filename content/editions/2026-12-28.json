@@ -1,0 +1,1154 @@
+{
+  "slug": "2026-12-28",
+  "date": "2026-12-28",
+  "kind": "diaria",
+  "title": "Webcomics del día — 28 de diciembre de 2026",
+  "summary": "Edición del 28 de diciembre con 16 webcomics: Dilbert destacado a ancho completo (un nuevo título muy digno para los no técnicos), los 10 favoritos fijos (El Roto con la viñeta de hoy, «¡No molesten!, la máquina está pensando», y de archivo xkcd, Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles) y 5 recomendaciones sorpresa (Dinosaur Comics #1500, SMBC, False Knees, Poorly Drawn Lines y PhD Comics).",
+  "checkedAt": "28 de diciembre de 2026, 09:05 CET",
+  "comics": [
+    {
+      "id": "dilbert-1997-11-17-scc-group",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "S.C.C. Group",
+      "titleEs": "El grupo S.C.C.",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Sátira corporativa",
+      "originalUrl": "https://dilbert.com/strip/1997-11-17",
+      "originalDate": "17 de noviembre de 1997",
+      "destacado": true,
+      "resumenCard": "Tina anuncia que va a cambiar los títulos de todos los trabajadores no técnicos: a partir de ahora serán, colectivamente, «nuestro grupo S.C.C.». El jefe se queda encantado con lo digno que suena, hasta que pregunta qué significan las siglas.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/dilbert-1997-11-17.gif",
+          "alt": "Tira de Dilbert de 1997 en tres viñetas. En la primera, Tina, con melena rubia, dice que va a cambiar los títulos de todos los no técnicos. En la segunda, el jefe de Dilbert explica que, colectivamente, se les conocerá como «nuestro grupo S.C.C.». En la tercera, el jefe dice que le gusta cómo suena, muy digno, y que empezaban a sentirse ciudadanos de segunda; pregunta qué significa S.C.C., y Tina lo mira con cara seria.",
+          "caption": "Un nuevo título muy digno para los no técnicos (Dilbert, 17 de noviembre de 1997)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Tina",
+            "original": "Tina, we're changing the job titles of all non-technical people.",
+            "text": "«Tina, vamos a cambiar los títulos de todos los que no son técnicos.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "El jefe",
+            "original": "Collectively, you'll be known as our S.C.C. group.",
+            "text": "«Colectivamente, se os conocerá como nuestro grupo S.C.C.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "El jefe",
+            "original": "I like the sound of it— very dignified. We were beginning to feel like second-class citizens. What's S.C.C. stand for?",
+            "text": "«Me gusta cómo suena; muy digno. Estábamos empezando a sentirnos ciudadanos de segunda. ¿Qué significa S.C.C.?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Tina",
+            "original": "(Looks at the boss in silence, straight-faced.)",
+            "text": "(Mira al jefe en silencio, con cara seria.)"
+          }
+        ],
+        "note": "La tira no revela qué significan las siglas S.C.C.; el chiste queda en la cara de Tina y en la imaginación del lector."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, de Scott Adams, retrata desde 1989 la vida de oficina: ingenieros, jefes despistados y departamentos que compiten por el prestigio. Esta tira es del 17 de noviembre de 1997, en plena época dorada de la serie.",
+        "miVision": "Un chiste de tres viñetas que funciona por lo que no se dice. El jefe se siente halagado por un título «muy digno» y ni siquiera sospecha que pueda ser un insulto. La mirada seria de Tina en la última viñeta es la respuesta: deja al lector completar las siglas, casi seguro con algo poco halagador.",
+        "loQueIntentaPlasmar": "Adams se burla de la costumbre corporativa de rebautizar puestos para disimular jerarquías. Un nombre nuevo puede sonar respetable y, al mismo tiempo, esconder desprecio. Quien lo recibe puede sentirse reconocido justo cuando lo están clasificando.",
+        "entreLineas": "La frase «estábamos empezando a sentirnos ciudadanos de segunda» revela una inseguridad previa: el jefe agradece el cambio porque ya se sentía menospreciado. Que pregunte el significado después de celebrarlo muestra que acepta la etiqueta sin entenderla. El silencio de Tina puede ser incomodidad, desdén o simple espera a que él caiga en la cuenta.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables sobre esta tira concreta. En general, las tiras de Dilbert sobre títulos, reorganizaciones y estatus dentro de la empresa son de las más reconocibles de la serie, porque cualquiera que haya trabajado en una oficina ha visto cómo un cambio de nombre intenta maquillar una jerarquía."
+      }
+    },
+    {
+      "id": "el-roto-2026-12-28-no-molesten",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "No molesten",
+      "titleEs": "¡No molesten!, la máquina está pensando",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "estreno",
+      "tematica": "Sátira social y tecnológica",
+      "originalUrl": "https://elpais.com/opinion/2026-12-28/el-roto-no-molesten.html",
+      "originalDate": "28 de diciembre de 2026",
+      "resumenCard": "Un grabado antiguo de una gran máquina industrial, con volante, bielas y cilindros, ocupa casi toda la viñeta. Encima, un rótulo escrito a mano: «¡No molesten!, la máquina está pensando».",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/el-roto-no-molesten.jpg",
+          "alt": "Viñeta de El Roto en blanco y negro. Un grabado técnico de una máquina antigua, con una gran rueda, bielas, un cilindro vertical y depósitos, ocupa el centro. Arriba, escrito a mano: ¡NO MOLESTEN!, LA MÁQUINA ESTÁ PENSANDO. Abajo a la izquierda, la firma EL ROTO.",
+          "caption": "No molesten (El País, 28 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "intro": "Viñeta original en castellano.",
+        "lines": [
+          {
+            "panel": "Viñeta única",
+            "speaker": "Texto superior",
+            "original": "¡NO MOLESTEN!, LA MÁQUINA ESTÁ PENSANDO.",
+            "text": "«¡No molesten!, la máquina está pensando.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto (Andrés Rábago) publica a diario en El País viñetas de trazo sobrio y frases breves que condensan una crítica social, política o moral. A menudo reutiliza grabados antiguos y los carga de un sentido nuevo con una sola frase.",
+        "miVision": "La gracia está en el choque entre la imagen y el texto. La máquina es un mecanismo industrial antiguo, puro hierro, engranajes y vapor, y sin embargo se le atribuye la actividad más humana: pensar. El cartel de «no molesten» le da además un aire de despacho importante, como si hubiera que guardar silencio ante ella.",
+        "loQueIntentaPlasmar": "La viñeta ironiza sobre la idea de que las máquinas, y hoy la inteligencia artificial, piensan. Al presentar una máquina mecánica como si estuviera concentrada, El Roto subraya lo absurdo de tratar un artefacto como una mente, y también la reverencia con la que se pide a la gente que no moleste.",
+        "entreLineas": "«No molesten» es la fórmula de los hoteles y de los despachos de los poderosos: una orden de respeto. Aplicada a una máquina, sugiere que el respeto se ha desplazado de las personas a los aparatos. El grabado antiguo recuerda que la fascinación por la máquina que piensa no es nueva, aunque ahora se vista de tecnología digital.",
+        "quePiensaLaGente": "La viñeta es de hoy y no hay un recuento público verificable de reacciones. Encaja con las viñetas recientes de El Roto sobre algoritmos y tecnología, que suelen leerse como una advertencia sobre delegar el pensamiento en las máquinas."
+      }
+    },
+    {
+      "id": "xkcd-552-correlation",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Correlation",
+      "titleEs": "Correlación",
+      "author": "Randall Munroe",
+      "type": "archivo",
+      "tematica": "Ciencia y humor",
+      "originalUrl": "https://xkcd.com/552/",
+      "originalDate": "6 de marzo de 2009",
+      "resumenCard": "Un personaje dice que antes pensaba que la correlación implicaba causalidad. Luego hizo un curso de estadística y ya no lo piensa. Su interlocutora responde que parece que el curso le sirvió, y él contesta: «Bueno, quizá».",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/xkcd-552.png",
+          "alt": "Tira de xkcd en tres viñetas con dos figuras de palo. En la primera, una dice que antes pensaba que la correlación implicaba causalidad. En la segunda, cuenta que hizo un curso de estadística y ya no lo piensa. En la tercera, la otra responde que parece que el curso ayudó, y la primera contesta: «Bueno, quizá».",
+          "caption": "Correlation (xkcd #552, 6 de marzo de 2009)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje de la izquierda",
+            "original": "I used to think correlation implied causation.",
+            "text": "«Antes pensaba que la correlación implicaba causalidad.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Personaje de la izquierda",
+            "original": "Then I took a statistics class. Now I don't.",
+            "text": "«Luego hice un curso de estadística. Ahora no lo pienso.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Personaje de la derecha",
+            "original": "Sounds like the class helped.",
+            "text": "«Parece que el curso sirvió.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Personaje de la izquierda",
+            "original": "Well, maybe.",
+            "text": "«Bueno, quizá.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Correlation doesn't imply causation, but it does waggle its eyebrows suggestively and gesture furtively while mouthing 'look over there'.",
+          "text": "«La correlación no implica causalidad, pero sí mueve las cejas de forma sugerente y señala furtivamente mientras dice sin voz: “mira allí”.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es uno de los webcomics más conocidos sobre ciencia, matemáticas, tecnología y vida cotidiana, dibujado con figuras de palo. «Correlation» es la tira número 552, del 6 de marzo de 2009.",
+        "miVision": "Una tira mínima y muy redonda. Todo el mundo conoce la frase «la correlación no implica causalidad», y el personaje demuestra que la ha aprendido. Pero cuando la otra persona deduce que el curso fue la causa del cambio, él se niega a afirmarlo: «Bueno, quizá». Aplica la lección incluso a su propio aprendizaje.",
+        "loQueIntentaPlasmar": "Munroe lleva el escepticismo estadístico hasta el final. Que alguien cambie de opinión después de un curso no demuestra que el curso causara el cambio: pudo haber otras razones. El chiste está en que la prudencia aprendida se vuelve contra la conclusión más natural.",
+        "entreLineas": "El «quizá» es a la vez una broma y una postura intelectual: no afirmar más de lo que los datos permiten. El texto alternativo completa la idea con una imagen: la correlación no demuestra la causa, pero apunta hacia ella de manera sospechosa.",
+        "quePiensaLaGente": "Es una de las tiras de xkcd más citadas en clases de estadística y en debates sobre causalidad, porque resume en tres viñetas una advertencia metodológica básica. No he comprobado un recuento concreto de comentarios, pero su uso didáctico es muy habitual."
+      }
+    },
+    {
+      "id": "existential-comics-450-language-drinking-games",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "Language Drinking Games",
+      "titleEs": "Juegos de beber lingüísticos",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Filosofía del lenguaje",
+      "originalUrl": "https://existentialcomics.com/comic/450",
+      "originalDate": "Archivo de Existential Comics (#450)",
+      "resumenCard": "Un filósofo propone un juego de beber y Wittgenstein dice que tiene uno estupendo. Sus reglas son imposibles de comprobar: cada uno imagina en privado las reglas, bebe cuando cree que otro las ha cumplido y las ajusta para adivinar las del resto. Mientras Wittgenstein sigue con su explicación interminable, los otros dos se ponen de acuerdo en una regla mucho más sencilla.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/existential-450.png",
+          "alt": "Cómic de Existential Comics en ocho viñetas. Tres filósofos con copas: dos mayores a la izquierda y Wittgenstein, con chaqueta mostaza, a la derecha. Uno pregunta si alguien tiene buenos juegos de beber, otro le pregunta a Wittgenstein cuáles son las reglas y Wittgenstein dice que tiene uno estupendo. Wittgenstein explica que cada uno imagina en privado las reglas y bebe cuando cree que otro las ha cumplido; que al ver beber a otro hay que ajustar las reglas propias; y se pregunta si alguna vez se llegará a que todos sigan las mismas reglas y si se podría saber. Sigue reflexionando y luego aparecen dos viñetas con bocadillos enormes llenos de garabatos ilegibles. En la última, uno de los filósofos mayores pregunta: «¿Bebemos siempre que él diga la palabra “juego”?», y el otro responde: «Sí».",
+          "caption": "Language Drinking Games (Existential Comics #450)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Filósofo de la izquierda",
+            "original": "Does anyone have any good drinking games?",
+            "text": "«¿Alguien tiene algún buen juego de beber?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Russell",
+            "original": "Okay, Wittgenstein. What are the rules?",
+            "text": "«Vale, Wittgenstein. ¿Cuáles son las reglas?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Wittgenstein",
+            "original": "Yes, I have a great one, Russell.",
+            "text": "«Sí, tengo uno estupendo, Russell.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Wittgenstein",
+            "original": "First: each of us, privately, imagines the rules of the drinking game. We drink when we believe someone else has met the criteria of the rules.",
+            "text": "«Primero: cada uno de nosotros imagina, en privado, las reglas del juego de beber. Bebemos cuando creemos que otro ha cumplido los criterios de las reglas.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Wittgenstein",
+            "original": "When you see someone else drink, adjust the rules of your private game to match what you think their ruleset is. The game ends when everyone is perfectly mimicking the same set of rules.",
+            "text": "«Cuando veas beber a otro, ajusta las reglas de tu juego privado para que coincidan con lo que crees que es su conjunto de reglas. El juego termina cuando todos imitan a la perfección el mismo conjunto de reglas.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Wittgenstein",
+            "original": "However, will this ever occur, and could we know it? Imagine all of us drink at the same moment ten times in a row. Is that enough to be certain we have arrived at the same rule set? What if we do it a hundred times?",
+            "text": "«Sin embargo, ¿llegará a ocurrir eso alguna vez, y podríamos saberlo? Imaginad que todos bebemos en el mismo momento diez veces seguidas. ¿Basta eso para estar seguros de que hemos llegado al mismo conjunto de reglas? ¿Y si lo hacemos cien veces?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Wittgenstein",
+            "original": "Consider: the follow-each player may be privately modifying their rules even as they all drink, in unison, to better predict the future. However!",
+            "text": "«Pensadlo: el jugador que sigue a los demás puede estar modificando en privado sus reglas incluso mientras todos beben al unísono, para predecir mejor el futuro. ¡Sin embargo!»"
+          },
+          {
+            "panel": "Viñetas 6 y 7",
+            "speaker": "Wittgenstein",
+            "original": "(Two huge speech bubbles filled with illegible scribbles.)",
+            "text": "(Dos bocadillos enormes llenos de garabatos ilegibles: la explicación continúa sin fin.)"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Uno de los filósofos mayores",
+            "original": "Drink whenever he says the word \"game\"?",
+            "text": "«¿Bebemos siempre que él diga la palabra “juego”?»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "El otro filósofo mayor",
+            "original": "Yeah.",
+            "text": "«Sí.»"
+          }
+        ],
+        "note": "Los bocadillos de las viñetas 6 y 7 son garabatos a propósito: representan una explicación larguísima de Wittgenstein que el lector no puede leer. La regla final, beber cada vez que él diga «juego» (game), juega además con los «juegos de lenguaje» (language games), uno de los conceptos centrales de Wittgenstein."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, pone a filósofos reales en situaciones cotidianas para explicar o parodiar sus ideas. Esta entrega es la número 450 y reúne a Ludwig Wittgenstein con Bertrand Russell, que fue su maestro en Cambridge y discutió con él durante años sobre lógica y lenguaje.",
+        "miVision": "Un cómic muy de filosofía del lenguaje disfrazado de juego de fiesta. Las reglas que propone Wittgenstein son imposibles de verificar: cada uno juega con reglas privadas y nunca puede saber con certeza si los demás siguen las mismas. El remate es delicioso porque los otros dos, mientras él sigue hablando, se inventan una regla observable y sencillísima: beber cada vez que diga la palabra «juego».",
+        "loQueIntentaPlasmar": "Mohler parodia la obsesión de Wittgenstein por las reglas, el seguimiento de reglas y los juegos de lenguaje. Si las reglas son privadas, ninguna coincidencia de conducta demuestra que todos entiendan lo mismo. Frente a esa espiral, los demás filósofos se quedan con lo único público: la palabra que Wittgenstein repite.",
+        "entreLineas": "Los garabatos ilegibles sugieren que la explicación es tan larga y enrevesada que no merece la pena seguirla. La pregunta final, «¿bebemos siempre que diga “juego”?», convierte al propio Wittgenstein en el desencadenante del juego, y el «sí» confirma que los otros ya han dejado de intentar entenderle. El título, «Language Drinking Games», mezcla los juegos de beber con los juegos de lenguaje.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega concreta. Los cómics de Existential Comics sobre Wittgenstein suelen gustar a lectores de filosofía porque convierten debates técnicos en escenas reconocibles, y este lo hace con el formato de un juego de beber."
+      }
+    },
+    {
+      "id": "the-oatmeal-scars",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "Scars",
+      "titleEs": "Cicatrices",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Reflexión y superación",
+      "originalUrl": "https://theoatmeal.com/comics/oracle_scars",
+      "originalDate": "Archivo de The Oatmeal",
+      "resumenCard": "Una joven ayuda a subir una cuesta a una figura encapuchada y se fija en las cicatrices de su brazo. Le pregunta si no le molesta que le recuerden constantemente lo que ha sufrido. La figura responde que sus cicatrices no solo muestran que ha sufrido, sino que ha sanado.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/oatmeal-scars.png",
+          "alt": "Cómic de The Oatmeal en cinco viñetas, de noche y en tonos azules. Una joven sube una ladera empinada y pide la mano a una figura encapuchada con un bastón. En un primer plano, la figura sujeta su brazo lleno de cicatrices y la joven dice que tiene muchas. Mientras caminan junto a una casa, la joven pregunta si no le molesta que le recuerden constantemente cuánto ha sufrido. La figura responde que sus cicatrices no solo muestran que ha sufrido. En la última viñeta, una cabaña iluminada junto a un lago, y el texto: muestran que he sanado.",
+          "caption": "Scars (The Oatmeal)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "La joven",
+            "original": "This part's a little steep. Mind giving me a hand?",
+            "text": "«Esta parte es un poco empinada. ¿Te importa echarme una mano?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "La joven",
+            "original": "Wow, you've got so many scars.",
+            "text": "«Vaya, tienes muchísimas cicatrices.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "La joven",
+            "original": "Doesn't that bother you? Being constantly reminded of how much you've suffered?",
+            "text": "«¿No te molesta eso? ¿Que te recuerden constantemente cuánto has sufrido?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "La figura encapuchada",
+            "original": "Yes, but my scars don't just show that I've suffered.",
+            "text": "«Sí, pero mis cicatrices no solo muestran que he sufrido.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "La figura encapuchada",
+            "original": "They show that I've healed.",
+            "text": "«Muestran que he sanado.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal, de Matthew Inman, alterna humor gamberro con cómics más emotivos y reflexivos. «Scars» pertenece a esa segunda línea: una escena breve, casi de cuento, con un mensaje de consuelo.",
+        "miVision": "Un cómic sencillo y cálido. La pregunta de la joven es sincera y comprensible: una cicatriz parece la huella de un daño. La respuesta cambia el enfoque sin negar el dolor, porque la figura admite que sí le molesta el recuerdo, pero añade que la cicatriz también prueba que la herida se cerró.",
+        "loQueIntentaPlasmar": "Inman propone mirar las marcas del pasado como señales de recuperación y no solo de sufrimiento. El recorrido nocturno hacia una casa iluminada acompaña esa idea: se pasa de la cuesta difícil a un lugar acogedor.",
+        "entreLineas": "La figura encapuchada, con bastón, parece una especie de guía o de oráculo, alguien que ya ha recorrido el camino. Que la joven le pida la mano y luego se fije en su brazo convierte el contacto físico en el momento de la revelación. El «sí, pero» es importante: no romantiza el sufrimiento, solo le añade otra lectura.",
+        "quePiensaLaGente": "No he comprobado comentarios concretos de este cómic. Los cómics reflexivos de The Oatmeal suelen compartirse mucho como mensajes de ánimo, y «Scars» encaja en ese uso por su frase final, fácil de recordar."
+      }
+    },
+    {
+      "id": "pbf-meow",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "MeOw",
+      "titleEs": "Miau / yo, ay",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Humor absurdo y juego de palabras",
+      "originalUrl": "https://pbfcomics.com/comics/2741-2/",
+      "originalDate": "30 de noviembre de 2026",
+      "resumenCard": "Un gato blanco maúlla en la oscuridad: «Me ow», «me ow». Aparece un gato negro que dice lo mismo. Los dos se acurrucan y el maullido se convierte en «we ow»: ya no sufre uno solo.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/pbf-meow.png",
+          "alt": "Cómic de The Perry Bible Fellowship en blanco y negro. En la viñeta superior, sobre fondo negro, un gato blanco sentado y otro tumbado, rodeados de bocadillos que dicen «Me ow», «me ow» y «ME OW». Abajo, a la izquierda, un gato blanco mira a un gato negro en una puerta y dice «me ow». A la derecha, los dos gatos están acurrucados juntos y el texto dice «we ow».",
+          "caption": "MeOw (The Perry Bible Fellowship, 30 de noviembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Gato blanco",
+            "original": "Me ow",
+            "text": "«Yo, ay» (suena como «miau»)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Gato blanco",
+            "original": "me ow",
+            "text": "«yo, ay» (miau)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Gato blanco",
+            "original": "ME OW",
+            "text": "«YO, AY» (¡MIAU!)"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Gato blanco",
+            "original": "me ow",
+            "text": "«yo, ay» (miau)"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Los dos gatos",
+            "original": "we ow",
+            "text": "«nosotros, ay» (suena parecido a «miau», pero en plural)"
+          }
+        ],
+        "note": "El juego de palabras no tiene equivalente exacto en castellano. «Meow» es el miau inglés, pero escrito separado se lee «me ow»: «yo» + «ay», es decir, «yo sufro». Al final, «we ow» significa «nosotros sufrimos»: el dolor compartido. Se puede trasladar como «miau» frente a «miau a dúo», sabiendo que se pierde el sentido de «ay»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship, de Nicholas Gurewitch, es un webcomic de historias cortas, a menudo mudas o con muy poco texto, que mezclan lo tierno, lo absurdo y lo macabro. «MeOw» se publicó el 30 de noviembre de 2026.",
+        "miVision": "Un cómic casi sin palabras y muy ingenioso. El gato blanco parece quejarse solo en la oscuridad, y cada «meow» se puede leer como un lamento: «yo, ay». Cuando aparece el gato negro y se juntan, el lamento pasa a ser compartido. La imagen final, los dos acurrucados, convierte la queja en compañía.",
+        "loQueIntentaPlasmar": "Gurewitch usa un juego gráfico y sonoro para contar algo sencillo: el malestar pesa menos cuando alguien más lo comparte. El paso de «me» a «we» es mínimo en la escritura y grande en el significado.",
+        "entreLineas": "El fondo negro de la primera viñeta aísla al gato blanco; en la última, el fondo es blanco y los dos cuerpos forman una sola mancha. El gato negro aparece en el umbral, como quien llega de fuera a acompañar. No hace falta diálogo humano: el propio maullido contiene la historia.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega. El estilo de PBF, con finales que reinterpretan lo anterior, suele valorarse por estos giros breves, y aquí el giro es lingüístico y afectivo a la vez."
+      }
+    },
+    {
+      "id": "oglaf-scour",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Scour",
+      "titleEs": "El castigo",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Humor adulto y fantasía irreverente",
+      "originalUrl": "https://www.oglaf.com/scour/",
+      "originalDate": "Archivo de Oglaf",
+      "warning": "Humor adulto e irreverente, con una escena de violencia fantástica y lenguaje malsonante, propio de Oglaf.",
+      "resumenCard": "Una mujer reza recordando que Dios quedó en fregar los platos mientras ella dormía. Al ver que no están hechos, se queja, y una serpiente la ataca. Ella negocia con el cielo, pero al final descubre que la serpiente era Dios, que intentó fregar los platos y no pudo porque no tiene brazos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/oglaf-scour.jpg",
+          "alt": "Cómic de Oglaf en nueve viñetas. Una mujer con vestido morado y trenza reza en una cocina con platos sucios y recuerda que Dios quedó en fregarlos. Se queja de que es decepcionante. Una serpiente amarilla la ataca y la muerde. Ella propone considerar el ataque una coincidencia y no una prueba de que Dios sea un capullo. Aparece una figura fantasmal. En una cocina llena de nubes, pregunta si la serpiente era Dios, y una serpiente pequeña responde que intentó fregar los platos, pero que es difícil sin brazos.",
+          "caption": "Scour (Oglaf)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "La mujer",
+            "original": "Oh Lord, remember I was praying last night",
+            "text": "«Oh, Señor, ¿recuerdas que anoche estaba rezando…»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "La mujer",
+            "original": "And we agreed that you'd do the dishes while I slept?",
+            "text": "«…y quedamos en que tú fregarías los platos mientras yo dormía?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "La mujer",
+            "original": "This is so disappointing— you're supposed to be the responsible one...",
+            "text": "«Esto es tan decepcionante… se supone que tú eres el responsable…»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "La mujer",
+            "original": "AAAH!",
+            "text": "«¡AAAH!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Sin diálogo",
+            "original": "(A snake wraps around her.)",
+            "text": "(Una serpiente se le enrosca.)"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "La mujer",
+            "original": "Alright Lord, let's say the snake attack was just a coincidence",
+            "text": "«Vale, Señor, digamos que el ataque de la serpiente fue solo una coincidencia…»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "La mujer",
+            "original": "And not proof you're a little bitch",
+            "text": "«…y no la prueba de que eres un capullo.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "La mujer",
+            "original": "AAAH!",
+            "text": "«¡AAAH!»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "La mujer",
+            "original": "Wait, the snake was you all along?",
+            "text": "«Espera, ¿la serpiente eras tú desde el principio?»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "La serpiente",
+            "original": "I tried to do the dishes, but it's hard without arms.",
+            "text": "«Intenté fregar los platos, pero es difícil sin brazos.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne, es un webcomic de fantasía medieval con humor adulto, irreverente y a menudo sexual. También se burla con frecuencia de la religión, los dioses y la moral.",
+        "miVision": "Una blasfemia doméstica muy bien construida. La mujer trata a Dios como a un compañero de piso que no cumple su parte de las tareas, y cuando una serpiente la ataca interpreta el ataque como una represalia divina. El final le da la vuelta: la serpiente no castigaba, sino que era Dios intentando, torpemente, fregar los platos.",
+        "loQueIntentaPlasmar": "Oglaf se ríe de la tendencia a leer cualquier desgracia como un mensaje del cielo. La mujer negocia, acusa y busca pruebas, y la explicación resulta mucho más prosaica y absurda: un dios sin brazos que no puede lavar los platos.",
+        "entreLineas": "El pacto de los platos rebaja lo sagrado a la logística del hogar. El insulto «little bitch» muestra que ella no teme discutir con Dios de igual a igual. La serpiente, símbolo bíblico de tentación y castigo, queda convertida en un ayudante torpe, y esa inversión es el núcleo del chiste.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta tira concreta. El humor de Oglaf divide: a sus seguidores les gusta precisamente por irreverente, mientras que su contenido adulto hace que no sea para todos los públicos."
+      }
+    },
+    {
+      "id": "mr-lovenstein-37105-the-fridge",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "The Fridge",
+      "titleEs": "La nevera",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Humor familiar y sarcasmo",
+      "originalUrl": "https://tapas.io/episode/37105",
+      "originalDate": "17 de abril de 2014",
+      "resumenCard": "Una niña le enseña a su padre un dibujo que ha hecho para él. El padre, emocionado, le dice que sin duda va a ir a la nevera. En la última viñeta, la nevera tiene un cartel: «Nevera de la vergüenza», y el dibujo de la niña está colgado junto a otros dibujos castigados.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/mrlovenstein-the-fridge.png",
+          "alt": "Tira de Mr. Lovenstein en cuatro viñetas. Una niña sonriente le enseña a su padre un dibujo de una familia bajo el sol y dice que lo ha dibujado para él. El padre, con el dibujo en la mano, dice que sin duda va a ir a la nevera. La tercera viñeta muestra a la niña triste, a punto de llorar. En la cuarta, una nevera con un cartel que dice «Fridge of shame» tiene colgados varios dibujos, entre ellos el de la niña.",
+          "caption": "The Fridge (Mr. Lovenstein, 17 de abril de 2014)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "La niña",
+            "original": "Dad, I drew you a picture!",
+            "text": "«¡Papá, te he dibujado un dibujo!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "El padre",
+            "original": "Wow, this is definitely going on the fridge.",
+            "text": "«Vaya, esto sin duda va a ir a la nevera.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Sin diálogo",
+            "original": "(The girl looks sad, about to cry.)",
+            "text": "(La niña se queda triste, a punto de llorar.)"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Cartel de la nevera",
+            "original": "Fridge of shame",
+            "text": "«Nevera de la vergüenza.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein, de J. L. Westover, es un webcomic de humor seco, a menudo negro o absurdo, con personajes de trazo simple y remates inesperados. «The Fridge» se publicó en Tapas el 17 de abril de 2014.",
+        "miVision": "Un giro cruel y muy eficaz. La frase «esto va a ir a la nevera» es lo que cualquier niño espera oír cuando enseña un dibujo. La cara de la niña en la tercera viñeta ya anuncia que algo va mal, y la cuarta revela por qué: en esa casa, la nevera no es el lugar de honor, sino el de la vergüenza.",
+        "loQueIntentaPlasmar": "Westover invierte un gesto familiar de cariño y lo convierte en castigo. El padre no dice nada abiertamente malo; es el cartel de la nevera el que cambia el sentido de sus palabras.",
+        "entreLineas": "La expresión entusiasta del padre en la segunda viñeta puede leerse como sarcasmo o como una costumbre familiar retorcida. Los otros papeles colgados, una lista y una casa, sugieren que la nevera de la vergüenza tiene historial. La niña entiende perfectamente lo que significa, aunque el lector solo lo descubra al final.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta tira concreta. El humor de Mr. Lovenstein suele apreciarse por estos remates en los que una frase amable resulta ser otra cosa."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-300-bess-at-tilbury",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Queen Bess at Tilbury",
+      "titleEs": "La reina Bess en Tilbury",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Humor histórico",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=300",
+      "originalDate": "Archivo de Hark! A Vagrant (#300)",
+      "resumenCard": "Isabel I pronuncia ante sus tropas el famoso discurso de Tilbury: tiene el cuerpo de una mujer débil, pero el corazón y el estómago de un rey. Debajo, tres tiras de bocetos muestran cómo reaccionan el maquillaje, la leyenda de la «reina virgen» y Shakespeare.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/hark-300.png",
+          "alt": "Página de Hark! A Vagrant titulada «Queen Bess at Tilbury». En seis viñetas, Isabel I, a caballo y luego de frente con gorguera, dice a su pueblo que sabe que tiene el cuerpo de una mujer débil y frágil, pero el corazón y el estómago de un rey, y las alas de un albatros. Un soldado grita «¡Hurra!» y otro comenta que quizá no sea un gran discurso para España. Debajo hay tres tiras de bocetos: una sobre el maquillaje de Isabel, otra sobre la «reina virgen» y otra en la que Shakespeare se queja de que faltan chistes de pedos.",
+          "caption": "Queen Bess at Tilbury (Hark! A Vagrant #300)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Isabel I",
+            "original": "My beloved people,",
+            "text": "«Mi querido pueblo:»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Isabel I",
+            "original": "I know I have the body of a weak and feeble woman,",
+            "text": "«Sé que tengo el cuerpo de una mujer débil y frágil,»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Isabel I",
+            "original": "But I have the heart and stomach of a king",
+            "text": "«pero tengo el corazón y el estómago de un rey,»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Isabel I",
+            "original": "And the wingspan of an albatross",
+            "text": "«y la envergadura de un albatros.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Soldados",
+            "original": "Hooray! / Shoom",
+            "text": "«¡Hurra!» / «¡Fiuuu!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Un cortesano o soldado",
+            "original": "Well this may not be a great thing for Spain",
+            "text": "«Bueno, quizá esto no sea una gran noticia para España.»"
+          },
+          {
+            "panel": "Bocetos: maquillaje, viñeta 1",
+            "speaker": "Un hombre",
+            "original": "Elizabeth what do you look like under all that makeup",
+            "text": "«Isabel, ¿cómo eres debajo de todo ese maquillaje?»"
+          },
+          {
+            "panel": "Bocetos: maquillaje, viñeta 2",
+            "speaker": "Isabel I",
+            "original": "I'll show you. Scrub scrub",
+            "text": "«Te lo enseño.» (Frota, frota.)"
+          },
+          {
+            "panel": "Bocetos: maquillaje, viñeta 3",
+            "speaker": "El hombre",
+            "original": "Oh very handsome",
+            "text": "«Oh, muy apuesto.»"
+          },
+          {
+            "panel": "Bocetos: virgen, viñeta 1",
+            "speaker": "Un hombre",
+            "original": "Virgin queen, hah",
+            "text": "«La reina virgen, ja.»"
+          },
+          {
+            "panel": "Bocetos: virgen, viñeta 2",
+            "speaker": "Otro hombre",
+            "original": "What do you think is going on under that dress right now",
+            "text": "«¿Qué crees que está pasando ahora mismo debajo de ese vestido?»"
+          },
+          {
+            "panel": "Bocetos: Shakespeare, viñeta 1",
+            "speaker": "Shakespeare",
+            "original": "This performance is flawless, tonight my masterpiece",
+            "text": "«Esta representación es impecable; esta noche, mi obra maestra.»"
+          },
+          {
+            "panel": "Bocetos: Shakespeare, viñeta 2",
+            "speaker": "El público",
+            "original": "Not enough fart jokes in this one",
+            "text": "«En esta no hay suficientes chistes de pedos.»"
+          },
+          {
+            "panel": "Bocetos: Shakespeare, viñeta 3",
+            "speaker": "Shakespeare",
+            "original": "There's a time and a place",
+            "text": "«Hay un momento y un lugar para todo.»"
+          },
+          {
+            "panel": "Bocetos: Shakespeare, viñeta 3",
+            "speaker": "El público",
+            "original": "More farts",
+            "text": "«Más pedos.»"
+          }
+        ],
+        "note": "Debajo de la tira principal, la página incluye tres tiras de bocetos a lápiz, habituales en Hark! A Vagrant. Se traducen también porque forman parte de la imagen."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant, de Kate Beaton, es un webcomic de humor histórico y literario que retrata a personajes famosos con un trazo suelto y un sentido del humor muy irreverente. Esta es la entrega número 300, «Queen Bess at Tilbury».",
+        "miVision": "Beaton parte del discurso real de Isabel I ante las tropas reunidas en Tilbury en 1588, frente a la amenaza de la Armada española, y lo lleva al absurdo añadiendo «y la envergadura de un albatros». La reina convierte su supuesta debilidad femenina en una declaración de poder, y el añadido ridículo no le quita fuerza: los soldados aplauden igual.",
+        "loQueIntentaPlasmar": "El cómic se ríe tanto de la grandilocuencia histórica como de la forma en que se recuerda a Isabel I. El comentario final, «quizá esto no sea una gran noticia para España», sitúa el discurso en su contexto: una arenga antes de enfrentarse a la flota española.",
+        "entreLineas": "Los bocetos de debajo siguen con la burla sobre la imagen pública de la reina: el maquillaje blanco, la leyenda de la reina virgen y las habladurías sobre lo que hay debajo del vestido. La tira de Shakespeare recuerda que incluso un genio depende de un público que pide chistes de pedos. Todo junto retrata la historia como algo menos solemne de lo que cuentan los libros.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega concreta. Hark! A Vagrant es muy apreciado por lectores aficionados a la historia precisamente por este tipo de humor, que desmonta a los grandes personajes sin dejar de mostrar que conoce bien los hechos."
+      }
+    },
+    {
+      "id": "war-and-peas-end-of-year-review",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "End-of-Year Review",
+      "titleEs": "Balance de fin de año",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Sátira de oficina y presupuestos",
+      "originalUrl": "https://warandpeas.com/2026/12/27/non-negotiable-lingerie-budget-comic/",
+      "originalDate": "27 de diciembre de 2026",
+      "resumenCard": "En una reunión de presupuestos de 2026, una responsable anuncia que hay que recortar gastos. Propone eliminar el papel higiénico. Un compañero sugiere recortar «ese gran trozo rojo», pero ella responde que eso es innegociable: el gráfico revela que el trozo rojo es la lencería que brilla en la oscuridad.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/warandpeas-end-of-year-review.jpg",
+          "alt": "Cómic de War and Peas en seis viñetas. Una mujer con una tableta presenta un gráfico de 2026 y dice que el presupuesto pinta mal y que habrá que recortar gastos. En una reunión, propone que a partir de ahora no haya más papel higiénico. Un hombre con bigote señala el gráfico y pregunta si se puede recortar ese gran trozo rojo. El gráfico lleva la etiqueta «Glow-in-the-dark lingerie». La mujer responde que eso es innegociable.",
+          "caption": "End-of-Year Review (War and Peas, 27 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "La responsable",
+            "original": "Our budget is looking bad, guys.",
+            "text": "«El presupuesto pinta mal, chicos.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "La responsable",
+            "original": "We're gonna have to cut costs.",
+            "text": "«Vamos a tener que recortar gastos.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "La responsable",
+            "original": "From now on, no more toilet paper.",
+            "text": "«A partir de ahora, se acabó el papel higiénico.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "El hombre del bigote",
+            "original": "What about cutting back on that big red chunk?",
+            "text": "«¿Y si recortamos ese gran trozo rojo?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Etiqueta del gráfico",
+            "original": "Glow-in-the-dark lingerie",
+            "text": "«Lencería que brilla en la oscuridad.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "La responsable",
+            "original": "That's a non-negotiable.",
+            "text": "«Eso es innegociable.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas, de Elizabeth Pich y Jonathan Kunz, es un webcomic alemán de humor absurdo, con personajes de ojos grandes y situaciones cotidianas llevadas al disparate. «End-of-Year Review» se publicó el 27 de diciembre de 2026.",
+        "miVision": "Una sátira rápida de las reuniones de recortes. La responsable está dispuesta a quitar algo tan básico como el papel higiénico, pero cuando alguien señala la partida más grande del gráfico, la lencería que brilla en la oscuridad, resulta que es intocable. El contraste entre lo prescindible y lo «innegociable» es todo el chiste.",
+        "loQueIntentaPlasmar": "El cómic se burla de cómo se deciden los recortes: lo necesario para todos se sacrifica antes que el capricho de quien decide. La etiqueta absurda del trozo rojo hace que la prioridad sea todavía más ridícula.",
+        "entreLineas": "El gráfico de la primera viñeta ya muestra un trozo rojo enorme, pero solo se explica en la quinta, así que el lector descubre tarde por qué es innegociable. Las caras de los compañeros, serias y resignadas, sugieren que nadie se atreve a discutir la decisión.",
+        "quePiensaLaGente": "Es una entrega de ayer y no hay un recuento público verificable de reacciones. El humor de War and Peas suele funcionar por estos giros secos en los que una situación normal termina en una conclusión absurda."
+      }
+    },
+    {
+      "id": "work-chronicles-personal-growth-goals",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Personal growth goals",
+      "titleEs": "Objetivos de crecimiento personal",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Sátira laboral",
+      "originalUrl": "https://www.workchronicles.com/p/comic-personal-growth-goals",
+      "originalDate": "9 de diciembre de 2026",
+      "resumenCard": "En una evaluación, una empleada dice que ha sido un gran año y que ha aprendido mucho. La responsable le da la razón y reconoce que ha crecido mucho en su puesto, pero añade que lo ha hecho sin pasar de 40 horas a la semana. La empleada responde: «Eso no es una métrica que midamos».",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/workchronicles-personal-growth-goals.png",
+          "alt": "Cómic de Work Chronicles en cuatro viñetas. Dos mujeres sentadas a una mesa. La de la derecha dice que ha sido un gran año y que ha aprendido mucho. La de la izquierda responde que está de acuerdo y que ha crecido mucho en su puesto, y añade: «todo ello sin pasar de 40 horas a la semana». La empleada contesta: «Eso no es una métrica que midamos».",
+          "caption": "Personal growth goals (Work Chronicles, 9 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "La empleada",
+            "original": "It's been a great year.",
+            "text": "«Ha sido un gran año.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "La empleada",
+            "original": "I learned so much.",
+            "text": "«He aprendido muchísimo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "La responsable",
+            "original": "I agree. You've grown a lot in your role.",
+            "text": "«Estoy de acuerdo. Has crecido mucho en tu puesto.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "La responsable",
+            "original": "All the while staying within 40 hours a week.",
+            "text": "«Y todo ello sin pasar de 40 horas a la semana.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "La empleada",
+            "original": "That's not a metric we track.",
+            "text": "«Esa no es una métrica que midamos.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles es un webcomic sobre la vida laboral, con personajes sencillos y conversaciones de oficina que suelen terminar señalando una contradicción del mundo del trabajo. «Personal growth goals» se publicó el 9 de diciembre de 2026.",
+        "miVision": "Un diálogo de evaluación que parece amable hasta la última frase. La responsable felicita a la empleada y, de paso, presume de haber respetado su horario. La empleada le devuelve la pelota con el lenguaje corporativo de las métricas: si las horas no se miden, el mérito de no pasarse de ellas tampoco cuenta, o quizá lo que no se quiere medir es precisamente cuánto se trabaja de más.",
+        "loQueIntentaPlasmar": "El cómic señala la distancia entre lo que las empresas dicen valorar, el crecimiento y el aprendizaje, y lo que realmente reconocen. Mantener un horario razonable debería ser algo positivo, pero no figura entre los indicadores.",
+        "entreLineas": "La frase «eso no es una métrica que midamos» suena a respuesta defensiva, como si la empleada supiera que ha trabajado más de la cuenta o como si rechazara que se le evalúe por eso. También puede leerse como una crítica: las organizaciones miden resultados, pero no el tiempo ni el desgaste que cuestan.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega concreta. Work Chronicles suele generar identificación entre lectores que reconocen estas conversaciones de evaluación, objetivos y cultura de horas extra."
+      }
+    },
+    {
+      "id": "dinosaur-comics-1500-forgotten-technology",
+      "number": 12,
+      "series": "Dinosaur Comics",
+      "seriesSlug": "dinosaur-comics",
+      "title": "Forgotten Technology",
+      "titleEs": "Tecnología olvidada",
+      "author": "Ryan North",
+      "type": "sorpresa",
+      "tematica": "Humor conversacional e historia",
+      "originalUrl": "https://www.qwantz.com/index.php?comic=1500",
+      "originalDate": "30 de junio de 2009",
+      "resumenCard": "T-Rex pregunta quién piensa que la tecnología del pasado que se ha olvidado es alucinante, y habla del fuego griego y del acero de Damasco. Imagina que quizá antes todo eran aeropatines y cascos espaciales. Cuando Utahraptor le dice que tiene muchas teorías sobre el pasado, T-Rex suspira y reconoce que tiene muy pocos amigos historiadores.",
+      "surpriseNote": "Recomendación sorpresa del día: Dinosaur Comics, de Ryan North, usa siempre el mismo dibujo en las seis viñetas y hace avanzar la historia solo con el diálogo. La entrega elegida es la número 1500, del 30 de junio de 2009, comprobada en su página oficial.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/dinosaurcomics-1500.png",
+          "alt": "Tira de Dinosaur Comics en seis viñetas con el mismo dibujo: un T-Rex verde junto a una caja y un pequeño dinosaurio amarillo, y en otras viñetas un Utahraptor naranja. T-Rex habla de tecnología del pasado que se ha olvidado, como el fuego griego y el acero de Damasco. Utahraptor imagina aeropatines, cascos espaciales y cavernícolas, y termina diciendo que tiene muy pocos amigos historiadores.",
+          "caption": "Dinosaur Comics #1500 (30 de junio de 2009)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "T-Rex",
+            "original": "who here thinks technology that existed in the past but has now been forgotten is totally awesome?",
+            "text": "«¿Quién de aquí piensa que la tecnología que existió en el pasado pero que ahora se ha olvidado es totalmente alucinante?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "T-Rex",
+            "original": "Everyone? Why, that's just what I expected!",
+            "text": "«¿Todo el mundo? ¡Vaya, justo lo que esperaba!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "T-Rex",
+            "original": "Greek fire was a flammable liquid that burnt on water and that could only be extinguished by burying it in sand! The Byzantines used it to gain an advantage in all sorts of wars, and they kept it such a secret that eventually they forgot how to make it too. Awesome! Damascus steel was so strong that people claimed its swords could cut through other swords - but the technique used to make it is lost, and the raw materials used are long gone. Oh well!",
+            "text": "«¡El fuego griego era un líquido inflamable que ardía sobre el agua y que solo podía apagarse enterrándolo en arena! Los bizantinos lo usaron para sacar ventaja en todo tipo de guerras, ¡y lo mantuvieron tan en secreto que al final también olvidaron cómo fabricarlo! ¡Alucinante! El acero de Damasco era tan fuerte que se decía que sus espadas podían cortar otras espadas, pero la técnica para fabricarlo se ha perdido, y las materias primas que se usaban ya no existen. ¡En fin!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Utahraptor",
+            "original": "And that's just the stuff we know about! It's true!",
+            "text": "«¡Y eso es solo lo que conocemos! ¡Es verdad!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "T-Rex",
+            "original": "There's probably tons of other stuff that we've not only forgotten, but that we've also forgotten we've forgotten! Maybe in the past it was all hoverboards and space helmets and cavemen saying \"Hey, let's NOT write this down okay??\"",
+            "text": "«¡Seguramente hay montones de otras cosas que no solo hemos olvidado, sino que además hemos olvidado que habíamos olvidado! ¡Quizá en el pasado todo eran aeropatines y cascos espaciales, y cavernícolas diciendo: “Oye, esto NO lo apuntemos, ¿vale?”!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Utahraptor",
+            "original": "You've got a lot of theories about the past, eh?",
+            "text": "«Tienes muchas teorías sobre el pasado, ¿eh?»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "T-Rex",
+            "original": "Yep! They can be mostly be summarized as \"hoverboard cavemen in spacesuit hats\", though. I've, um -",
+            "text": "«¡Sí! Aunque casi todas se pueden resumir como “cavernícolas en aeropatín con sombreros de traje espacial”. Yo, eh…»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "T-Rex",
+            "original": "*sigh* I've very few historian friends",
+            "text": "*suspiro* «Tengo muy pocos amigos historiadores.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "hoverboard cavemen in spacesuit hats, pulling sweet jumps, chugging mountain dew, whipping antikythera mechanisms straight into the ocean, all in a thought bubble above t-rex's head",
+          "text": "«Cavernícolas en aeropatín con sombreros de traje espacial, haciendo saltos increíbles, bebiendo Mountain Dew de un trago y lanzando mecanismos de Anticitera directamente al océano, todo dentro de un bocadillo de pensamiento sobre la cabeza de T-Rex.»"
+        },
+        "note": "El número de la URL (comic=1500) es el número de la tira; el nombre del archivo de imagen (comic2-1521.png) es interno y no coincide con ese número. La página oficial confirma la fecha: 30 de junio de 2009."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dinosaur Comics, de Ryan North, es famoso por repetir exactamente los mismos dibujos en cada entrega y cambiar solo los diálogos. Eso obliga a que todo el humor esté en la conversación. Esta es la tira número 1500, del 30 de junio de 2009.",
+        "miVision": "Una conversación muy de Ryan North: parte de un dato histórico real y fascinante, como el fuego griego o el acero de Damasco, y lo lleva hasta una fantasía absurda de cavernícolas en aeropatín. El remate es entrañable y un poco triste: T-Rex suspira y admite que tiene muy pocos amigos historiadores, como si sus teorías fueran la razón.",
+        "loQueIntentaPlasmar": "La tira juega con la idea de que el pasado pudo ser más avanzado de lo que sabemos, porque hay conocimientos que se perdieron. A partir de ahí, la imaginación se dispara hasta inventar un pasado de ciencia ficción, y el propio personaje reconoce que esa especulación no tiene mucho rigor.",
+        "entreLineas": "La frase de T-Rex en la primera viñeta está escrita de forma coloquial, en minúsculas, lo que le da un tono oral y despreocupado. La idea de haber «olvidado que olvidamos» es la más interesante: no solo perdemos conocimientos, sino también la conciencia de haberlos tenido. El texto alternativo amplía la fantasía con más detalles ridículos.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta tira concreta. Dinosaur Comics tiene seguidores fieles que valoran precisamente esa mezcla de curiosidades, filosofía ligera y diálogos disparatados sobre dibujos que nunca cambian."
+      }
+    },
+    {
+      "id": "smbc-unhappy",
+      "number": 13,
+      "series": "Saturday Morning Breakfast Cereal (SMBC)",
+      "seriesSlug": "smbc",
+      "title": "Unhappy",
+      "titleEs": "Infeliz",
+      "author": "Zach Weinersmith",
+      "type": "sorpresa",
+      "tematica": "Humor sobre arte y expectativas",
+      "originalUrl": "https://www.smbc-comics.com/comic/unhappy",
+      "originalDate": "27 de diciembre de 2026",
+      "resumenCard": "Un oficinista decide que, como es infeliz con su vida, se va a hacer artista. Más tarde aparece con barba y aspecto de artista, sonriendo, y dice que ahora es infeliz con su vida y con sus creaciones. En la viñeta extra añade que merece la pena, porque también está sin blanca.",
+      "surpriseNote": "Recomendación sorpresa del día: SMBC, de Zach Weinersmith, con una entrega publicada ayer, 27 de diciembre de 2026, sobre la promesa de que el arte arregla la infelicidad.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/smbc-unhappy.png",
+          "alt": "Cómic de SMBC en dos viñetas. En la primera, un hombre con camisa y corbata, delante de un ordenador, dice: «Soy infeliz con mi vida. Voy a hacerme artista». En la segunda, rotulada «Más tarde…», el mismo hombre aparece con barba, despeinado y con camiseta, sonriendo, y dice: «Ahora soy infeliz con mi vida y con mis creaciones».",
+          "caption": "Unhappy (SMBC, 27 de diciembre de 2026)"
+        },
+        {
+          "src": "/comics/2026-12-28/smbc-unhappy-aftercomic.png",
+          "alt": "Viñeta extra de SMBC. Un rostro sonriente dibujado con línea discontinua dice: «Pero merece la pena, porque también estoy sin blanca».",
+          "caption": "Viñeta extra (aftercomic) de Unhappy"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "El oficinista",
+            "original": "I'm unhappy with my life. I'm gonna become an artist.",
+            "text": "«Soy infeliz con mi vida. Voy a hacerme artista.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Rótulo",
+            "original": "Later...",
+            "text": "«Más tarde…»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "El artista",
+            "original": "Now I'm unhappy with my life and my creations.",
+            "text": "«Ahora soy infeliz con mi vida y con mis creaciones.»"
+          },
+          {
+            "panel": "Viñeta extra",
+            "speaker": "El artista",
+            "original": "But it's worth it because I'm also broke.",
+            "text": "«Pero merece la pena, porque también estoy sin blanca.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Late in life he discovers his true passion was playing Solitaire on company time.",
+          "text": "«Ya mayor, descubre que su verdadera pasión era jugar al solitario en horas de trabajo.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "SMBC (Saturday Morning Breakfast Cereal), de Zach Weinersmith, es un webcomic de humor inteligente, a menudo científico o filosófico, con un remate seco y a veces una viñeta extra. «Unhappy» se publicó el 27 de diciembre de 2026.",
+        "miVision": "Un chiste breve sobre la fantasía de cambiar de vida. El oficinista cree que hacerse artista le sacará de la infelicidad, pero el resultado es que la infelicidad sigue ahí y además se extiende a lo que crea. La sonrisa de la segunda viñeta hace el contraste más gracioso: parece contento mientras enumera sus nuevas desgracias.",
+        "loQueIntentaPlasmar": "Weinersmith se burla de la idea romántica de que dedicarse al arte resuelve el vacío personal. Cambiar de profesión no cambia necesariamente la relación de uno consigo mismo, y el arte añade sus propias frustraciones.",
+        "entreLineas": "La viñeta extra remata con ironía: «merece la pena» porque además está sin dinero. El texto alternativo añade otra vuelta, imaginando que su verdadera pasión era jugar al solitario en el trabajo, es decir, que la oficina tampoco era tan mala si se sabía aprovechar.",
+        "quePiensaLaGente": "La entrega es de ayer y no hay un recuento público verificable de reacciones. SMBC suele gustar por estos remates en los que una expectativa optimista termina peor de lo previsto."
+      }
+    },
+    {
+      "id": "false-knees-300-cardinal-rule",
+      "number": 14,
+      "series": "False Knees",
+      "seriesSlug": "false-knees",
+      "title": "Cardinal Rule",
+      "titleEs": "La regla del cardenal",
+      "author": "Joshua Barkman",
+      "type": "sorpresa",
+      "tematica": "Humor con pájaros",
+      "originalUrl": "https://falseknees.com/comics/300.html",
+      "originalDate": "31 de enero de 2018",
+      "resumenCard": "Un cardenal rojo pregunta a su madre cómo saben los pájaros qué comer. Ella explica que es en parte instinto y en parte sabiduría transmitida por los mayores, como su tatarabuela, la vieja charlatana Winnie, que tenía tres años. El pequeño se emociona porque quiere llegar a los tres años, y la madre concluye, con la mirada perdida: vivir es temer.",
+      "surpriseNote": "Recomendación sorpresa del día: False Knees, de Joshua Barkman, un webcomic de pájaros pintados en acuarela con conversaciones extrañamente humanas. La número 300, «Cardinal Rule», es del 31 de enero de 2018.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/falseknees-300.png",
+          "alt": "Cómic de False Knees en seis viñetas. Un cardenal rojo pequeño pregunta a un pájaro beige, su madre, cómo saben qué comer. La madre responde que en parte por instinto y en parte por la sabiduría transmitida por los mayores, como su tatarabuela, la vieja charlatana Winnie, que tenía tres años. El pequeño, emocionado, dice que quiere llegar a vivir tres años. En la última viñeta, la madre, con los ojos muy abiertos, dice: «Vivir con miedo, hijo» y «Temer es vivir».",
+          "caption": "Cardinal Rule (False Knees #300, 31 de enero de 2018)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "El cardenal pequeño",
+            "original": "Mom, how do we know what to eat?",
+            "text": "«Mamá, ¿cómo sabemos qué comer?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "La madre",
+            "original": "Well, partly from instinct which we're all born with and partly from the wisdom that gets passed down through our elders...",
+            "text": "«Bueno, en parte por el instinto con el que todos nacemos y en parte por la sabiduría que nos transmiten nuestros mayores…»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "La madre",
+            "original": "...like your great-grandmother, \"ol' windbag\" Winnie!",
+            "text": "«…como tu tatarabuela, la “vieja charlatana” Winnie.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "La madre",
+            "original": "...she's three years old!",
+            "text": "«…¡tiene tres años!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "El cardenal pequeño",
+            "original": "Wowww I want to live to be three!",
+            "text": "«¡Guauuu, quiero llegar a vivir tres años!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "La madre",
+            "original": "Live in fear, child.",
+            "text": "«Vive con miedo, hijo.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "La madre",
+            "original": "To fear is to live.",
+            "text": "«Temer es vivir.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Ol' Windbag has seen some shit",
+          "text": "«La vieja charlatana ha visto de todo.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "False Knees, de Joshua Barkman, dibuja pájaros con acuarela y les da diálogos humanos, a menudo tiernos y de pronto inquietantes. «Cardinal Rule» es la entrega número 300, del 31 de enero de 2018.",
+        "miVision": "Empieza como una pregunta infantil y termina como una sentencia existencial. Lo más gracioso es la escala: una tatarabuela de tres años es ancianísima para un pájaro pequeño. El niño se ilusiona con esa edad, y la madre, con una mirada desorbitada, responde con una frase sombría sobre el miedo.",
+        "loQueIntentaPlasmar": "Barkman contrapone la inocencia del pequeño con la experiencia de los adultos. Para un pájaro, sobrevivir tres años es toda una hazaña, y la madre parece saber lo peligroso que es el mundo.",
+        "entreLineas": "El título, «Cardinal Rule», juega con la expresión inglesa que significa «regla fundamental» y con el pájaro cardenal. La mirada de la madre en la cuarta y la sexta viñeta, con ojeras y ojos enormes, sugiere que ha visto cosas que no cuenta. El texto alternativo lo confirma con humor: la vieja Winnie ha visto de todo.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega concreta. False Knees es apreciado por ese contraste entre dibujos delicados de aves y frases que pueden ser dulces, absurdas o oscuras."
+      }
+    },
+    {
+      "id": "poorly-drawn-lines-as-an-adult",
+      "number": 15,
+      "series": "Poorly Drawn Lines",
+      "seriesSlug": "poorly-drawn-lines",
+      "title": "As an Adult",
+      "titleEs": "De adulto",
+      "author": "Reza Farazmand",
+      "type": "sorpresa",
+      "tematica": "Humor cotidiano y amistad",
+      "originalUrl": "https://poorlydrawnlines.com/comic/as-an-adult/",
+      "originalDate": "28 de enero de 2026",
+      "resumenCard": "Un pájaro azul se queja de que es difícil hacer amigos de adulto. Otro pájaro y una ardilla están por allí. El azul le pregunta a la ardilla qué cosas le gustan, y la ardilla responde: «Estar de pie en los árboles». El pájaro marrón y el azul se entusiasman y se preguntan cómo no han quedado antes.",
+      "surpriseNote": "Recomendación sorpresa del día: Poorly Drawn Lines, de Reza Farazmand, con animales de trazo sencillo y conversaciones absurdas. «As an Adult» es del 28 de enero de 2026.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/poorlydrawnlines-as-an-adult.png",
+          "alt": "Cómic de Poorly Drawn Lines en seis viñetas. Un pájaro azul dice que es difícil hacer amigos de adulto. En la segunda viñeta hay un pájaro marrón, el pájaro azul y una ardilla junto a un árbol, y el azul dice que mola que estén todos juntos. El azul pregunta a la ardilla qué cosas le gustan, y la ardilla responde: «Estar de pie en los árboles». El pájaro marrón y el azul dicen «Oh, sí, tío» y «¿Cómo es que no hemos quedado antes?».",
+          "caption": "As an Adult (Poorly Drawn Lines, 28 de enero de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "El pájaro azul",
+            "original": "It's hard to make friends as an adult.",
+            "text": "«Es difícil hacer amigos de adulto.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "El pájaro azul",
+            "original": "So I think it's cool we're all hanging out.",
+            "text": "«Así que me parece guay que estemos todos juntos.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "El pájaro azul",
+            "original": "Squirrel, what kind of stuff are you into?",
+            "text": "«Ardilla, ¿qué tipo de cosas te gustan?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "La ardilla",
+            "original": "Standing in trees.",
+            "text": "«Estar de pie en los árboles.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "El pájaro marrón",
+            "original": "Oh hell yeah.",
+            "text": "«Oh, sí, tío.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "El pájaro azul",
+            "original": "Dude.",
+            "text": "«Tío.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "El pájaro marrón",
+            "original": "How have we not hung out before?",
+            "text": "«¿Cómo es que no hemos quedado antes?»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Poorly Drawn Lines, de Reza Farazmand, es un webcomic de dibujo deliberadamente simple, con animales y personas que hablan de forma plana y absurda. «As an Adult» se publicó el 28 de enero de 2026.",
+        "miVision": "Un cómic sobre la dificultad de hacer amigos de adulto que se resuelve de la forma más tonta posible. La ardilla no revela un hobby sofisticado, sino lo más básico de ser ardilla: estar en los árboles. Y eso basta para que los pájaros sientan una conexión inmediata.",
+        "loQueIntentaPlasmar": "Farazmand se ríe de la búsqueda de afinidades. A veces la amistad no nace de grandes intereses compartidos, sino de una coincidencia mínima dicha con la suficiente seguridad.",
+        "entreLineas": "La ardilla responde con total naturalidad, como si «estar de pie en los árboles» fuera una afición interesante. Los pájaros reaccionan con entusiasmo exagerado, propio de quien quiere caer bien. La queja inicial, tan adulta y humana, queda desactivada por una respuesta animal y literal.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta entrega concreta. Poorly Drawn Lines suele gustar por este humor inexpresivo, en el que una frase banal se convierte en el centro del chiste."
+      }
+    },
+    {
+      "id": "phd-comics-1650-peak-panic",
+      "number": 16,
+      "series": "Piled Higher and Deeper (PhD Comics)",
+      "seriesSlug": "phd-comics",
+      "title": "Peak Panic",
+      "titleEs": "El pico del pánico",
+      "author": "Jorge Cham",
+      "type": "sorpresa",
+      "tematica": "Vida académica y procrastinación",
+      "originalUrl": "http://phdcomics.com/comics/archive.php?comicid=1650",
+      "originalDate": "1 de noviembre de 2013",
+      "resumenCard": "Una gráfica muestra la motivación para trabajar según la cantidad de trabajo pendiente: sube del entusiasmo a la emoción, llega al pánico y luego cae al agobio. Al lado, una doctoranda rodeada de papeles grita «¡Puaj!».",
+      "surpriseNote": "Recomendación sorpresa del día: PhD Comics, de Jorge Cham, el clásico sobre la vida de estudiantes de doctorado, investigadores y la procrastinación. «Peak Panic» es la número 1650, del 1 de noviembre de 2013.",
+      "images": [
+        {
+          "src": "/comics/2026-12-28/phd-1650.gif",
+          "alt": "Tira de PhD Comics en dos viñetas. A la izquierda, una gráfica con el eje vertical «lo motivado que estás para trabajar» y el horizontal «cuánto trabajo tienes que hacer». La curva sube pasando por «ansioso», «¡emocionado!» y «¡pánico!», y baja hacia «agobiado». A la derecha, una mujer con camiseta roja, sentada ante un ordenador y montones de papeles, grita: «¡Puaj!».",
+          "caption": "Peak Panic (PhD Comics #1650, 1 de noviembre de 2013)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Eje vertical",
+            "original": "How motivated you are to work.",
+            "text": "«Lo motivado que estás para trabajar.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Eje horizontal",
+            "original": "How much work you have to do.",
+            "text": "«Cuánto trabajo tienes que hacer.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Etiquetas de la curva",
+            "original": "Eager / Excited! / Panic! / Overwhelmed",
+            "text": "«Con ganas» / «¡Emocionado!» / «¡Pánico!» / «Agobiado»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "La doctoranda",
+            "original": "Bleah.",
+            "text": "«¡Puaj!»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Piled Higher and Deeper (PhD Comics), de Jorge Cham, retrata desde 1997 la vida de doctorandos, profesores e investigadores: plazos, directores de tesis, cafés y procrastinación. «Peak Panic» es la tira número 1650, del 1 de noviembre de 2013.",
+        "miVision": "Una gráfica que explica mejor que muchos discursos cómo funciona la motivación bajo presión. Al principio, tener trabajo anima; luego emociona; en el punto máximo llega el pánico, y cuando el trabajo sigue acumulándose la motivación se desploma. La doctoranda de la derecha está claramente en la parte baja de la curva.",
+        "loQueIntentaPlasmar": "Cham describe la relación entre carga de trabajo y motivación como una curva con un pico: cierta presión ayuda, pero demasiada paraliza. Es una observación muy reconocible para cualquiera que haya dejado algo para el último momento.",
+        "entreLineas": "El pánico aparece justo en la cima, como si fuera el máximo de motivación, aunque sea una motivación nacida del miedo. Después, «overwhelmed» marca el momento en que ya no se puede más. El «bleah» final es la versión verbal de ese bajón: ni siquiera hay fuerzas para una frase.",
+        "quePiensaLaGente": "No hay comentarios públicos verificables de esta tira concreta. PhD Comics es muy popular en el mundo académico porque convierte experiencias compartidas, como el agobio ante los plazos, en gráficas y chistes fáciles de reconocer."
+      }
+    }
+  ]
+}
