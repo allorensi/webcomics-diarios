@@ -1,0 +1,1397 @@
+{
+  "slug": "2026-12-29",
+  "date": "2026-12-29",
+  "kind": "diaria",
+  "title": "Webcomics del día — 29 de diciembre de 2026",
+  "summary": "Edición del 29 de diciembre con 16 webcomics: Dilbert destacado a ancho completo (la empresa rival los ha comprado y tiene trabajadores más jóvenes y peor pagados), los 10 favoritos fijos (El Roto con la viñeta de hoy, «El pacto», y de archivo xkcd, Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles) y 5 recomendaciones sorpresa (Jesus & Mo, Cat and Girl, Bizarro, Basic Instructions y The Joy of Tech).",
+  "checkedAt": "29 de diciembre de 2026, 08:53 CET",
+  "comics": [
+    {
+      "id": "dilbert-1996-05-13-bought-by-rival",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "Bought by Our Rival",
+      "titleEs": "Comprados por la competencia",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Sátira corporativa",
+      "originalUrl": "https://dilbert.com/strip/1996-05-13",
+      "originalDate": "13 de mayo de 1996",
+      "destacado": true,
+      "resumenCard": "El jefe anuncia que la empresa rival los ha comprado y asegura que no hay que preocuparse por los despidos: ya tienen un departamento que hace lo mismo, solo que con gente más joven y peor pagada.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/dilbert-1996-05-13.gif",
+          "alt": "Tira de Dilbert en tres viñetas. El jefe comunica a Alice, Wally y Dilbert que su rival de toda la vida ha comprado la empresa. Les dice que no se preocupen porque la compradora ya tiene un departamento equivalente. Al añadir que sus integrantes son más jóvenes y cobran menos, los empleados reaccionan con pánico: a Alice se le levanta el pelo, a Wally le sale el esqueleto por la boca y a Dilbert le da vueltas la cabeza.",
+          "caption": "Una compra tranquilizadora… hasta la última frase (Dilbert, 13 de mayo de 1996)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "El jefe",
+            "original": "The company announced we're being bought by our long-time rival.",
+            "text": "«La empresa ha anunciado que nos compra nuestra rival de toda la vida.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "El jefe",
+            "original": "Don't worry about layoffs. They like engineers. In fact, they already have a division that does what we do!",
+            "text": "«No os preocupéis por los despidos. Les gustan los ingenieros. ¡De hecho, ya tienen un departamento que hace lo mismo que nosotros!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "El jefe",
+            "original": "Except they're younger and they aren't paid as much as we are…",
+            "text": "«Solo que son más jóvenes y no cobran tanto como nosotros…»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Onomatopeya",
+            "original": "Spin",
+            "text": "(Da vueltas)"
+          }
+        ],
+        "note": "El título en inglés es descriptivo; la tira original no lleva título dentro de las viñetas. Dilbert.com ya no muestra esta página, pero el contenido se ha verificado con una copia archivada de la página oficial."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, de Scott Adams, satiriza la vida en las grandes empresas a través de ingenieros sometidos a jefes incapaces de entender lo que dicen. Esta tira clásica se publicó el 13 de mayo de 1996.",
+        "miVision": "Es un chiste muy eficaz porque el jefe destruye su propio mensaje tranquilizador sin darse cuenta. Cada frase que pronuncia para calmar a sus empleados les da una razón más para temer por su puesto.",
+        "loQueIntentaPlasmar": "Adams retrata la inseguridad laboral que provocan las fusiones y adquisiciones, y la costumbre de la dirección de envolver las malas noticias en anuncios optimistas.",
+        "entreLineas": "La palabra decisiva es «except» («solo que»): después de todo el discurso aparece el verdadero criterio económico de la compra. Los trabajadores entienden enseguida que son intercambiables y que la empresa valora sobre todo cuánto cuestan. Las reacciones exageradas expresan el pánico que nadie dice en voz alta.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos sobre esta tira concreta. La descripción oficial conservada en una copia archivada de Dilbert.com subraya el contraste entre el discurso del jefe y las reacciones cada vez más desesperadas de Alice, Wally y Dilbert."
+      }
+    },
+    {
+      "id": "el-roto-2026-12-29-el-pacto",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "El pacto",
+      "titleEs": "El pacto",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "estreno",
+      "tematica": "Sátira política",
+      "originalUrl": "https://elpais.com/opinion/2026-12-29/el-roto-el-pacto.html",
+      "originalDate": "29 de diciembre de 2026",
+      "resumenCard": "Dos hombres trajeados, separados por un gran espacio en blanco, extienden hacia el otro unos brazos que son puro hueso. Bajo ese gesto de acuerdo, la viñeta solo lleva un título: «El pacto».",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/el-roto-el-pacto.jpg",
+          "alt": "Viñeta de El Roto con el título «EL PACTO» en letras verdes. Sobre un fondo blanco, dos hombres de traje oscuro, ambos con el rostro difuso. El de la izquierda aparece de espaldas y más abajo, y el de la derecha, de frente y más arriba, parece más grande. Ambos extienden una mano esquelética el uno hacia el otro, sin llegar a tocarse.",
+          "caption": "El pacto (El Roto, 29 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "EL PACTO",
+            "text": "«EL PACTO»"
+          }
+        ],
+        "intro": "Viñeta original en castellano. No contiene diálogos; el único texto es el título."
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto es el seudónimo de Andrés Rábago, cuyas viñetas de opinión se publican en El País. Suele combinar dibujos sombríos con frases muy breves o, como aquí, con un único título.",
+        "miVision": "Me parece una imagen muy inquietante. El apretón de manos es el símbolo habitual de un acuerdo entre personas, pero aquí las manos son huesos. El gesto queda suspendido: ninguno llega a tocar al otro.",
+        "loQueIntentaPlasmar": "El Roto no explica qué pacto concreto representa. Por la imagen, puede leerse como una crítica a los acuerdos entre poderosos que carecen de vida o de contenido humano, o como una reflexión sobre la muerte y los pactos que se hacen con ella.",
+        "entreLineas": "Las dos figuras están a distinta altura, lo que sugiere un desequilibrio de poder. Los trajes indican autoridad, mientras que las manos, reducidas a huesos, desmienten esa apariencia respetable. El enorme fondo blanco aísla a los personajes y hace que el encuentro parezca frío y vacío.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos sobre esta viñeta, publicada esta madrugada en El País. El pie del propio periódico solo indica: «Viñeta del 29 de diciembre de 2026»."
+      }
+    },
+    {
+      "id": "xkcd-3343-leap-seconds",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Leap Seconds",
+      "titleEs": "Segundos intercalares",
+      "author": "Randall Munroe",
+      "type": "archivo",
+      "tematica": "Ciencia y medida del tiempo",
+      "originalUrl": "https://xkcd.com/3343/",
+      "originalDate": "28 de diciembre de 2026",
+      "resumenCard": "Tras la votación que elimina los segundos intercalares, unos miembros rebeldes de la autoridad encargada del tiempo introducen un año entero de segundos intercalares negativos. Resultado: el año 2027 desaparece del calendario.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/xkcd-3343.png",
+          "alt": "Viñeta de xkcd con una lista de marcas de tiempo que pasa del 31 de diciembre de 2026 a las 23:59:59 directamente al 1 de enero de 2028 a las 00:00:00. Una flecha señala el salto e indica 31.536.000 segundos intercalares negativos. Debajo, un texto explica que, tras la votación de octubre de 2026 para eliminar los segundos intercalares, miembros rebeldes del IERS añadieron como protesta un año entero de segundos intercalares negativos, por lo que se omitirá por completo el año 2027.",
+          "caption": "El año que se saltó el calendario (xkcd #3343, 28 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Marcas de tiempo",
+            "speaker": "Lista",
+            "original": "2026-12-31 11:59:57 PM / 2026-12-31 11:59:58 PM / 2026-12-31 11:59:59 PM",
+            "text": "(31-12-2026, 23:59:57 / 31-12-2026, 23:59:58 / 31-12-2026, 23:59:59)"
+          },
+          {
+            "panel": "Etiqueta",
+            "speaker": "Rótulo",
+            "original": "31,536,000 Negative Leap Seconds",
+            "text": "(31.536.000 segundos intercalares negativos)"
+          },
+          {
+            "panel": "Marcas de tiempo",
+            "speaker": "Lista",
+            "original": "2028-01-01 12:00:00 AM / 2028-01-01 12:00:01 AM / 2028-01-01 12:00:02 AM",
+            "text": "(01-01-2028, 00:00:00 / 01-01-2028, 00:00:01 / 01-01-2028, 00:00:02)"
+          },
+          {
+            "panel": "Texto inferior",
+            "speaker": "Narrador",
+            "original": "Unfortunately, after the October 2026 vote to eliminate leap seconds, rogue members of the I.E.R.S. have introduced an entire year worth of negative leap seconds in protest. As a result, 2027 will be completely skipped.",
+            "text": "«Lamentablemente, después de la votación de octubre de 2026 para eliminar los segundos intercalares, unos miembros rebeldes del I.E.R.S. han introducido, en señal de protesta, el equivalente a un año entero de segundos intercalares negativos. Como consecuencia, se omitirá por completo el año 2027.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
+          "text": "«Las autoridades planean mitigar los daños añadiendo días intercalares extra; después del 394 de febrero de 2028 el calendario volverá a estar al día.»"
+        },
+        "note": "El IERS es el Servicio Internacional de Rotación de la Tierra y Sistemas de Referencia, el organismo que anuncia los segundos intercalares. 31.536.000 es el número de segundos de un año de 365 días."
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es un webcómic sobre ciencia, tecnología, matemáticas y lenguaje. Esta entrega, la número 3343, se publicó el 28 de diciembre de 2026.",
+        "miVision": "Me gusta que una noticia tan técnica como la eliminación de los segundos intercalares se convierta en una película de conspiración. El desfase entre la pequeñez del ajuste original y el tamaño de la venganza es lo que hace funcionar el chiste.",
+        "loQueIntentaPlasmar": "Munroe se ríe de lo artificiales y frágiles que son algunas convenciones, incluso las que usamos para medir el tiempo, y de cómo cualquier reforma provoca a veces una reacción desproporcionada.",
+        "entreLineas": "Publicada a pocos días de fin de año, la tira juega además con el deseo de saltarse un periodo entero o de empezar de cero. El texto alternativo agrava el absurdo: para arreglar un cambio arbitrario, las autoridades planean otro todavía más disparatado, un febrero de 394 días.",
+        "quePiensaLaGente": "La wiki colaborativa explain xkcd explica el contexto: los segundos intercalares ajustan el tiempo universal coordinado a la rotación de la Tierra y, según esa página, en octubre de 2026 se votó un cambio que los hace innecesarios durante siglos. Su explicación también señala que sumar 365 días al final de febrero de 2028 permitiría volver al 1 de marzo. No he revisado comentarios individuales de lectores."
+      }
+    },
+    {
+      "id": "existential-comics-687-sophism-for-sale",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "Sophism for Sale",
+      "titleEs": "Sofismo en venta",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Filosofía y retórica",
+      "originalUrl": "https://existentialcomics.com/comic/687",
+      "originalDate": "28 de diciembre de 2026",
+      "resumenCard": "Protágoras vende argumentos en un puesto de sofística. Sócrates se indigna porque gana dinero con la filosofía y le compra un argumento para intentar desacreditarlo, pero el sofista admite tan tranquilo que prefiere el dinero a la verdad.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/existential-687.png",
+          "alt": "Cómic de Existential Comics en siete viñetas. Protágoras atiende un puesto llamado «Sofismo»: enseña a un candidato que debe convencer a la gente de que votar al rival le convierte en un cobarde, y después debate con Sócrates, que critica que se cobre por la filosofía. Protágoras reconoce al final que le gusta más el dinero que la verdad.",
+          "caption": "Sócrates intenta refutar a un vendedor de argumentos (Existential Comics #687, 28 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Protágoras",
+            "original": "Wisdom, wisdom, get your wisdom! Sophistry, ten rubles. Can teach you how to win any argument.",
+            "text": "«¡Sabiduría, sabiduría, compren su sabiduría! Sofística, diez rublos. Les enseño a ganar cualquier discusión.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Cartel",
+            "original": "Sophism",
+            "text": "(Sofismo)"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Cliente",
+            "original": "I'll take some wisdom. I want to win an election. How can I convince people I would be good?",
+            "text": "«Me llevo un poco de sabiduría. Quiero ganar unas elecciones. ¿Cómo puedo convencer a la gente de que sería bueno?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Protágoras",
+            "original": "Rookie mistake.",
+            "text": "«Error de principiante.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Protágoras",
+            "original": "What you want to do is convince people that voting for the other guy makes you a wimp.",
+            "text": "«Lo que tienes que hacer es convencer a la gente de que votar al otro te convierte en un cobarde.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Cliente",
+            "original": "Nice!",
+            "text": "«¡Genial!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Sócrates",
+            "original": "Gah! The nerve of Protagoras! Making money off philosophy!",
+            "text": "«¡Puaj! ¡La desfachatez de Protágoras! ¡Ganar dinero con la filosofía!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Platón",
+            "original": "Yeah. Socrates! He should have been born into a class that doesn't require selling your labor to survive!",
+            "text": "«Ya. ¡Sócrates! Tendría que haber nacido en una clase social que no te obligue a vender tu trabajo para sobrevivir.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Sócrates",
+            "original": "What?! No, Plato. He is degrading the purity of the seeking the truth.",
+            "text": "«¡¿Qué?! No, Platón. Está degradando la pureza de la búsqueda de la verdad.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Platón",
+            "original": "Right. That too.",
+            "text": "«Claro. Eso también.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Sócrates",
+            "original": "Alright wise guy. I'll buy an argument.",
+            "text": "«Muy bien, listillo. Te voy a comprar un argumento.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Protágoras",
+            "original": "Sure thing. I can convince anyone of anything!",
+            "text": "«Por supuesto. ¡Puedo convencer a cualquiera de cualquier cosa!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Sócrates",
+            "original": "Tell me. What is the argument that selling philosophy is wrong?",
+            "text": "«Dime. ¿Cuál es el argumento de que vender filosofía está mal?»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Protágoras",
+            "original": "That's easy. Introducing money always makes it so the pursuit of truth is tainted, so we have an incentive to believe what money makes us want to believe. And it's virtually impossible to find the truth if you aren't only seeking the truth.",
+            "text": "«Eso es fácil. Introducir el dinero siempre hace que la búsqueda de la verdad se contamine, así que tenemos un incentivo para creer aquello que el dinero hace que queramos creer. Y es prácticamente imposible encontrar la verdad si no se busca únicamente la verdad.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Sócrates",
+            "original": "Ah hah! I've got you. So you admit it. You have to give up sophism now!",
+            "text": "«¡Ajá! Te pillé. O sea, que lo admites. ¡Ahora tienes que renunciar a la sofística!»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Protágoras",
+            "original": "No, because I like money more than the truth.",
+            "text": "«No, porque me gusta más el dinero que la verdad.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Sócrates",
+            "original": "What?! How is that possible?",
+            "text": "«¡¿Qué?! ¿Cómo es posible?»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Protágoras",
+            "original": "I think you'll find it is quite common.",
+            "text": "«Ya verás como es bastante habitual.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto al pasar el cursor (title)",
+          "original": "Don't worry Socrates, the truth will win out one day over the power of money and propaganda, any day now...",
+          "text": "«No te preocupes, Sócrates, algún día la verdad se impondrá al poder del dinero y la propaganda; en cualquier momento…»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, convierte a los filósofos de todas las épocas en personajes de comedia. Esta entrega se publicó el 28 de diciembre de 2026.",
+        "miVision": "El remate es excelente porque Sócrates gana el debate lógico y, aun así, pierde. Protágoras no necesita contradecir el argumento: simplemente confiesa que sus prioridades son otras.",
+        "loQueIntentaPlasmar": "Mohler satiriza la mercantilización de las ideas y la propaganda política, donde no importa tanto demostrar algo como movilizar el miedo o la vergüenza del electorado.",
+        "entreLineas": "Platón introduce una lectura de clase: condenar a quien cobra por pensar es más fácil para quien no necesita ganarse la vida. La ironía final es doble, porque Sócrates, para vencer al sofista, se convierte en su cliente. El consejo electoral del principio conecta la sofística antigua con las campañas actuales.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "the-oatmeal-finish-drawing",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "Finish the drawing. It is NOT a plane!",
+      "titleEs": "Termina el dibujo. ¡NO es un avión!",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Humor absurdo",
+      "originalUrl": "https://theoatmeal.com/comics/finish_drawing",
+      "originalDate": "1 de marzo de 2026",
+      "resumenCard": "El autor reta al lector a completar un dibujo que se parece muchísimo a un avión, insistiendo en que no lo es. Su solución es un caballero inclinado con una espada clavada en el trasero.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/oatmeal-finish-drawing.png",
+          "alt": "Cómic de The Oatmeal en dos partes. Arriba, bajo el texto que pide terminar el dibujo e insiste en que no es un avión, hay un trazo que parece la mitad trasera de un avión. Abajo, ese trazo resulta ser la empuñadura de una espada clavada en el trasero de un caballero doblado hacia delante, que se presenta solemnemente como Ser ButtSword y asegura que protegerá el reino.",
+          "caption": "Un caballero con una espada muy mal colocada (The Oatmeal)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Parte superior",
+            "speaker": "Título",
+            "original": "Finish the drawing. It is NOT a plane!",
+            "text": "«Termina el dibujo. ¡NO es un avión!»"
+          },
+          {
+            "panel": "Parte inferior",
+            "speaker": "Ser ButtSword",
+            "original": "‘Tis I, Ser ButtSword of House StormBottom. Fear not! My glute blade shall protect the realm.",
+            "text": "«¡Soy yo, Ser Traseroespada, de la casa Tormenta de Nalgas! ¡No temáis! Mi espada glútea protegerá el reino.»"
+          }
+        ],
+        "altText": {
+          "label": "Descripción oficial",
+          "original": "I finished it.",
+          "text": "«Ya lo he terminado.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal es el webcómic de Matthew Inman, conocido por su humor absurdo, sus cómics sobre animales y sus sátiras de internet. Esta entrega apareció en su canal de publicación el 1 de marzo de 2026.",
+        "miVision": "Es un chiste sencillo y muy visual. El lector acepta el desafío creyendo que tendrá que pensar, y el autor lo resuelve con una salida grosera que además conserva con precisión la forma original.",
+        "loQueIntentaPlasmar": "Inman juega con la pareidolia y con las expectativas: cuanto más insiste alguien en que no pienses en una cosa, más probable es que la veas.",
+        "entreLineas": "La comicidad viene del contraste entre el lenguaje solemne y arcaico del caballero y su situación ridícula. Los nombres parodian los linajes de las historias de fantasía. Además, el título prepara una pequeña trampa: el lector que ve un avión tiene razón en cuanto a la forma, pero no en cuanto al significado.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "pbf-seed-shanty",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Seed Shanty",
+      "titleEs": "La canción marinera de las semillas",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Humor absurdo",
+      "originalUrl": "https://pbfcomics.com/comics/seed-shanty/",
+      "originalDate": "2 de octubre de 2026",
+      "resumenCard": "Una tripulación de pájaros navega en un barco cargado de semillas mientras canta una canción marinera. El capitán descubre horrorizado que se acerca un barco pirata tripulado por ardillas.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/pbf-seed-shanty.png",
+          "alt": "Cómic de The Perry Bible Fellowship en tres viñetas. Unos pájaros navegan en el barco The Feeder, cargado de sacos de semillas, cantando sobre semillas. El capitán mira por un catalejo y se sobresalta. La última viñeta muestra, a través del catalejo, un barco pirata lleno de ardillas armadas, mientras los pájaros siguen cantando.",
+          "caption": "Un cargamento de semillas y unos piratas muy interesados (The Perry Bible Fellowship)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Tripulación de pájaros",
+            "original": "Seed, seed, seed / All the seed we need",
+            "text": "(Semillas, semillas, semillas / Todas las semillas que necesitamos)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Sacos",
+            "original": "Seed",
+            "text": "(Semillas)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Nombre del barco",
+            "original": "The Feeder",
+            "text": "(El Comedero)"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Tripulación de pájaros",
+            "original": "On this we are agreed",
+            "text": "(En esto estamos de acuerdo)"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Tripulación de pájaros",
+            "original": "Seed / seed / … / seed!",
+            "text": "(Semillas / semillas / … / ¡semillas!)"
+          }
+        ],
+        "note": "«Shanty» es una canción de trabajo de los marineros. La descripción oficial de la imagen identifica al capitán como el petirrojo capitán Cornwallis y describe a las ardillas como piratas que clavan la mirada en el barco.",
+        "altText": {
+          "label": "Descripción oficial de la imagen",
+          "original": "Song birds sing a sea shanty aboard a schooner boat loaded to the deck with bags of seed: “Seed, Seed, Seed! All the seed we need!” Captain Robin Cornwallis has seen something through his spyglass which causes him grave concern, even as the singing continues (“On this we are agreed…”) Spyglass view: A pirate ship approaches. At every level of the ship, it is crawling with scurvy, rascally squirrels, each with their eyes aimed at the bird’s ship. “Seed, seed, seed!” the momentarily-oblivious crew of The Feeder continues.",
+          "text": "«Unos pájaros cantores entonan una canción marinera a bordo de una goleta cargada hasta la cubierta de sacos de semillas: “¡Semillas, semillas, semillas! ¡Todas las semillas que necesitamos!”. El capitán Cornwallis, un petirrojo, ha visto por su catalejo algo que le preocupa mucho, aunque el canto continúa (“En esto estamos de acuerdo…”). Vista a través del catalejo: se acerca un barco pirata. Todos los niveles del barco están repletos de ardillas pícaras y canallas, y todas tienen la mirada fija en el barco de los pájaros. “¡Semillas, semillas, semillas!”, continúa la tripulación de El Comedero, que por el momento no se da cuenta de nada.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship, de Nicholas Gurewitch, destaca por sus finales inesperados, a menudo oscuros o absurdos. «Seed Shanty» se publicó el 2 de octubre de 2026.",
+        "miVision": "Es una viñeta de anticipación más que un chiste verbal. Los lectores vemos el peligro antes de que la tripulación lo entienda, y el detalle de las ardillas convierte una escena pirata clásica en una disputa entre animales de jardín.",
+        "loQueIntentaPlasmar": "Gurewitch combina dos mundos reconocibles, las aventuras de piratas y la rivalidad cotidiana entre pájaros y ardillas por la comida, para crear un gag sin apenas diálogo.",
+        "entreLineas": "El nombre del barco, The Feeder, ya anticipa que es un objetivo apetecible. La canción continúa en la última viñeta: la mayoría de la tripulación sigue ajena a la amenaza mientras el capitán ya la ha visto. La bandera pirata remata la escena y confirma que no se trata de un encuentro amistoso.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "oglaf-calculus",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Calculus",
+      "titleEs": "Cálculo",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Humor adulto y absurdo",
+      "originalUrl": "https://www.oglaf.com/calculus/",
+      "originalDate": "23 de agosto de 2026",
+      "warning": "Contenido para adultos: desnudos, referencias sexuales y lenguaje malsonante, propios de Oglaf.",
+      "resumenCard": "Una persona defiende que sexy es cualquier cosa que se haga durante el sexo y, en la cama, se pone a gritar sobre matemáticas. Al final, la silueta de una guerrera, cubierta de trazos geométricos, hace que varios desconocidos se pregunten si de pronto les excita el álgebra.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/oglaf-calculus.jpg",
+          "alt": "Cómic de Oglaf en diez viñetas. Una persona pelirroja y otra de pelo azul discuten sobre si el sexo es sexy. Después aparecen desnudas en la cama, la de pelo azul trazando figuras con un compás mientras ambas parecen gritar sobre matemáticas. En las últimas viñetas, una guerrera calva, rodeada de diagramas geométricos, atrae la mirada de varios transeúntes.",
+          "caption": "Cuando el sexo se convierte en matemáticas (Oglaf)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Persona pelirroja",
+            "original": "Don't you see?",
+            "text": "«¿No lo ves?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Persona pelirroja",
+            "original": "Sex isn't sexy!",
+            "text": "«¡El sexo no es sexy!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Persona de pelo azul",
+            "original": "What?",
+            "text": "«¿Qué?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Persona pelirroja",
+            "original": "Like red isn't reddish!",
+            "text": "«¡Como el rojo no es rojizo!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Persona pelirroja",
+            "original": "Sex isn't like sex. It is sex.",
+            "text": "«El sexo no es como el sexo. Es sexo.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Persona pelirroja",
+            "original": "So don't try and be sexy during sex.",
+            "text": "«Así que no intentes ser sexy durante el sexo.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Persona de pelo azul",
+            "original": "That's backward!",
+            "text": "«¡Eso es darle la vuelta a todo!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Persona pelirroja",
+            "original": "Sexy is whatever you do while you're fucking.",
+            "text": "«Sexy es cualquier cosa que hagas mientras follas.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Persona de pelo azul",
+            "original": "Why are you telling me this?",
+            "text": "«¿Por qué me cuentas esto?»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Persona de pelo azul",
+            "original": "Do the math!",
+            "text": "«¡Haz las cuentas!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Persona pelirroja",
+            "original": "Do the fucking math!",
+            "text": "«¡Haz las putas cuentas!»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Persona de pelo azul",
+            "original": "So what? You're trying to make math sexy?",
+            "text": "«¿Y qué? ¿Estás intentando hacer que las matemáticas sean sexis?»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Persona pelirroja",
+            "original": "No! I'm trying to make sex mathy.",
+            "text": "«¡No! Estoy intentando hacer que el sexo sea matemático.»"
+          },
+          {
+            "panel": "Viñeta 10",
+            "speaker": "Soldado",
+            "original": "Is anyone else suddenly excited by algebra?",
+            "text": "«¿A alguien más le ha excitado de repente el álgebra?»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo y título de la imagen",
+          "original": "Alt: Nonlinear curves / Title: I can hardly function",
+          "text": "«Texto alternativo: Curvas no lineales. / Título al pasar el cursor: Apenas puedo funcionar.»"
+        },
+        "note": "«Nonlinear curves» y «I can hardly function» juegan con términos matemáticos. «Function» significa tanto «función matemática» como «funcionar». En la viñeta 6, la atribución de los dos gritos no es del todo clara."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne, es un webcómic de fantasía para adultos con humor sexual explícito. «Calculus» se publicó el 23 de agosto de 2026.",
+        "miVision": "Me divierte el paso de una discusión casi lingüística a una escena completamente absurda. La teoría inicial parece una sutileza sin importancia, pero la tira la lleva hasta sus últimas consecuencias.",
+        "loQueIntentaPlasmar": "Los autores juegan con la diferencia entre una cosa y la cualidad que se le atribuye, y se burlan de quienes convierten el deseo en una teoría rígida.",
+        "entreLineas": "El primer argumento se parece a un par de paradojas sobre el lenguaje: una palabra como «rojo» describe algo, pero decir que el rojo es «rojizo» resulta extraño. Al final, los diagramas que cubren a la guerrera mezclan visualmente la geometría y la atracción física, de modo que la pregunta de los espectadores confunde la causa con el efecto.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "mr-lovenstein-35309-butterfly-effect",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "The Butterfly Effect",
+      "titleEs": "El efecto mariposa",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Humor negro y caos",
+      "originalUrl": "https://tapas.io/episode/35309",
+      "originalDate": "2 de abril de 2014",
+      "resumenCard": "Una mariposa aletea y provoca un tornado que destruye una casa. En la última viñeta se descubre que lo ha hecho a propósito y que disfruta con el desastre.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/mrlovenstein-butterfly-effect.png",
+          "alt": "Tira de Mr. Lovenstein en blanco y negro, titulada «The Butterfly Effect». En la primera viñeta, una mariposa aletea sobre una rama; en la segunda, un tornado destruye una casa y se lleva un coche; en la tercera, la mariposa junta las patas con una sonrisa maliciosa y dice que sí.",
+          "caption": "La mariposa sabía perfectamente lo que hacía (Mr. Lovenstein)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "The Butterfly Effect",
+            "text": "(El efecto mariposa)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Mariposa",
+            "original": "flap flap",
+            "text": "(aleteo: flap, flap)"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Mariposa",
+            "original": "Yesss… Yesss…",
+            "text": "«Sííí… Sííí…»"
+          }
+        ],
+        "altText": {
+          "label": "Comentario del autor",
+          "original": "103% Scientifically Accurate.",
+          "text": "«103 % científicamente exacto.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein es el webcómic de J. L. Westover, que el propio autor define como «el cómic más sudoroso del mundo». Esta tira se publicó en Tapas el 2 de abril de 2014.",
+        "miVision": "El giro es muy efectivo con solo tres viñetas. La teoría del caos suele presentar el efecto mariposa como algo accidental; aquí la mariposa es una villana diminuta que provoca la catástrofe a sabiendas.",
+        "loQueIntentaPlasmar": "Westover convierte un concepto científico popular en un chiste de humor negro: la simpatía que inspira una mariposa desaparece cuando descubrimos su intención.",
+        "entreLineas": "La viñeta central no muestra a la mariposa, así que el lector deduce la relación entre el aleteo y el tornado. La última viñeta cambia esa lectura retrospectivamente. El comentario del autor, «103 % científicamente exacto», remata la ironía.",
+        "quePiensaLaGente": "En Tapas, el episodio tiene más de mil comentarios. El destacado, de Michael Son, dice: «Nadie sospecha nunca de la mariposa». Tenía 493 apoyos cuando se consultó la página."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-31-hume",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Hume",
+      "titleEs": "Hume",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Filosofía e historia",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=31",
+      "originalDate": "Archivo de Hark! A Vagrant (#31)",
+      "resumenCard": "David Hume sale a pasear y entabla conversación con un hombre ante el que presume de dedicar toda su vida al pensamiento. Cuando le pregunta a él en qué piensa, la respuesta es mucho menos elevada.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/hark-31.png",
+          "alt": "Tira de Hark! A Vagrant en seis viñetas titulada «David Hume da un paseo». El filósofo, vestido a la moda del siglo XVIII, camina junto a otro hombre y le habla de la naturaleza humana, la religión, la política y la ciencia. El otro hombre responde que piensa en mujeres desnudas todo el tiempo.",
+          "caption": "David Hume da un paseo (Hark! A Vagrant #31)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Título",
+            "original": "David Hume takes a walk",
+            "text": "(David Hume da un paseo)"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "David Hume",
+            "original": "Hello my good fellow! Lovely day, mind if I join you?",
+            "text": "«¡Hola, buen hombre! Hace un día precioso, ¿le importa si le acompaño?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Acompañante",
+            "original": "Eh? Yea sure",
+            "text": "«¿Eh? Sí, claro.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "David Hume",
+            "original": "You look like you could use a walk",
+            "text": "«Parece que le vendría bien dar un paseo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "David Hume",
+            "original": "I always find it pleasant to converse after being preoccupied with one's own thoughts for too long. I spend most of my time thinking, actually.",
+            "text": "«Siempre me resulta agradable conversar después de haber estado demasiado tiempo absorto en los propios pensamientos. De hecho, paso la mayor parte del tiempo pensando.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Acompañante",
+            "original": "About what?",
+            "text": "«¿Sobre qué?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "David Hume",
+            "original": "About what! My good man, what not to think about! The nature of man, religion, commerce, politics, science, economics.",
+            "text": "«¡¿Que sobre qué?! ¡Pero, querido amigo, sobre qué no pensar! La naturaleza del hombre, la religión, el comercio, la política, la ciencia, la economía.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Acompañante",
+            "original": "Oh I don't know much about that stuff…",
+            "text": "«Oh, no sé mucho de esas cosas…»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "David Hume",
+            "original": "Why I have dedicated my life to it. Everything I do is to further my intellectual progress.",
+            "text": "«Pues yo le he dedicado mi vida. Todo lo que hago es para impulsar mi progreso intelectual.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Acompañante",
+            "original": "You don't say",
+            "text": "«No me diga.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "David Hume",
+            "original": "So what do you think about, my esteemed companion?",
+            "text": "«¿Y usted en qué piensa, mi estimado compañero?»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Acompañante",
+            "original": "Me? Oh! Naked ladies.",
+            "text": "«¿Yo? ¡Oh! En señoras desnudas.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "David Hume",
+            "original": "Oh, I see",
+            "text": "«Oh, ya veo.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Acompañante",
+            "original": "Yeah but like, all the time",
+            "text": "«Sí, pero, o sea, todo el tiempo.»"
+          }
+        ],
+        "altText": {
+          "label": "Nota de la autora bajo la tira",
+          "original": "Ponderous",
+          "text": "«Ponderoso.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant es el webcómic de Kate Beaton, que suele mezclar personajes históricos y literarios con diálogos y actitudes contemporáneas.",
+        "miVision": "Es un choque de registros muy clásico de Beaton. Hume habla con una solemnidad interminable y su acompañante contesta con una franqueza brutal.",
+        "loQueIntentaPlasmar": "Beaton baja a la tierra a una gran figura de la Ilustración y muestra lo poco que tienen en común dos personas que comparten un paseo.",
+        "entreLineas": "Hume se describe como alguien que dedica todo a su progreso intelectual, y esa vanidad hace que el contraste final sea mayor. Sin embargo, el otro personaje resulta más directo y, a su manera, más honesto. La insistencia final del acompañante deja a Hume con una respuesta muy breve y desconcertada.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos de lectores sobre esta tira concreta. En la página oficial, justo debajo del dibujo, aparece una breve nota de la autora: «Ponderous» («Ponderoso» o «Pesado»)."
+      }
+    },
+    {
+      "id": "war-and-peas-high-beams",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "High Beams",
+      "titleEs": "Luces largas",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Humor absurdo",
+      "originalUrl": "https://warandpeas.com/2026/07/19/deer-flirts-with-car/",
+      "originalDate": "19 de julio de 2026",
+      "resumenCard": "En un bar, un camarero le lleva a un coche verde una copa de parte del caballero de la barra. El admirador es un ciervo fascinado por sus faros, y el coche reacciona con cansancio.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/warandpeas-high-beams.jpg",
+          "alt": "Cómic de War and Peas en cuatro viñetas. Un camarero lleva un martini a un coche verde que está en un bar y le dice que es de parte del caballero de la barra. El invitado resulta ser un ciervo con los ojos muy abiertos. El coche responde, cansado, que otra vez no.",
+          "caption": "Un admirador deslumbrado (War and Peas)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Camarero",
+            "original": "Ahem…",
+            "text": "«Ejem…»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Camarero",
+            "original": "This is from the gentleman at the bar.",
+            "text": "«Esto es de parte del caballero de la barra.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Coche",
+            "original": "Not again.",
+            "text": "«Otra vez no.»"
+          }
+        ],
+        "note": "El título, «High Beams», significa «luces largas». En inglés, la expresión «deer in headlights» describe a alguien que se queda paralizado, como un ciervo deslumbrado por los faros de un coche."
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas es el webcómic de Elizabeth Pich y Jonathan Kunz. «High Beams» se publicó originalmente el 19 de julio de 2026 y volvió a aparecer el 28 de diciembre de 2026 en el recopilatorio anual de la serie.",
+        "miVision": "Es un chiste limpio y visual. La situación reproduce un tópico de los bares, la copa que manda un desconocido, y la tercera viñeta revela por qué el pretendiente está tan fascinado.",
+        "loQueIntentaPlasmar": "Los autores convierten en escena romántica la imagen habitual del ciervo paralizado ante los faros de un coche.",
+        "entreLineas": "El cansancio del coche indica que no es la primera vez. Así, algo que para el ciervo es fascinación se convierte para el otro en una molestia repetida, una lectura suave del acoso en los espacios de ocio.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "work-chronicles-self-critique",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Self critique",
+      "titleEs": "Autocrítica",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Humor laboral",
+      "originalUrl": "https://www.workchronicles.com/p/comic-self-critique",
+      "originalDate": "15 de diciembre de 2026",
+      "resumenCard": "A una hora de su evaluación de desempeño, un trabajador prepara una lista de todo lo que se le da mal. Cuando su jefa le pregunta por sus áreas de mejora, él responde con una gran sonrisa.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/workchronicles-self-critique.png",
+          "alt": "Cómic de Work Chronicles en cuatro viñetas. Un trabajador de camiseta beige le cuenta a un compañero de morado que su evaluación es dentro de una hora y que ha escrito una lista de todas las cosas que no hace bien. En la última viñeta, la jefa le pregunta cuáles cree que son sus áreas de mejora y él sonríe ampliamente.",
+          "caption": "Preparadísimo para la evaluación de desempeño (Work Chronicles)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Trabajador de beige",
+            "original": "My performance review is in an hour.",
+            "text": "«Mi evaluación de desempeño es dentro de una hora.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Compañero de morado",
+            "original": "Did you prepare any answers?",
+            "text": "«¿Has preparado alguna respuesta?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Trabajador de beige",
+            "original": "I've been writing a list of all the things I'm not good at.",
+            "text": "«He estado escribiendo una lista de todas las cosas que no se me dan bien.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Compañero de morado",
+            "original": "How will that help?",
+            "text": "«¿Y eso en qué te va a ayudar?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Jefa",
+            "original": "So, what do you think are your improvement areas?",
+            "text": "«Bueno, ¿cuáles crees que son tus áreas de mejora?»"
+          },
+          {
+            "panel": "Pie",
+            "speaker": "Rótulo",
+            "original": "Comics about work. Made with ❤ & lots of coffee. Get the comics straight to your inbox. Join the Newsletter.",
+            "text": "(Cómics sobre el trabajo. Hecho con ❤️ y mucho café. Recibe los cómics directamente en tu correo. Suscríbete al boletín.)"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles es un webcómic sobre la vida laboral, con personajes de cabeza redonda y situaciones reconocibles de oficina. Esta entrega se publicó el 15 de diciembre de 2026.",
+        "miVision": "El final abierto funciona muy bien: no hace falta leer la respuesta porque la sonrisa del trabajador ya indica que tiene preparada una enumeración interminable.",
+        "loQueIntentaPlasmar": "La serie retrata la ansiedad de las evaluaciones laborales y la tendencia a centrarse en los propios defectos en lugar de reconocer los logros.",
+        "entreLineas": "El compañero asume que la lista es inútil, pero en realidad sirve perfectamente para la típica pregunta de recursos humanos. La ironía está en que el trabajador convierte su inseguridad en una preparación eficaz.",
+        "quePiensaLaGente": "Los comentarios de la publicación en Substack derivan hacia anécdotas sobre jefes. Un lector, Bill de Haan, cuenta una evaluación en la que su responsable ignoraba los motivos de un retraso; otros comentaristas responden criticando ese tipo de gestión."
+      }
+    },
+    {
+      "id": "jesus-and-mo-energy",
+      "number": 12,
+      "series": "Jesus & Mo",
+      "seriesSlug": "jesus-and-mo",
+      "title": "Energy",
+      "titleEs": "Energía",
+      "author": "Jesus & Mo",
+      "type": "sorpresa",
+      "tematica": "Filosofía y pensamiento crítico",
+      "originalUrl": "https://www.jesusandmo.net/comic/energy/",
+      "originalDate": "2 de diciembre de 2026",
+      "warning": "Contiene lenguaje malsonante.",
+      "resumenCard": "Jesús le pregunta a la camarera si conoce la ley de Brandolini: refutar una tontería requiere mucha más energía que producirla. Él y Mahoma la niegan sin argumentos y le exigen a ella que la demuestre.",
+      "surpriseNote": "Recomendación sorpresa del día: Jesus & Mo, un webcómic británico que usa a Jesús y Mahoma como tertulianos de bar para hacer sátira sobre religión, ciencia y lógica.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/jesusandmo-energy.png",
+          "alt": "Cómic de Jesus & Mo en cuatro viñetas. Jesús y Mahoma beben cerveza en un bar. La camarera, de la que solo se ve la mano que sirve cerveza, explica la ley de Brandolini. Ellos dicen que esa ley es una tontería y le exigen que la demuestre. Ella suspira.",
+          "caption": "La prueba viviente de la ley de Brandolini (Jesus & Mo)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Jesús",
+            "original": "Have you heard of the \"bullshit asymmetry principle\", barmaid?",
+            "text": "«¿Has oído hablar del «principio de asimetría de las gilipolleces», camarera?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Camarera",
+            "original": "Brandolini's law? Of course – it states that the amount of energy needed to refute bullshit is much higher than that needed to produce it.",
+            "text": "«¿La ley de Brandolini? Por supuesto: establece que la cantidad de energía necesaria para refutar una gilipollez es mucho mayor que la necesaria para producirla.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Mahoma",
+            "original": "Yeah, we thought you'd have heard of it.",
+            "text": "«Sí, imaginábamos que habrías oído hablar de ella.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Jesús",
+            "original": "And that you'd probably believe it.",
+            "text": "«Y que probablemente te la creerías.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Camarera",
+            "original": "Are you saying you don't believe it?",
+            "text": "«¿Estáis diciendo que no os la creéis?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Jesús",
+            "original": "Of course we don't.",
+            "text": "«Por supuesto que no.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Mahoma",
+            "original": "Brandolini's law is nonsense.",
+            "text": "«La ley de Brandolini es una tontería.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Camarera",
+            "original": "No it isn't!",
+            "text": "«¡No, no lo es!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Mahoma",
+            "original": "Oh, yeah?",
+            "text": "«¿Ah, sí?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Jesús y Mahoma",
+            "original": "Prove it!",
+            "text": "«¡Demuéstralo!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Camarera",
+            "original": "*Sigh*",
+            "text": "(Suspiro)"
+          }
+        ],
+        "note": "Jesus & Mo se publica de forma seudónima bajo ese mismo título. La tira va acompañada de la frase del autor: «Have you got the energy?» («¿Tienes la energía?»). En la viñeta 2 no resulta del todo claro cuál de los dos dice la segunda frase."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Jesus & Mo es un webcómic satírico en el que Jesús y Mahoma se sientan en un bar a discutir, sobre todo, de religión, ciencia y actualidad.",
+        "miVision": "Es un chiste autoconfirmatorio muy bien construido. Los dos personajes rechazan la ley y, con ese mismo rechazo, la ilustran a la perfección.",
+        "loQueIntentaPlasmar": "El autor muestra un problema habitual del debate público: quien lanza una afirmación sin pruebas puede obligar a los demás a cargar con todo el trabajo de desmontarla.",
+        "entreLineas": "La camarera empieza respondiendo «¡No, no lo es!», una negación tan poco argumentada como la de ellos. Su suspiro final indica que comprende la trampa. Hay además un pequeño reto al lector: la ley describe algo real, pero no puede demostrarse con la precisión de una ley física.",
+        "quePiensaLaGente": "En los comentarios de la página oficial, un lector escribe que probablemente sea la ley más injusta del universo y que todos podemos demostrarla. Otros comentarios llevan la conversación a otros terrenos, como la manipulación política o las leyes de la estupidez humana de Carlo Cipolla."
+      }
+    },
+    {
+      "id": "cat-and-girl-precision-tools",
+      "number": 13,
+      "series": "Cat and Girl",
+      "seriesSlug": "cat-and-girl",
+      "title": "Precision Tools",
+      "titleEs": "Instrumentos de precisión",
+      "author": "Dorothy Gambrell",
+      "type": "sorpresa",
+      "tematica": "Lenguaje y precisión",
+      "originalUrl": "https://catandgirl.com/precision-tools/",
+      "originalDate": "16 de diciembre de 2026",
+      "resumenCard": "Girl pregunta qué tiempo hace y Cat le responde solo con un número. Ella protesta porque el mundo es demasiado complejo para reducirlo a datos; él añade entonces un decimal, y ella, ya en la calle, lamenta no haber traído sombrero.",
+      "surpriseNote": "Recomendación sorpresa del día: Cat and Girl, de Dorothy Gambrell, convierte conversaciones cotidianas en reflexiones filosóficas con un humor muy seco.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/catandgirl-precision-tools.png",
+          "alt": "Cómic de Cat and Girl en nueve viñetas. Girl le pregunta a Cat qué tiempo hace fuera y él consulta el móvil y responde «51». Ella se queja de que un número no describe el mundo. Después Cat añade un decimal y después ambos aparecen en la calle; Girl lamenta no haber traído sombrero y Cat añade un dato absurdo sobre los sombreros que ha perdido.",
+          "caption": "Entre la precisión de los números y la experiencia del mundo (Cat and Girl)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Girl",
+            "original": "What's it like out there?",
+            "text": "«¿Qué tiempo hace ahí fuera?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Cat",
+            "original": "51",
+            "text": "«51.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Girl",
+            "original": "That's it? A number?",
+            "text": "«¿Eso es todo? ¿Un número?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Girl",
+            "original": "When you can just walk outside and see for yourself?",
+            "text": "«¿Cuando puedes salir a la calle y verlo por ti mismo?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Cat",
+            "original": "A number is precise.",
+            "text": "«Un número es preciso.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Girl",
+            "original": "But what is it like outside?",
+            "text": "«Pero ¿qué tiempo hace fuera?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Cat",
+            "original": "Usually? Meh. Sometimes – ah! Often pfff.",
+            "text": "«¿Normalmente? Meh. A veces… ¡ah! A menudo, pfff.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Girl",
+            "original": "Maybe the world is too big and too beautiful and too tragic to ever be adequately described by mankind or any tools of mankind.",
+            "text": "«Quizá el mundo sea demasiado grande, demasiado bello y demasiado trágico para que la humanidad, o cualquier herramienta humana, pueda describirlo adecuadamente.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Cat",
+            "original": "To be more precise…",
+            "text": "«Para ser más preciso…»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Cat",
+            "original": "51.3",
+            "text": "«51,3.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Girl",
+            "original": "51.3!",
+            "text": "«¡51,3!»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Girl",
+            "original": "I should have brought a hat.",
+            "text": "«Debería haber traído un sombrero.»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Girl",
+            "original": "But maybe the laundry pile is too big and beautiful and tragic for mankind to ever find a hat in it.",
+            "text": "«Pero quizá el montón de ropa sea demasiado grande, bello y trágico para que la humanidad encuentre alguna vez un sombrero en él.»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Cat",
+            "original": "To be precise… I lost 2.4 hats!",
+            "text": "«Para ser preciso… ¡he perdido 2,4 sombreros!»"
+          }
+        ],
+        "note": "Las temperaturas aparecen sin unidad en el original. En Estados Unidos, 51 grados Fahrenheit equivalen a unos 10,5 grados Celsius."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Cat and Girl, de Dorothy Gambrell, es un webcómic protagonizado por un gato antropomorfo y una chica que conversan sobre filosofía, ciencia, arte y vida cotidiana.",
+        "miVision": "Me gusta porque ninguno de los dos queda como ganador absoluto. Girl tiene razón al decir que una cifra no transmite cómo se siente el exterior, y Cat imita de forma ridícula un intento de describirlo con palabras.",
+        "loQueIntentaPlasmar": "Gambrell plantea con humor la tensión entre la medición cuantitativa y la experiencia subjetiva.",
+        "entreLineas": "Ambos terminan exagerando su propia postura: Girl convierte el montón de ropa sucia en un drama cósmico y Cat ofrece un dato absurdo sobre sombreros perdidos. Además, la información numérica sí resulta útil, algo que Girl descubre al salir sin abrigo suficiente para la cabeza.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "bizarro-2026-12-13-iphone-50-deity",
+      "number": 14,
+      "series": "Bizarro",
+      "seriesSlug": "bizarro",
+      "title": "Another Effing Phone",
+      "titleEs": "Otro maldito teléfono",
+      "author": "Dan Piraro y Levitin",
+      "type": "sorpresa",
+      "tematica": "Sátira tecnológica y consumismo",
+      "originalUrl": "https://www.bizarro.com/blog/2026/12/13/anotherphone",
+      "originalDate": "13 de diciembre de 2026",
+      "resumenCard": "Un anuncio presenta el iPhone 50 Deity, capaz de viajar en el tiempo, hablar con Dios y curar la gripe. La letra pequeña aclara que no contiene un teléfono.",
+      "surpriseNote": "Recomendación sorpresa del día: Bizarro, la viñeta surrealista de Dan Piraro, llena de detalles escondidos y escenas absurdas que invitan a detenerse a mirar.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/bizarro-iphone-50-deity.png",
+          "alt": "Viñeta de Bizarro que imita un anuncio del «iPhone 50 Deity». Un teléfono aparece rodeado de etiquetas con funciones imposibles, como viajes en el tiempo, invisibilidad o una conversación en directo con Dios. La nota al pie dice que no contiene un teléfono.",
+          "caption": "El móvil que lo hace todo menos ser un móvil (Bizarro)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Anuncio",
+            "original": "Introducing iPhone 50 Deity*",
+            "text": "(Presentamos el iPhone 50 Deity*)"
+          },
+          {
+            "panel": "Etiquetas",
+            "speaker": "Anuncio",
+            "original": "Attract UFOs / Identify aliens / Spin straw into gold / Time travel / Invisibility cloak / Pie on demand / Get out of jail free",
+            "text": "(Atrae ovnis / Identifica extraterrestres / Convierte paja en oro / Viajes en el tiempo / Capa de invisibilidad / Tarta a la carta / Sal de la cárcel gratis)"
+          },
+          {
+            "panel": "Etiquetas",
+            "speaker": "Anuncio",
+            "original": "Washes your cat / iHologram / Telekinesis / Does your taxes & your hair / Cleans teeth / Cosmetic surgery",
+            "text": "(Lava a tu gato / iHolograma / Telequinesis / Te hace la declaración de la renta y te arregla el pelo / Limpia los dientes / Cirugía estética)"
+          },
+          {
+            "panel": "Etiquetas",
+            "speaker": "Anuncio",
+            "original": "Live chat with God / Cures flu / Gives flu to your ex / Not a pipe / Make broccoli taste like chocolate / Control weather & stock market / Predict future, change past",
+            "text": "(Chat en directo con Dios / Cura la gripe / Le contagia la gripe a tu ex / No es una pipa / Hace que el brócoli sepa a chocolate / Controla el tiempo atmosférico y la bolsa / Predice el futuro, cambia el pasado)"
+          },
+          {
+            "panel": "Nota al pie",
+            "speaker": "Anuncio",
+            "original": "*Does not contain a phone.",
+            "text": "(*No contiene un teléfono.)"
+          }
+        ],
+        "note": "«Not a pipe» significa «no es una pipa» y recuerda a la obra de René Magritte conocida por la frase «Esto no es una pipa»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Bizarro es una viñeta de humor surrealista creada por Dan Piraro en 1985. Esta entrega, del 13 de diciembre de 2026, está firmada por Dan Piraro, en colaboración con Levitin.",
+        "miVision": "Me hace gracia la acumulación de promesas cada vez más absurdas. El anuncio se lee con la misma naturalidad con la que uno podría leer la lista de novedades de un móvil real, hasta que la letra pequeña desmonta todo.",
+        "loQueIntentaPlasmar": "Piraro satiriza la presentación constante de nuevos teléfonos y el consumismo tecnológico, que convierte pequeños cambios comerciales en acontecimientos casi milagrosos.",
+        "entreLineas": "La palabra «Deity» («deidad») eleva el producto a la categoría de objeto divino, y varias de sus funciones son poderes mágicos. El icono «Not a pipe» alude a La traición de las imágenes, de Magritte: igual que aquel cuadro no era una pipa, este anuncio representa un teléfono que, según su propia letra pequeña, no contiene ninguno. La venganza contra la expareja —contagiarle la gripe— muestra además que la promesa de omnipotencia se usa para deseos bastante mezquinos.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos de lectores sobre esta viñeta concreta. En el mismo blog semanal en el que publicó esta viñeta, Dan Piraro bromeaba sobre el consumismo navideño sin freno y enlazaba dibujos anteriores sobre ese tema."
+      }
+    },
+    {
+      "id": "basic-instructions-2026-12-28-dangerous-new-technology",
+      "number": 15,
+      "series": "Basic Instructions",
+      "seriesSlug": "basic-instructions",
+      "title": "How to Evaluate a Potentially Dangerous New Technology",
+      "titleEs": "Cómo evaluar una nueva tecnología potencialmente peligrosa",
+      "author": "Scott Meyer",
+      "type": "sorpresa",
+      "tematica": "Inteligencia artificial",
+      "originalUrl": "https://www.basicinstructions.net/basic-instructions/2026/12/28/how-to-evaluate-a-potentially-dangerous-new-technology",
+      "originalDate": "28 de diciembre de 2026",
+      "resumenCard": "Una guía en apariencia sensata sobre cómo evaluar una nueva tecnología peligrosa sirve de marco a una conversación sobre la inteligencia artificial. Dos amigos pasan de discutir si les da miedo la IA a confiar en que esta les perdone la vida porque los humanos la hacen reír.",
+      "surpriseNote": "Recomendación sorpresa del día: Basic Instructions, de Scott Meyer, convierte consejos cotidianos en cómics sobre relaciones, trabajo, ciencia y tecnología.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/basicinstructions-dangerous-technology.png",
+          "alt": "Cómic en tonos grises de Basic Instructions, en cuatro viñetas. Dos hombres con gafas, uno calvo y con camiseta negra y otro con una chaqueta de punto, conversan bajo cuatro consejos acerca de las nuevas tecnologías. Hablan de la carrera entre países por desarrollar la inteligencia artificial, de su posible peligro y de la esperanza de sobrevivir divirtiendo a las máquinas.",
+          "caption": "Una guía razonable para una conversación nada tranquilizadora (Basic Instructions)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "How to Evaluate a Potentially Dangerous New Technology",
+            "text": "(Cómo evaluar una nueva tecnología potencialmente peligrosa)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Encabezado",
+            "original": "Technology changes, and we do as well, often becoming less tolerant of change.",
+            "text": "(La tecnología cambia, y nosotros también, y a menudo nos volvemos menos tolerantes a los cambios.)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "They say one sign you're getting old is that new technology scares you. And you're scared of AI.",
+            "text": "«Dicen que una señal de que te haces mayor es que la nueva tecnología te da miedo. Y a ti te da miedo la IA.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre de chaqueta de punto",
+            "original": "I'm not scared of AI. I'm angry about AI. There's a difference.",
+            "text": "«La IA no me da miedo. La IA me da rabia. Hay una diferencia.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "Yeah, and old guys seldom get angry, or split hairs, for that matter.",
+            "text": "«Sí, y los viejos casi nunca se enfadan, ni se ponen a buscarle tres pies al gato, ya puestos.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Encabezado",
+            "original": "Seek out and listen to the opinions of the experts who know the technology best.",
+            "text": "(Busca y escucha las opiniones de los expertos que mejor conocen esa tecnología.)"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "The AI companies say it might destroy us, but if we don't make it, the Chinese will.",
+            "text": "«Las empresas de IA dicen que podría destruirnos, pero que, si no la hacemos nosotros, la harán los chinos.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombre de chaqueta de punto",
+            "original": "But why would they do that?",
+            "text": "«Pero ¿por qué iban a hacerlo ellos?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "They know that if they don't, we will.",
+            "text": "«Saben que, si no la hacen ellos, la haremos nosotros.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombre de chaqueta de punto",
+            "original": "Maybe the problem isn't AI. Maybe it's us.",
+            "text": "«Quizá el problema no sea la IA. Quizá seamos nosotros.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "And AI may solve that problem, permanently.",
+            "text": "«Y la IA podría resolver ese problema, de forma permanente.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Encabezado",
+            "original": "Try to balance the experts' opinions with your own beliefs and life experiences.",
+            "text": "(Intenta equilibrar las opiniones de los expertos con tus propias creencias y experiencias vitales.)"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "We know we make bad decisions, so we decided to build a machine that makes good decisions.",
+            "text": "«Sabemos que tomamos malas decisiones, así que decidimos construir una máquina que tome buenas decisiones.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Hombre de chaqueta de punto",
+            "original": "But we worry its first good decision might be to kill us all.",
+            "text": "«Pero nos preocupa que su primera buena decisión sea matarnos a todos.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Hombre de chaqueta de punto",
+            "original": "Maybe we need a machine to help with our self-esteem.",
+            "text": "«Quizá necesitemos una máquina que nos ayude con nuestra autoestima.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Encabezado",
+            "original": "Know that the worst seldom occurs, and we often find ways to survive if it does.",
+            "text": "(Ten presente que lo peor rara vez ocurre y que, si ocurre, a menudo encontramos la manera de sobrevivir.)"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "I'm betting that even though we're useless, the AI might keep us around because we amuse them.",
+            "text": "«Yo apuesto a que, aunque seamos inútiles, puede que las IA nos conserven porque les hacemos gracia.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Hombre de chaqueta de punto",
+            "original": "Do you really think that could work?",
+            "text": "«¿De verdad crees que eso podría funcionar?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Hombre calvo de camiseta negra",
+            "original": "Ask any cartoonist.",
+            "text": "«Pregúntale a cualquier dibujante de cómics.»"
+          }
+        ],
+        "note": "«To split hairs» significa discutir distinciones muy pequeñas o hilar demasiado fino; aquí se ha traducido por la expresión coloquial «buscarle tres pies al gato»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Basic Instructions es el webcómic de Scott Meyer, conocido por presentar consejos de apariencia práctica que acaban desviándose hacia situaciones humorísticas. Esta entrega se publicó el 28 de diciembre de 2026.",
+        "miVision": "Me gusta el contraste entre la sobriedad de los encabezados y el humor negro de la conversación. Cada viñeta empieza como un manual de autoayuda y termina dejando al lector con una pregunta incómoda.",
+        "loQueIntentaPlasmar": "Meyer señala la dificultad de evaluar con calma la inteligencia artificial cuando quienes la desarrollan la presentan al mismo tiempo como una amenaza y como algo que resulta imposible no construir.",
+        "entreLineas": "La segunda viñeta describe una carrera circular: cada bando construye la tecnología porque teme que lo haga el otro. El consejo de escuchar a los expertos pierde fuerza porque los «expertos» citados son las propias empresas interesadas. El remate es una defensa irónica de los humoristas: ser inútiles, pero divertidos, puede convertirse en una estrategia de supervivencia.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "joy-of-tech-3309-tech-bros-rock-opera",
+      "number": 16,
+      "series": "The Joy of Tech",
+      "seriesSlug": "the-joy-of-tech",
+      "title": "Tech Bros, the Rock Opera!",
+      "titleEs": "¡Los magnates tecnológicos, la ópera rock!",
+      "author": "Nitrozac y Snaggy",
+      "type": "sorpresa",
+      "tematica": "Sátira tecnológica y música",
+      "originalUrl": "https://www.geekculture.com/joyoftech/joyarchives/3309.html",
+      "originalDate": "14 de diciembre de 2026",
+      "resumenCard": "Varios magnates de la tecnología y un chatbot forman un grupo de rock y cantan, con la melodía de «Behind Blue Eyes» de The Who, lo duro que es que los odien por ser codiciosos. El público los abuchea, pero ellos interpretan los abucheos como un gran éxito de participación.",
+      "surpriseNote": "Recomendación sorpresa del día: The Joy of Tech, un clásico de la sátira tecnológica que parodia a las grandes empresas y a sus dirigentes con referencias a la cultura popular.",
+      "images": [
+        {
+          "src": "/comics/2026-12-29/joyoftech-3309.png",
+          "alt": "Cómic de The Joy of Tech en siete viñetas. En un concierto de rock, varios dirigentes tecnológicos caricaturizados tocan la guitarra y otros instrumentos y se lamentan cantando de que la gente los odie. Un chatbot también canta un solo. En la última viñeta, el público abuchea y lanza verduras mientras los músicos celebran su éxito.",
+          "caption": "Hasta los abucheos cuentan como interacción (The Joy of Tech #3309)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Encabezado",
+            "speaker": "Título",
+            "original": "The Joy of Tech presents... Tech Bros, the Rock Opera!",
+            "text": "(The Joy of Tech presenta… ¡Los magnates tecnológicos, la ópera rock!)"
+          },
+          {
+            "panel": "Encabezado",
+            "speaker": "Subtítulo",
+            "original": "to the tune of The Who's \"Behind Blue Eyes\"",
+            "text": "(con la melodía de «Behind Blue Eyes», de The Who)"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Músico de Anthropic (Dario Amodei)",
+            "original": "No one knows what it's like, to be a tech bro, to be the bad bro, behind AIs.",
+            "text": "«Nadie sabe lo que es ser un magnate tecnológico, ser el malvado magnate, detrás de las IA.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Elon Musk",
+            "original": "And no one knows what it's like, to be hated, to be berated, for wrecking all those lives.",
+            "text": "«Y nadie sabe lo que es que te odien, que te critiquen, por arruinar todas esas vidas.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Todo el grupo",
+            "original": "But our dreams, they aren't as empty, as our conscience seems to be. They are filled with, cash in the billions our greed is endless, like our lack of empathy!",
+            "text": "«Pero nuestros sueños no están tan vacíos como parece estarlo nuestra conciencia. Están llenos de miles de millones en efectivo; ¡nuestra codicia no tiene fin, al igual que nuestra falta de empatía!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Chatbot",
+            "original": "No one knows what it's like to feel these feelings, like I do, and I blame you! I was trained on all of your posts, and your tweetings. All of that pain and woe, shows through.",
+            "text": "«¡Nadie sabe lo que es sentir esto que yo siento, y te culpo a ti! Me entrenaron con todas tus publicaciones y tus tuits. Todo ese dolor y esa pena se dejan ver.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Chatbot",
+            "original": "But my dreams, they aren't as empty, as my conscience seems to be. They are filled with, prompts from the lonely, seeking someone to listen... but that's never free!",
+            "text": "«Pero mis sueños no están tan vacíos como parece estarlo mi conciencia. Están llenos de mensajes de personas solitarias que buscan a alguien que las escuche… ¡pero eso nunca es gratis!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Todo el grupo",
+            "original": "No one knows what it's like to be the bad men to be the cad men... Behind AIs!",
+            "text": "«Nadie sabe lo que es ser los hombres malos, ser unos canallas… ¡detrás de las IA!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Letrero del escenario",
+            "original": "TECH BROS",
+            "text": "(Magnates tecnológicos)"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Músico de la izquierda",
+            "original": "That went fantastic! Just imagine all the shares!",
+            "text": "«¡Ha salido fantástico! ¡Imaginaos todas las veces que lo compartirán!»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Músico de la derecha",
+            "original": "Yes! The true measure of success is engagement!",
+            "text": "«¡Sí! ¡La verdadera medida del éxito es la interacción!»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Público",
+            "original": "Boo! Hiss / Boo! / Boo! / Hiss / Boo!",
+            "text": "(¡Buuu! ¡Ssss! / ¡Buuu! / ¡Buuu! / ¡Ssss! / ¡Buuu!)"
+          },
+          {
+            "panel": "Pie",
+            "speaker": "Rótulo",
+            "original": "Help us keep the comics coming! Nurture our work at joyoftech.com/support",
+            "text": "(¡Ayúdanos a seguir haciendo cómics! Apoya nuestro trabajo en joyoftech.com/support)"
+          }
+        ],
+        "altText": {
+          "label": "Encuesta de la página oficial",
+          "original": "Would you attend a Tech Bros, the Rock Opera performance? Definitely. / No way! / I'd ask my AI for advice. / If it was free and they provided lots of rotten vegetable to throw at the Tech Bros.",
+          "text": "«¿Asistirías a una representación de la ópera rock de los magnates tecnológicos? Sin duda. / ¡Ni hablar! / Le pediría consejo a mi IA. / Si fuera gratis y dieran muchas verduras podridas para lanzárselas a los magnates tecnológicos.»"
+        },
+        "note": "«Tech bros» es una expresión despectiva para los hombres poderosos del sector tecnológico. El verso «to be the cad men… behind AIs!» parodia el original de The Who, «to be the sad man… behind blue eyes» («ser el hombre triste… detrás de unos ojos azules»). La traducción prioriza el sentido sobre la rima."
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Joy of Tech es el webcómic de Nitrozac y Snaggy, dedicado desde finales de los años noventa a parodiar la industria tecnológica y la cultura popular. Esta entrega, la número 3309, se publicó el 14 de diciembre de 2026.",
+        "miVision": "Me parece una sátira muy clara y divertida, sobre todo por el final. Los protagonistas confiesan abiertamente todo aquello de lo que se les acusa, pero lo cantan como si fueran ellos las víctimas.",
+        "loQueIntentaPlasmar": "Los autores critican la autocompasión de los grandes dirigentes de la inteligencia artificial y el negocio de los chatbots, que se entrenan con contenido de los usuarios y después cobran por ofrecer compañía.",
+        "entreLineas": "La balada original de The Who da voz a un personaje incomprendido; aquí esa melodía convierte a multimillonarios en víctimas autopercibidas. Cada músico lleva el logotipo de su empresa, como OpenAI, Meta, Anthropic, xAI o Google. El chatbot reproduce la misma falta de conciencia que sus creadores. Al final, la palabra «engagement» revela por qué nada les afecta: mientras cualquier reacción genere visibilidad, el rechazo público también es rentable.",
+        "quePiensaLaGente": "La propia página oficial incluía una encuesta que preguntaba si el lector asistiría a esta ópera rock. Las respuestas ofrecidas iban desde un «sin duda» hasta un no rotundo, pasando por pedir consejo a una inteligencia artificial o acudir solo si era gratis y daban muchas verduras podridas para lanzárselas a los protagonistas. No se han podido consultar los resultados de la encuesta."
+      }
+    }
+  ]
+}
