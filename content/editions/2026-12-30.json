@@ -1,0 +1,1099 @@
+{
+  "slug": "2026-12-30",
+  "date": "2026-12-30",
+  "kind": "diaria",
+  "title": "Webcomics del día — 30 de diciembre de 2026",
+  "summary": "Edición del 30 de diciembre con 16 webcomics: Dilbert destacado a ancho completo (una reunión sin propósito y una protesta poco profesional), los 10 favoritos fijos (El Roto con la viñeta de hoy, «Hombre del año», y de archivo xkcd, Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles) y 5 recomendaciones sorpresa (Wumo, Marketoonist, Monkeyuser, Deathbulge y A Softer World).",
+  "checkedAt": "30 de diciembre de 2026, 08:53 CET",
+  "comics": [
+    {
+      "id": "dilbert-1998-10-26-meeting-no-real-purpose",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "A Meeting With No Real Purpose",
+      "titleEs": "Una reunión sin ningún propósito real",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Reuniones inútiles",
+      "originalUrl": "https://dilbert.com/strip/1998-10-26",
+      "originalDate": "26 de octubre de 1998",
+      "destacado": true,
+      "resumenCard": "Ted agradece a todos haber asistido a una reunión sin propósito y propone crear planes de acción para darle sentido. Alice reconoce sus ganas de aplastarlo, y él le responde que eso no es muy profesional.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/dilbert-1998-10-26.gif",
+          "alt": "Tira de Dilbert en tres viñetas. Alice, Ted y Dilbert están sentados en una mesa de reuniones. Ted agradece su asistencia a una reunión que no tiene ningún propósito real y propone plantear cuestiones y elaborar planes de acción. Alice dice que le apetece pisotearlo hasta matarlo, y Ted le reprocha su falta de profesionalidad. Dilbert permanece callado.",
+          "caption": "Cuando la verdad es lo menos profesional de la reunión (Dilbert, 26 de octubre de 1998)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Ted",
+            "original": "Thank you all for coming to the meeting that has no real purpose.",
+            "text": "«Gracias a todos por venir a la reunión que no tiene ningún propósito real.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Ted",
+            "original": "Maybe we could raise issues and then form action plans.",
+            "text": "«Quizá podríamos plantear cuestiones y luego elaborar planes de acción.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Alice",
+            "original": "I have an urge to stomp you to death.",
+            "text": "«Tengo ganas de pisotearte hasta matarte.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Ted",
+            "original": "That's not very professional of you.",
+            "text": "«Eso no es muy profesional por tu parte.»"
+          }
+        ],
+        "note": "El título en inglés es descriptivo; la tira original no lleva título dentro de las viñetas. Dilbert.com ya no muestra esta página, pero el contenido se ha verificado con una copia archivada de la página oficial."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, de Scott Adams, es una tira satírica sobre el trabajo en grandes empresas, protagonizada por un ingeniero y sus compañeros Alice, Wally y otros. Esta tira clásica se publicó el 26 de octubre de 1998.",
+        "miVision": "Me hace gracia la completa sinceridad de Ted: reconoce el problema y, acto seguido, propone la receta burocrática de siempre. Alice expresa lo que muchos piensan en silencio, mientras Dilbert observa impasible.",
+        "loQueIntentaPlasmar": "Adams se burla de las reuniones que existen solo para justificar otras actividades y de una idea superficial de la profesionalidad, que exige buenas formas aunque el trabajo carezca de sentido.",
+        "entreLineas": "Para Ted, lo indecoroso no es hacer perder el tiempo a sus compañeros, sino que Alice manifieste su irritación. La violencia verbal de ella es una exageración cómica de la frustración acumulada. Los planes de acción no resuelven nada: son una forma de fabricar una apariencia de utilidad.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. La descripción oficial conservada en una copia archivada de Dilbert.com identifica a los personajes como Alice, Ted y Dilbert y resume el mismo diálogo."
+      }
+    },
+    {
+      "id": "el-roto-2026-12-30-hombre-del-ano",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Hombre del año",
+      "titleEs": "Hombre del año",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "estreno",
+      "tematica": "Sátira política",
+      "originalUrl": "https://elpais.com/opinion/2026-12-30/el-roto-hombre-del-ano.html",
+      "originalDate": "30 de diciembre de 2026",
+      "resumenCard": "Un retrato con rasgos de Vladímir Putin aparece bajo dos rótulos yuxtapuestos: «El sospechoso habitual» y «Hombre del año».",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/el-roto-hombre-del-ano.jpg",
+          "alt": "Viñeta de El Roto. Retrato de un hombre calvo, de gesto serio y con traje negro y corbata de rayas, reconocible como Vladímir Putin. Detrás hay trazos anaranjados y franjas grises verticales. Arriba se lee «EL SOSPECHOSO HABITUAL» en negro y «HOMBRE DEL AÑO» en rojo.",
+          "caption": "Hombre del año (El Roto, 30 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "EL SOSPECHOSO HABITUAL",
+            "text": "«EL SOSPECHOSO HABITUAL»"
+          },
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "HOMBRE DEL AÑO",
+            "text": "«HOMBRE DEL AÑO»"
+          }
+        ],
+        "intro": "Viñeta original en castellano. No contiene diálogos; el único texto son los dos rótulos superiores. El dibujo no identifica por escrito al personaje: por sus rasgos, parece Vladímir Putin."
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto es el seudónimo de Andrés Rábago, cuyas viñetas de opinión se publican en El País. Suele combinar dibujos sombríos con frases muy breves. Esta viñeta se publicó el 30 de diciembre de 2026.",
+        "miVision": "Es una viñeta directa y ambigua a propósito. Las dos etiquetas no encajan entre sí: una señala a un culpable recurrente y la otra es un galardón de fin de año. El retrato, muy frontal, parece mirar al lector sin inmutarse.",
+        "loQueIntentaPlasmar": "El Roto no añade ninguna explicación. En el contexto de los balances de fin de año, puede leerse como una crítica a la forma en que se concede protagonismo y prestigio mediático a ciertas figuras del poder, o como una ironía sobre quién ocupa cada año el centro de las acusaciones.",
+        "entreLineas": "La viñeta recurre a la expresión «sospechoso habitual», que designa a la persona a la que siempre se señala primero. El rojo de «hombre del año» hace que el supuesto honor destaque más. Las franjas verticales del fondo pueden recordar a unos barrotes o a cortinas, aunque el dibujo no lo concreta; el retrato tampoco aclara si la ironía apunta al personaje, a quienes lo señalan o a ambos.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta viñeta, publicada esta madrugada en El País. El pie del propio periódico solo indica: «Viñeta del 30 de diciembre de 2026»."
+      }
+    },
+    {
+      "id": "xkcd-386-duty-calls",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Duty Calls",
+      "titleEs": "El deber me llama",
+      "author": "Randall Munroe",
+      "type": "archivo",
+      "tematica": "Discusiones en internet",
+      "originalUrl": "https://xkcd.com/386/",
+      "originalDate": "20 de febrero de 2008",
+      "resumenCard": "Alguien llama a un hombre para que se vaya a la cama. Él no puede: hay alguien equivocándose en internet.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/xkcd-386.png",
+          "alt": "Dibujo de xkcd en blanco y negro. Un monigote teclea nervioso frente a un ordenador. Una voz desde fuera le pregunta si va a la cama. Él responde que no puede porque está ocupado en algo importante: alguien está equivocado en internet.",
+          "caption": "La misión nocturna de tener razón (xkcd #386, 20 de febrero de 2008)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Voz fuera de plano",
+            "original": "Are you coming to bed?",
+            "text": "«¿Vienes a la cama?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre ante el ordenador",
+            "original": "I can't. This is important.",
+            "text": "«No puedo. Esto es importante.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Voz fuera de plano",
+            "original": "What?",
+            "text": "«¿El qué?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre ante el ordenador",
+            "original": "Someone is WRONG on the internet.",
+            "text": "«Hay alguien EQUIVOCADO en internet.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "What do you want me to do?  LEAVE?  Then they'll keep being wrong!",
+          "text": "«¿Qué quieres que haga? ¿IRME? ¡Entonces seguirán estando equivocados!»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es un webcómic sobre ciencia, tecnología, matemáticas y situaciones cotidianas. «Duty Calls» es el número 386, publicado el 20 de febrero de 2008.",
+        "miVision": "Es uno de esos chistes que siguen funcionando casi veinte años después. La gracia está en la desproporción: una discusión anónima se presenta como una emergencia que obliga a renunciar al descanso y a la compañía.",
+        "loQueIntentaPlasmar": "Munroe satiriza la necesidad compulsiva de corregir a desconocidos en internet. El título, «Duty Calls», se usa normalmente para deberes serios, lo que da una solemnidad absurda a la escena.",
+        "entreLineas": "El monigote da por hecho que el otro está equivocado; ni siquiera plantea la posibilidad de que el error sea suyo. El texto alternativo confirma que se considera el único responsable de impedir ese error, una tarea imposible en una red llena de gente.",
+        "quePiensaLaGente": "Explain xkcd, la wiki dedicada a explicar este webcómic, señala que la viñeta representa una versión exagerada de quienes se enzarzan en discusiones triviales. También recuerda que Munroe retomó el tema en otras tiras, como la 955, «Neutrinos», y la 2051, «Bad Opinions»."
+      }
+    },
+    {
+      "id": "existential-comics-684-marys-room",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "Mary's Room",
+      "titleEs": "La habitación de Mary",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Filosofía de la mente",
+      "originalUrl": "https://existentialcomics.com/comic/684",
+      "originalDate": "14 de diciembre de 2026",
+      "warning": "Humor negro: incluye una escena violenta con sangre.",
+      "resumenCard": "Mary sale de la habitación sin color donde creció, mata al filósofo que la encerró y responde con desgana cuando otro filósofo solo quiere saber qué aprendió sobre el rojo.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/existential-684.png",
+          "alt": "Cómic de ocho viñetas. Mary crece encerrada en una habitación en blanco y negro estudiando el color rojo. Consigue salir y abre una puerta de cuyo interior sale luz roja. En la viñeta siguiente, el mundo está a todo color y Mary sostiene un cuchillo ensangrentado junto al cadáver de un filósofo. Un segundo filósofo le pregunta por el color rojo.",
+          "caption": "El rojo que Mary por fin pudo conocer (Existential Comics #684, 14 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Narrador",
+            "original": "Ever since she was a small child, Mary had been put in a black and white room, by a philosopher.",
+            "text": "«Desde que era muy niña, un filósofo tenía encerrada a Mary en una habitación en blanco y negro.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Narrador",
+            "original": "There she was set to study every scientific fact about the color red.",
+            "text": "«Allí la puso a estudiar todos los hechos científicos sobre el color rojo.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Libro",
+            "original": "Color Theory",
+            "text": "«Teoría del color»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Narrador",
+            "original": "She was both brilliant and diligent, and learned all that could be learned, but still she had never actually seen the color red...",
+            "text": "«Era brillante y aplicada, y aprendió todo lo que se podía aprender, pero aun así nunca había visto realmente el color rojo…»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Diagrama",
+            "original": "R B G",
+            "text": "«R V A»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Narrador",
+            "original": "Until one day, Mary found a way out of her room, to look upon the world for the first time...",
+            "text": "«Hasta que un día Mary encontró la manera de salir de su habitación para contemplar el mundo por primera vez…»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Narrador",
+            "original": "And she finally would know. Would she have anything new to learn?",
+            "text": "«Y por fin lo sabría. ¿Le quedaría algo nuevo por aprender?»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Mary",
+            "original": "It's so beautiful... red...",
+            "text": "«Es tan bonito… rojo…»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Mary",
+            "original": "I've finally done it. I've killed the evil philosopher that imprisoned me.",
+            "text": "«Por fin lo he conseguido. He matado al malvado filósofo que me tenía encerrada.»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Filósofo",
+            "original": "And what about the color red?",
+            "text": "«¿Y qué hay del color rojo?»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Mary",
+            "original": "Oh yeah. That's cool too, I guess. Pretty much how I thought it would be though.",
+            "text": "«Ah, sí. Supongo que eso también está bien. Aunque era más o menos como me lo imaginaba.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto al pasar el cursor (title)",
+          "original": "I'd say for about 95% of thought experiments, the morrally correct solution is \"kill the philosopher that put me in this experiment\".",
+          "text": "«Yo diría que en aproximadamente el 95 % de los experimentos mentales, la solución moralmente correcta es «matar al filósofo que me metió en este experimento».»"
+        },
+        "note": "Las letras R, B y G del original corresponden al rojo, el azul y el verde; en la traducción se han adaptado a rojo (R), verde (V) y azul (A). El texto original que aparece al pasar el cursor contiene una errata en «morrally»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, es un webcómic que convierte ideas y debates filosóficos en historietas humorísticas. Esta entrega, la número 684, se publicó el 14 de diciembre de 2026 y parte del experimento mental de Frank Jackson conocido como «la habitación de Mary».",
+        "miVision": "Me gusta el cambio de perspectiva: el experimento filosófico suele centrarse en si Mary aprende algo nuevo, mientras que la tira recuerda que, tomada al pie de la letra, la situación es una historia de secuestro. El paso del blanco y negro al color se aprovecha para un remate de humor negro.",
+        "loQueIntentaPlasmar": "Mohler explica el argumento del conocimiento y, al mismo tiempo, se burla de los experimentos mentales que ignoran el trato que reciben quienes participan en ellos. El filósofo que sigue vivo solo quiere conocer el resultado del experimento.",
+        "entreLineas": "La respuesta final de Mary es engañosamente despreocupada. En la viñeta anterior sí parecía emocionada por ver el rojo; después, la satisfacción de haberse vengado ocupa el primer plano. El rojo de la sangre conecta visualmente la experiencia del color con la violencia que ha sufrido y ejercido.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. El propio autor comenta bajo la tira que este experimento enfrenta a quienes creen que Mary adquiere un conocimiento nuevo con quienes no, y cuestiona algunos detalles de su planteamiento."
+      }
+    },
+    {
+      "id": "the-oatmeal-dog-mouth",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "God makes a dog",
+      "titleEs": "Dios crea un perro",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Perros y humor absurdo",
+      "originalUrl": "https://theoatmeal.com/comics/dog_mouth",
+      "originalDate": "Archivo de The Oatmeal",
+      "resumenCard": "Dios presenta orgulloso a un adorable perro de raza pequeña y después agradece a Satanás que se encargara de diseñarle la boca.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/oatmeal-dog-mouth.png",
+          "alt": "Cómic de The Oatmeal en dos viñetas. Dios presenta a un público a un perrito de aspecto adorable tumbado sobre una mesa. En la segunda viñeta aparece Satanás, rojo y con cuernos, y el perro abre una boca llena de dientes mientras Dios lo abraza. El público aplaude.",
+          "caption": "Un perrito adorable, salvo por la boca (The Oatmeal)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Dios",
+            "original": "Behold! I have created the TOY BREED! Isn't it cute?",
+            "text": "«¡Contemplad! ¡He creado la RAZA ENANA! ¿No es adorable?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Dios",
+            "original": "As for its mouth, I recruited the help of my good buddy Satan. Let's all give it up for Satan!",
+            "text": "«En cuanto a su boca, recurrí a la ayuda de mi buen amigo Satanás. ¡Un fuerte aplauso para Satanás!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Público",
+            "original": "CLAP CLAP CLAP CLAP CLAP CLAP",
+            "text": "«PLAF PLAF PLAF PLAF PLAF PLAF»"
+          }
+        ],
+        "altText": {
+          "label": "Descripción oficial",
+          "original": "God made the dog. Satan took care of the mouth.",
+          "text": "«Dios hizo al perro. Satanás se encargó de la boca.»"
+        },
+        "note": "«Toy breed» designa a las razas de perros de tamaño muy pequeño, también llamadas razas toy o enanas."
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal es el webcómic de Matthew Inman, conocido por su humor exagerado sobre animales, internet y la vida cotidiana. La página oficial de esta tira no indica su fecha de publicación.",
+        "miVision": "Es un chiste sencillo que reconocerán muchos dueños de perros pequeños. El primer dibujo muestra ternura y el segundo cambia por completo la impresión con solo abrir la boca del animal.",
+        "loQueIntentaPlasmar": "Inman convierte una observación cotidiana, los dientes torcidos y apiñados de algunos perros miniatura, en una parodia de la creación presentada como si fuera el lanzamiento de un producto.",
+        "entreLineas": "El público aplaude sin cuestionar nada, incluso después de enterarse de que Satanás participó en la creación. Dios actúa como un presentador comercial satisfecho de haber delegado una parte chapucera del diseño.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "pbf-the-biclops",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "The Biclops",
+      "titleEs": "El bíclope",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Humor absurdo y mitología",
+      "originalUrl": "https://pbfcomics.com/comics/the-biclops/",
+      "originalDate": "6 de agosto de 2026",
+      "resumenCard": "Odiseo y sus hombres se acercan a una cueva de la que sale un gigante. Salen huyendo horrorizados: el gigante tiene dos ojos, y ellos solo uno.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/pbf-biclops.png",
+          "alt": "Cómic sin palabras de The Perry Bible Fellowship en dos viñetas. En la primera, varios soldados griegos observan cómo un gigante aparta una roca para salir de una cueva. En la segunda, los soldados huyen despavoridos: todos tienen un solo ojo, mientras que el gigante, rodeado de ovejas, tiene dos.",
+          "caption": "El monstruo depende de quién lo mire (The Perry Bible Fellowship)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "The Biclops",
+            "text": "«El bíclope»"
+          }
+        ],
+        "note": "Cómic sin diálogos ni texto dentro de las viñetas. El título, «The Biclops», juega con la palabra «Cyclops» («cíclope»): el prefijo «bi-» indica que el gigante tiene dos ojos.",
+        "altText": {
+          "label": "Descripción oficial de la imagen",
+          "original": "Odysseus and his men look upon a giant emerging from a cave whose large eye peers at them. The greek soldiers run away in fear, each of them having just one eye. It turns out that the giant \"biclops\" (freakish to them) has two eyes.",
+          "text": "«Odiseo y sus hombres observan a un gigante que sale de una cueva y los mira con un gran ojo. Los soldados griegos huyen asustados; cada uno tiene un solo ojo. Resulta que el gigante «bíclope» (monstruoso para ellos) tiene dos ojos.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship es el webcómic de Nicholas Gurewitch, famoso por sus giros finales absurdos o inquietantes. «The Biclops» se publicó el 6 de agosto de 2026.",
+        "miVision": "Es una inversión muy limpia del episodio de la Odisea en el que Ulises se enfrenta al cíclope Polifemo. La historia se entiende sin una sola palabra, y el detalle de las ovejas refuerza la referencia al mito.",
+        "loQueIntentaPlasmar": "Gurewitch juega con la idea de normalidad: lo que resulta monstruoso depende de quién mira. Para unos griegos con un solo ojo, tener dos es aterrador.",
+        "entreLineas": "El gigante no parece agresivo; solo señala hacia fuera de la cueva. El pánico nace de la diferencia física. El título, «The Biclops», inventa una palabra a partir de «cíclope» y adopta así el punto de vista de los soldados.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "oglaf-easyanswers",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Easy Answers",
+      "titleEs": "Respuestas fáciles",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Mitología y humor sexual",
+      "originalUrl": "https://www.oglaf.com/easyanswers/",
+      "originalDate": "25 de octubre de 2026",
+      "warning": "Contenido para adultos: desnudos, referencias sexuales y lenguaje malsonante, propios de Oglaf.",
+      "resumenCard": "Una esfinge reta a un viajero con un acertijo sobre posturas sexuales. La pregunta termina teniendo consecuencias literales en una barca.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/oglaf-easyanswers.jpg",
+          "alt": "Cómic de Oglaf para adultos. Una esfinge de pelo morado le pregunta a un joven vestido de verde qué cosa no es una postura sexual. Él protesta, pero ella le permite inventar la postura. En la parte inferior aparecen tres hombres desnudos y enfadados en una barca. La esfinge explica que eso describe quién practica sexo con quién, y uno de los hombres aclara que iba a decirlo, pero quería acostarse con los otros.",
+          "caption": "Un acertijo que se toma demasiado en serio (Oglaf)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Esfinge",
+            "original": "Which of the following is not a sex position?",
+            "text": "«¿Cuál de las siguientes no es una postura sexual?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Joven",
+            "original": "Wait, that's your riddle?",
+            "text": "«Espera, ¿ese es tu acertijo?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Esfinge",
+            "original": "Yep. Good riddle.",
+            "text": "«Sí. Buen acertijo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Joven",
+            "original": "Rubbish riddle. Anything can be a sex position.",
+            "text": "«Vaya acertijo de mierda. Cualquier cosa puede ser una postura sexual.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Esfinge",
+            "original": "Wrong.",
+            "text": "«Incorrecto.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Joven",
+            "original": "Nah you just invent the sex position.",
+            "text": "«Qué va, uno se inventa la postura sexual y ya está.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Joven",
+            "original": "Go on- say anything.",
+            "text": "«Venga, di cualquier cosa.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Esfinge",
+            "original": "Ah- three angry men in a boat.",
+            "text": "«Ah… tres hombres enfadados en una barca.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Joven",
+            "original": "Easy! I'm off to do that position.",
+            "text": "«¡Fácil! Me voy a hacer esa postura.»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Esfinge",
+            "original": "That's not a sex position, idiot.",
+            "text": "«Eso no es una postura sexual, idiota.»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Esfinge",
+            "original": "That's just a description of who's fucking.",
+            "text": "«Eso solo es una descripción de quién está follando.»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Joven",
+            "original": "Oh yeah.",
+            "text": "«Ah, es verdad.»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Hombre de la barca",
+            "original": "Arr. I was going to say but I wanted the sex.",
+            "text": "«Arrr. Iba a decir algo, pero quería echar un polvo.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo y título de la imagen",
+          "original": "Alt: What has six legs and rocks / Title: Sphinx went on to host a trivia night at a tavern",
+          "text": "«Texto alternativo: ¿Qué tiene seis patas y lo peta? / Título al pasar el cursor: Más adelante, la esfinge se dedicó a dirigir noches de preguntas y respuestas en una taberna.»"
+        },
+        "note": "«What has six legs and rocks» parodia los acertijos clásicos de la esfinge; «rocks» puede significar «piedras» o, en lenguaje coloquial, «lo peta»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf es el webcómic para adultos de Trudy Cooper y Doug Bayne, ambientado en un mundo de fantasía y conocido por su humor sexual explícito. «Easy Answers» se publicó el 25 de octubre de 2026.",
+        "miVision": "El título es irónico: el joven está convencido de que la respuesta es fácil y se lanza a comprobarla sin pensarlo dos veces. La esfinge, que al principio parecía aceptar cualquier regla, cambia después de criterio.",
+        "loQueIntentaPlasmar": "La tira parodia el mito de la esfinge que propone acertijos y la discusión sobre qué define una categoría. La distinción final entre postura y descripción es deliberadamente absurda.",
+        "entreLineas": "El joven es quien permite a la esfinge decir cualquier cosa, y ella aprovecha la licencia. En el último plano, el participante de la barca reconoce que conocía el error, pero prefirió callar por interés propio, lo que convierte el comentario en el verdadero remate.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "mr-lovenstein-45448-freud-fraud",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "Freud Fraud.",
+      "titleEs": "Freud, el fraude.",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Psicología y juegos de palabras",
+      "originalUrl": "https://tapas.io/episode/45448",
+      "originalDate": "20 de junio de 2014",
+      "warning": "Contiene lenguaje malsonante.",
+      "resumenCard": "Sigmund Freud se presenta como uno de los padres de la psicología. Cuando le dicen que gran parte de sus teorías han sido desacreditadas, incluido el complejo de Edipo, suelta un insulto con doble sentido.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/mrlovenstein-freud.jpg",
+          "alt": "Cómic de Mr. Lovenstein en cuatro viñetas. Freud fuma en pipa y se presenta como uno de los fundadores de la psicología. Un joven le dice que la mayoría de sus teorías están desacreditadas. Freud pregunta si también lo está el complejo de Edipo y, al recibir una respuesta afirmativa, grita furioso un insulto que alude literalmente a acostarse con la propia madre.",
+          "caption": "Freud recibe una crítica y responde como Freud (Mr. Lovenstein)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Sigmund Freud",
+            "original": "Hello, I'm Sigmund Freud. Many consider me as one of the founding fathers of psychology with break-through ideas such as psychoanalysis.",
+            "text": "«Hola, soy Sigmund Freud. Muchos me consideran uno de los padres de la psicología por ideas innovadoras como el psicoanálisis.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Joven",
+            "original": "Actually Freud, most of your theories have been discredited.",
+            "text": "«En realidad, Freud, la mayoría de tus teorías están desacreditadas.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Sigmund Freud",
+            "original": "Even the Oedipus Complex?",
+            "text": "«¿Hasta el complejo de Edipo?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Joven",
+            "original": "For the most part, yes.",
+            "text": "«En su mayor parte, sí.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Sigmund Freud",
+            "original": "Those Mother Fuckers!",
+            "text": "«¡Esos cabrones que se acuestan con sus madres!»"
+          }
+        ],
+        "altText": {
+          "label": "Comentario del autor",
+          "original": "Your cocaine exploits have become legend though.",
+          "text": "«Aunque tus hazañas con la cocaína se han vuelto legendarias.»"
+        },
+        "note": "«Mother fuckers» es un insulto habitual en inglés. Aquí tiene un doble sentido literal por el complejo de Edipo, teoría de Freud sobre el deseo de los hijos hacia la madre. El título rima «Freud» con «fraud» («fraude»)."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein es el webcómic de J. L. Westover, que mezcla humor absurdo, juegos de palabras y situaciones cotidianas. «Freud Fraud.» se publicó en Tapas el 20 de junio de 2014.",
+        "miVision": "El remate es predecible en cuanto aparece el complejo de Edipo, pero funciona porque convierte un insulto corriente en la prueba que Freud estaba buscando.",
+        "loQueIntentaPlasmar": "Westover se burla tanto de las teorías freudianas como de la terquedad de quien interpreta cualquier reacción como una confirmación de sus propias ideas.",
+        "entreLineas": "El título original rima «Freud» con «fraud» («fraude»). Freud no responde con argumentos: pasa directamente a enfadarse. Su insulto, leído literalmente, parece una defensa involuntaria del complejo de Edipo.",
+        "quePiensaLaGente": "En la página de Tapas aparece un comentario destacado que habla, en general, de que cualquier impulso, por torpe que sea, sirve para avanzar. No parece comentar de forma específica el contenido de esta tira, así que no permite sacar conclusiones sobre la opinión de los lectores."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-256-tesla-marconi-edison",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Tesla, Marconi, Edison",
+      "titleEs": "Tesla, Marconi, Edison",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Historia de la ciencia",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=256",
+      "originalDate": "Archivo de Hark! A Vagrant (#256)",
+      "resumenCard": "Edison resta importancia a haberse aprovechado de Tesla, y Tesla le asegura que tiene amigos de verdad. Entonces aparece Marconi con la radio de Tesla y se marcha diciendo que lo llamen colega.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/hark-256.png",
+          "alt": "Cómic de Kate Beaton en seis viñetas. Edison le quita importancia a haber perjudicado a Tesla, que le replica enfadado y dice que él tiene amigos de verdad, como Marconi. Marconi aparece sosteniendo una radio y explica que iba a la oficina de patentes. Tesla dice que es suya. Marconi se aleja y le pide que lo llame colega, dejando a los otros dos desolados.",
+          "caption": "Con amigos así, sobran los rivales (Hark! A Vagrant #256)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Edison",
+            "original": "Oh, Tesla, \"screwed over\" is such a harsh phrase. I'm just a little friendly competition!",
+            "text": "«Oh, Tesla, «estafar» es una expresión muy dura. ¡Solo soy un poco de competencia amistosa!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Edison",
+            "original": "No hard feelings, hey?",
+            "text": "«Sin rencores, ¿eh?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Tesla",
+            "original": "People will find out about you, Edison!",
+            "text": "«¡La gente acabará descubriendo cómo eres, Edison!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Edison",
+            "original": "Aw don't be a baby",
+            "text": "«Anda, no seas crío.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Tesla",
+            "original": "You know what? It doesn't even matter... I have real friends",
+            "text": "«¿Sabes qué? Ni siquiera importa… Yo tengo amigos de verdad.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Tesla",
+            "original": "Like mister Marconi",
+            "text": "«Como el señor Marconi.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Marconi",
+            "original": "Oh. Hey guys",
+            "text": "«Oh. Hola, chicos.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Marconi",
+            "original": "I was just on my way to the patent registry, so I came by for this",
+            "text": "«Iba de camino a la oficina de patentes, así que he pasado a recoger esto.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Tesla",
+            "original": "my... my..",
+            "text": "«Mi… mi…»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Marconi",
+            "original": "Hey I gotta run",
+            "text": "«Bueno, me tengo que ir.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Tesla",
+            "original": "my radio",
+            "text": "«Mi radio.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Marconi",
+            "original": "Call me bro",
+            "text": "«Llámame colega.»"
+          }
+        ],
+        "note": "«Bro» es una forma coloquial de decir «hermano» o «colega». La atribución de las intervenciones sigue la dirección de los globos y el contraste entre los personajes."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant es el webcómic de Kate Beaton, que convierte episodios históricos y literarios en parodias con un lenguaje deliberadamente actual. Esta entrega, la número 256, reúne a Nikola Tesla, Thomas Edison y Guglielmo Marconi.",
+        "miVision": "Me gusta que la tira empiece con el enfrentamiento que el lector espera y termine ampliando el chiste. Tesla cree tener un aliado y descubre que ese aliado hace exactamente lo mismo que su enemigo.",
+        "loQueIntentaPlasmar": "Beaton explica en la página original que Edison tiene fama merecida de mala persona, pero que no fue el único en aprovecharse de Tesla: Marconi también se asocia con el desarrollo de la radio a partir de trabajos previos. Concluye que, en general, los inventores probablemente se portan mal entre sí.",
+        "entreLineas": "La frase de Edison sobre la «competencia amistosa» es un eufemismo empresarial. Marconi es aún más descarado porque añade familiaridad: llamarse «colega» le sirve para disfrazar el apropiamiento como un favor entre amigos.",
+        "quePiensaLaGente": "Kate Beaton contó bajo la propia tira que su primer cómic sobre Tesla fue el que más contribuyó a darla a conocer. También señaló que casi todo el mundo se había puesto del lado de Tesla frente a Edison, y quiso recordar que Edison no había sido el único."
+      }
+    },
+    {
+      "id": "war-and-peas-ghost-job",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "Ghost Job",
+      "titleEs": "Un trabajo de fantasmas",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Noticias y miedo cotidiano",
+      "originalUrl": "https://warandpeas.com/2026/10/11/ghost-haunts-with-news-comic/",
+      "originalDate": "11 de octubre de 2026",
+      "resumenCard": "Un fantasma veterano aconseja a su aprendiz asustar a una mujer con algo realmente terrorífico. El aprendiz enciende el telediario.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/warandpeas-ghost-job.jpg",
+          "alt": "Cómic de War and Peas en cuatro viñetas. Un fantasma con bigote, gafas y una carpeta le explica a otro fantasma con gorra que debe elegir algo muy aterrador para asustar a la mujer sentada en el sofá. El fantasma pequeño enciende la televisión con el mando y se oyen las noticias. El veterano lo felicita.",
+          "caption": "Lo más terrorífico de la noche: el telediario (War and Peas)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Fantasma veterano",
+            "original": "Okay, kid. To haunt your subject...",
+            "text": "«Bien, chaval. Para atormentar a tu víctima…»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Fantasma veterano",
+            "original": "...you're gonna wanna choose something really terrifying.",
+            "text": "«…conviene que elijas algo realmente terrorífico.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Onomatopeya",
+            "original": "ZAP",
+            "text": "«ZAP»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Televisión",
+            "original": "And now the news.",
+            "text": "«Y ahora, las noticias.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Fantasma veterano",
+            "original": "Nice work, kid.",
+            "text": "«Buen trabajo, chaval.»"
+          }
+        ],
+        "note": "«Ghost job» puede significar «trabajo de fantasma», aunque en inglés también se usa para referirse a una oferta de empleo ficticia. Aquí alude al oficio de los fantasmas."
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas es el webcómic de Elizabeth Pich y Jonathan Kunz, conocido por su humor negro y absurdo protagonizado a menudo por brujas, animales y criaturas sobrenaturales. «Ghost Job» se publicó el 11 de octubre de 2026.",
+        "miVision": "Es un chiste muy actual y fácil de entender. Los fantasmas, especialistas en dar miedo, reconocen que el informativo es más eficaz que cualquiera de sus trucos.",
+        "loQueIntentaPlasmar": "Los autores satirizan el tono alarmista y la acumulación de malas noticias, que convierten la información diaria en una fuente de angustia.",
+        "entreLineas": "El fantasma veterano lleva una carpeta como si estuviera evaluando a un empleado en prácticas. No hace falta mostrar qué noticia aparece en pantalla: basta la frase introductoria para que el lector complete la idea con su propia experiencia.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "work-chronicles-just-checking-in",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Just checking in",
+      "titleEs": "Solo paso a preguntar",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Interrupciones en el trabajo",
+      "originalUrl": "https://www.workchronicles.com/p/comic-just-checking-in-f81",
+      "originalDate": "7 de diciembre de 2026",
+      "resumenCard": "Una trabajadora recibe la misma pregunta sobre el estado de un proyecto en persona, por chat, por correo electrónico y otra vez en persona, hasta que acaba con la cabeza hundida en el escritorio.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/workchronicles-just-checking-in.png",
+          "alt": "Cómic de Work Chronicles en cuatro viñetas. Un compañero pregunta a una mujer que trabaja con el portátil cómo va el proyecto. Después ella recibe un mensaje de chat y un correo con preguntas equivalentes. Al final, el compañero vuelve a preguntarle si recibió su correo y si ha avanzado; ella tiene la cabeza apoyada en la mesa.",
+          "caption": "Demasiadas consultas para poder avanzar (Work Chronicles)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Compañero",
+            "original": "Hey, where are we on that project?",
+            "text": "«Oye, ¿cómo vamos con ese proyecto?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Notificación",
+            "original": "1 NEW CHAT MESSAGE",
+            "text": "«1 MENSAJE NUEVO EN EL CHAT»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Compañero",
+            "original": "Any new updates?",
+            "text": "«¿Alguna novedad?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Notificación",
+            "original": "1 NEW EMAIL",
+            "text": "«1 CORREO NUEVO»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Correo electrónico",
+            "original": "What's the latest status?",
+            "text": "«¿Cuál es el estado actual?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Compañero",
+            "original": "Just checking if you got my email? Also, any progress?",
+            "text": "«Solo quería comprobar si te llegó mi correo. Por cierto, ¿has avanzado algo?»"
+          },
+          {
+            "panel": "Pie",
+            "speaker": "Texto promocional",
+            "original": "Comics about work. Made with ❤ & lots of coffee. Get the comics straight to your Inbox. Join the Newsletter.",
+            "text": "«Cómics sobre el trabajo. Hechos con ❤ y mucho café. Recibe los cómics directamente en tu bandeja de entrada. Suscríbete al boletín.»"
+          }
+        ],
+        "note": "«Just checking in» es una fórmula habitual en los correos de trabajo para preguntar por el estado de algo de manera aparentemente casual."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles es un webcómic que retrata con dibujos sencillos las frustraciones y manías del trabajo de oficina. «Just checking in» se publicó en su Substack el 7 de diciembre de 2026.",
+        "miVision": "La repetición es el motor del chiste. Cada mensaje pretende ser amable e inofensivo, pero todos interrumpen a la misma persona, que pierde así el tiempo necesario para avanzar.",
+        "loQueIntentaPlasmar": "El autor muestra cómo el exceso de seguimiento perjudica precisamente aquello que intenta controlar: el progreso del trabajo.",
+        "entreLineas": "La fórmula «just checking» («solo quería comprobar») intenta restar peso a la interrupción. La trabajadora no responde en ninguna viñeta; su expresión y su postura bastan para contar lo que siente.",
+        "quePiensaLaGente": "En los comentarios de la publicación, varios lectores cuentan experiencias parecidas. Uno de ellos, que gestiona proyectos, propone preguntar cuándo sería razonable volver a pedir novedades, y otros recomiendan acordar de antemano cada cuánto se informa del estado del trabajo. También hay lectores que comparan la situación con asistentes automáticos que piden actualizaciones y con superiores que exigen informes constantes."
+      }
+    },
+    {
+      "id": "wumo-2026-12-30-countdown",
+      "number": 12,
+      "series": "Wumo",
+      "seriesSlug": "wumo",
+      "title": "Wumo 30. Dec 2026",
+      "titleEs": "La cuenta atrás que no termina",
+      "author": "Wulff & Morgenthaler",
+      "type": "sorpresa",
+      "tematica": "Fin de año",
+      "originalUrl": "http://wumo.com/wumo/2026/12/30",
+      "originalDate": "30 de diciembre de 2026",
+      "resumenCard": "En una fiesta con fuegos artificiales, un hombre sigue contando hacia abajo después de pasar por cero. Sus amigos le recuerdan que los demás pararon al llegar a cero.",
+      "surpriseNote": "Recomendación sorpresa del día: Wumo, de Wulff & Morgenthaler, convierte el absurdo cotidiano en viñetas muy breves; la de hoy llega a tiempo para la cuenta atrás de fin de año.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/wumo-2026-12-30.jpg",
+          "alt": "Viñeta única de Wumo. En una fiesta, cuatro personas aplauden o sostienen copas mientras al fondo estallan fuegos artificiales. Un hombre con gorro de fiesta continúa contando: -31, -32, -33, -34. Una mujer le dice a Jeff que ellos dejaron de contar al llegar a cero.",
+          "caption": "Una cuenta atrás sin frenos (Wumo)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Jeff",
+            "original": "-31 ... -32 ... -33 ... -34 ...",
+            "text": "«-31… -32… -33… -34…»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Mujer",
+            "original": "Jeff, we stopped counting once we got to zero...",
+            "text": "«Jeff, nosotros dejamos de contar al llegar a cero…»"
+          }
+        ],
+        "note": "La viñeta original no tiene un título propio; la web de Wumo la identifica por su fecha. El título en castellano es descriptivo."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Wumo es la tira humorística de los daneses Mikael Wulff y Anders Morgenthaler, conocidos como Wulff & Morgenthaler. Combina situaciones cotidianas con un absurdo muy seco. Esta viñeta se publicó el 30 de diciembre de 2026.",
+        "miVision": "Es una viñeta perfecta para estos días. Jeff aplica la instrucción de contar hacia atrás con una lógica impecable, y precisamente por eso resulta absurdo.",
+        "loQueIntentaPlasmar": "Los autores se burlan de la interpretación literal de las convenciones sociales. Una cuenta atrás tiene un final acordado que nadie necesita explicar, salvo a Jeff.",
+        "entreLineas": "Jeff parece estar divirtiéndose más que los demás, que lo observan con cansancio. La escena también puede leerse como una pequeña sátira de los rituales de fin de año: cuando termina la celebración, algunos siguen haciendo lo mismo sin saber por qué.",
+        "quePiensaLaGente": "La web oficial muestra una valoración media de aproximadamente 3,4 sobre 6 para esta viñeta. En la página consultada no aparecen comentarios escritos de los lectores sobre ella."
+      }
+    },
+    {
+      "id": "marketoonist-2026-12-14-santas-ai-agents",
+      "number": 13,
+      "series": "Marketoonist",
+      "seriesSlug": "marketoonist",
+      "title": "Santa’s AI Agents",
+      "titleEs": "Los agentes de IA de Papá Noel",
+      "author": "Tom Fishburne",
+      "type": "sorpresa",
+      "tematica": "Inteligencia artificial y trabajo",
+      "originalUrl": "https://marketoonist.com/2026/12/santas-ai-agents.html",
+      "originalDate": "14 de diciembre de 2026",
+      "resumenCard": "Papá Noel felicita a Rodolfo porque ahora dirige a ocho agentes de inteligencia artificial. Los ocho arneses están vacíos y Rodolfo sigue tirando solo del trineo.",
+      "surpriseNote": "Recomendación sorpresa del día: Marketoonist, de Tom Fishburne, satiriza con elegancia las modas empresariales y tecnológicas.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/marketoonist-santas-ai-agents.jpg",
+          "alt": "Viñeta de Tom Fishburne. Papá Noel conduce un trineo cargado de sacos de regalos por un paisaje nevado. Delante del trineo hay ocho collares vacíos y, al final, un único reno que tira de él. Papá Noel le dice al reno que ahora está a cargo de ocho agentes de IA.",
+          "caption": "Una plantilla automatizada y un solo reno trabajando (Marketoonist)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Papá Noel",
+            "original": "Congratulations! You're now managing eight AI agents.",
+            "text": "«¡Enhorabuena! Ahora estás a cargo de ocho agentes de IA.»"
+          }
+        ],
+        "altText": {
+          "label": "Descripción oficial de la imagen",
+          "original": "Santa tells Rudolph, harnessed alone beside eight empty collars: \"Congratulations! You're now managing eight AI agents.\"",
+          "text": "«Papá Noel le dice a Rodolfo, enganchado solo junto a ocho collares vacíos: «¡Enhorabuena! Ahora estás a cargo de ocho agentes de IA».»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Marketoonist es la viñeta de Tom Fishburne sobre marketing, empresas, tecnología y cultura laboral. «Santa’s AI Agents» se publicó el 14 de diciembre de 2026.",
+        "miVision": "Es una imagen muy clara: los arneses vacíos muestran todo lo que falta. El anuncio se presenta como un ascenso, pero el reno sigue haciendo el trabajo.",
+        "loQueIntentaPlasmar": "Fishburne explica en su publicación que las empresas suelen sobreestimar lo que pueden hacer los agentes autónomos y subestimar el trabajo necesario para gestionarlos. También señala que la presión por transformar las plantillas llega antes que las mejoras reales de rendimiento.",
+        "entreLineas": "La palabra «Congratulations» presenta la reducción de personal como una buena noticia para quien se queda. Los collares vacíos sugieren que la tecnología prometida todavía no tira de nada, mientras el peso de los sacos sigue siendo el mismo.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. El propio Fishburne cita en su artículo un dato de BCG y otros argumentos sobre la distancia entre las expectativas y los resultados de los agentes de IA."
+      }
+    },
+    {
+      "id": "monkeyuser-truthiness",
+      "number": 14,
+      "series": "Monkeyuser",
+      "seriesSlug": "monkeyuser",
+      "title": "Truthiness",
+      "titleEs": "Cuestión de verdad",
+      "author": "Monkeyuser",
+      "type": "sorpresa",
+      "tematica": "Inteligencia artificial y filosofía",
+      "originalUrl": "https://www.monkeyuser.com/2024/truthiness/",
+      "originalDate": "23 de enero de 2024",
+      "resumenCard": "Un personaje pregunta si podrían estar viviendo en una simulación. El otro responde que no y añade una marca que delata que su respuesta termina como el texto generado por una inteligencia artificial.",
+      "surpriseNote": "Recomendación sorpresa del día: Monkeyuser mezcla humor informático con preguntas filosóficas, una combinación muy cercana a xkcd.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/monkeyuser-truthiness.png",
+          "alt": "Viñeta única de Monkeyuser. Dos personajes sencillos, vestidos de azul, están sobre un camino entre arbustos. Uno pregunta si podrían vivir en una simulación. El otro, con los ojos cerrados, responde «NO» seguido de la marca «<|endoftext|>».",
+          "caption": "La negación menos convincente posible (Monkeyuser)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "TRUTHINESS",
+            "text": "«CUESTIÓN DE VERDAD»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje de la izquierda",
+            "original": "Do you think we might be living in a simulation?",
+            "text": "«¿Crees que podríamos estar viviendo en una simulación?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje de la derecha",
+            "original": "No <|endoftext|>",
+            "text": "«No <|endoftext|>»"
+          }
+        ],
+        "altText": {
+          "label": "Texto al pasar el cursor (title)",
+          "original": "Welcome to The Great Simulation, where the coffee's never hot enough and your socks always disappear in the laundry.",
+          "text": "«Bienvenido a La Gran Simulación, donde el café nunca está lo bastante caliente y tus calcetines siempre desaparecen en la lavadora.»"
+        },
+        "note": "«Truthiness» es un término inglés popularizado por Stephen Colbert para referirse a algo que parece verdadero aunque no lo sea o no esté comprobado. En programación también se usa para los valores que se interpretan como verdaderos. La marca <|endoftext|> se conserva sin traducir porque es un símbolo técnico."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Monkeyuser es un webcómic que satiriza el desarrollo de software, la tecnología y la inteligencia artificial. «Truthiness» se publicó el 23 de enero de 2024.",
+        "miVision": "El chiste funciona en dos niveles. Quien conoce los modelos de lenguaje reconoce la marca especial, y cualquiera puede percibir que esa coletilla extraña contradice la seguridad de la respuesta.",
+        "loQueIntentaPlasmar": "Los autores unen la hipótesis filosófica de la simulación con la presencia cotidiana de la inteligencia artificial generativa.",
+        "entreLineas": "La marca <|endoftext|> es un símbolo especial que algunos modelos de lenguaje utilizan para señalar el final de un texto. Al pronunciarla, el personaje que niega vivir en una simulación parece convertirse él mismo en una respuesta generada por una máquina.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "deathbulge-443-local-suggestions",
+      "number": 15,
+      "series": "Deathbulge",
+      "seriesSlug": "deathbulge",
+      "title": "Local Suggestions",
+      "titleEs": "Recomendaciones locales",
+      "author": "Dan Martin",
+      "type": "sorpresa",
+      "tematica": "Humor absurdo y viajes",
+      "originalUrl": "http://deathbulge.com/#/comics/443",
+      "originalDate": "18 de diciembre de 2025",
+      "resumenCard": "Un amigo anuncia que va a visitar la ciudad. El otro presume de veinte años acumulando conocimiento local, pero sus recomendaciones se reducen a un bar, el otro bar y una parada de autobús.",
+      "surpriseNote": "Recomendación sorpresa del día: Deathbulge, de Dan Martin, destaca por sus dibujos muy expresivos y sus remates absurdos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/deathbulge-local-suggestions.jpg",
+          "alt": "Cómic de Deathbulge en cuatro viñetas. Un viajero habla por teléfono con un amigo que escucha música muy alta y le pide consejos para visitar su ciudad. El amigo se contempla a sí mismo ante la ventana, convencido de poseer un enorme conocimiento acumulado durante veinte años. En la última viñeta, el correo solo recomienda el bar, el otro bar y la parada de autobús.",
+          "caption": "Veinte años de conocimiento local en tres líneas (Deathbulge)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Viajero",
+            "original": "Hey! I'm flying over to YOUR LOCAL AREA for a few days.",
+            "text": "«¡Hola! Voy a pasar unos días en TU ZONA.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Exclamaciones",
+            "original": "YEAHHH!!! HELL YEAH!!!!",
+            "text": "«¡¡¡SÍÍÍ!!! ¡¡¡¡ASÍ SE HACE!!!!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Viajero",
+            "original": "So I figured I'd ask you for any local tips/things to do.",
+            "text": "«Así que he pensado en pedirte algún consejo local o planes que hacer.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Amigo local",
+            "original": "Naturally. I'll e-mail you some suggestions later.",
+            "text": "«Por supuesto. Luego te envío unas sugerencias por correo.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Viajero",
+            "original": "Great! Thanks!!",
+            "text": "«¡Genial! ¡¡Gracias!!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Amigo local",
+            "original": "Heh, I've lived and breathed this city for 20 years. Slowly amassing a vast wealth of local knowledge, precisely for this very moment.",
+            "text": "«Je. Llevo 20 años viviendo y respirando esta ciudad. He ido acumulando poco a poco una enorme cantidad de conocimiento local, precisamente para este momento.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Amigo local",
+            "original": "At long last, the time has come, to put it all to the test.",
+            "text": "«Por fin ha llegado la hora de poner a prueba todo lo que sé.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Correo electrónico",
+            "original": "LOCAL TIP #1: THE PUB",
+            "text": "«CONSEJO LOCAL N.º 1: EL BAR»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Correo electrónico",
+            "original": "LOCAL TIP #2: THE OTHER PUB",
+            "text": "«CONSEJO LOCAL N.º 2: EL OTRO BAR»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Correo electrónico",
+            "original": "LOCAL TIP #3: I'VE HEARD GREAT THINGS ABOUT THE BUS STOP",
+            "text": "«CONSEJO LOCAL N.º 3: HE OÍDO COSAS ESTUPENDAS DE LA PARADA DE AUTOBÚS»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Deathbulge es un webcómic británico de Dan Martin, publicado desde 2012, conocido por su humor exagerado y absurdo. «Local Suggestions», la entrega 443, se publicó el 18 de diciembre de 2025.",
+        "miVision": "La tercera viñeta construye una solemnidad completamente desproporcionada: el personaje se mira en silueta como un héroe ante su destino. Por eso la pobreza de sus recomendaciones resulta tan graciosa.",
+        "loQueIntentaPlasmar": "Martin se burla de lo poco que conocemos a veces el lugar donde llevamos años viviendo, porque nuestra rutina se limita a unos pocos sitios.",
+        "entreLineas": "El tercer consejo es el mejor detalle: ni siquiera dice que haya visitado la parada de autobús, solo que ha oído hablar bien de ella. Los gritos de entusiasmo de la primera viñeta contrastan con lo poco que el personaje terminará ofreciendo.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "a-softer-world-700-peeve",
+      "number": 16,
+      "series": "A Softer World",
+      "seriesSlug": "a-softer-world",
+      "title": "Peeve",
+      "titleEs": "Manía",
+      "author": "Emily Horne y Joey Comeau",
+      "type": "sorpresa",
+      "tematica": "Existencialismo y lenguaje",
+      "originalUrl": "https://www.asofterworld.com/index.php?id=700",
+      "originalDate": "Archivo de A Softer World (#700)",
+      "resumenCard": "Una persona asegura que lo que más le molesta son los errores gramaticales. Enseguida aparece una pregunta mucho más profunda: ¿es esta la vida que esperaba tener?",
+      "surpriseNote": "Recomendación sorpresa del día: A Softer World, de Emily Horne y Joey Comeau, usa tres fotografías y unas pocas palabras para crear chistes melancólicos, negros o filosóficos.",
+      "images": [
+        {
+          "src": "/comics/2026-12-30/asofterworld-700-peeve.jpg",
+          "alt": "Fotocómic de A Softer World en tres paneles. Una mujer aparece con la mano en la frente; el texto dice que lo que más le molesta es la mala gramática. El panel central muestra varias sillas vacías. En el último, otra mujer sonríe ligeramente junto a la pregunta de si esta es la vida que esperaba tener.",
+          "caption": "La duda existencial también tiene sus errores (A Softer World #700)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Texto",
+            "original": "My biggest pet peeve is bad grammar.",
+            "text": "«Lo que más me irrita es la mala gramática.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Texto",
+            "original": "Is this the life I hoped I'd have?",
+            "text": "«¿Esta es la vida que esperaba tener?»"
+          }
+        ],
+        "altText": {
+          "label": "Texto al pasar el cursor (title)",
+          "original": "or just the life I thought would make my teachers happy.",
+          "text": "«O simplemente la vida con la que creía que haría felices a mis profesores.»"
+        },
+        "note": "La web no da a esta tira un título visible; «Peeve» procede del nombre del archivo de la imagen oficial."
+      },
+      "analysis": {
+        "sobreElWebcomic": "A Softer World es un fotocómic de Emily Horne y Joey Comeau, publicado habitualmente en tres viñetas fotográficas con textos breves, que combina humor negro y melancolía. Esta es la entrega número 700.",
+        "miVision": "Es un chiste muy contenido. La primera frase presenta una manía pequeña y casi arrogante; la última introduce de golpe una pregunta mucho más profunda sobre la propia vida.",
+        "loQueIntentaPlasmar": "Los autores contrastan las preocupaciones superficiales con la insatisfacción existencial. El texto que aparece al pasar el cursor completa la duda: quizá la vida que se esperaba era solo la que habría hecho felices a los profesores.",
+        "entreLineas": "La cantidad de sillas vacías en el centro puede sugerir una clase o una sensación de soledad, aunque la imagen no lo explica. Leído junto al texto alternativo, el comienzo cobra sentido retroactivo: la obsesión por la gramática encaja con la necesidad de agradar a los profesores.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    }
+  ]
+}
