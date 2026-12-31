@@ -1,0 +1,1017 @@
+{
+  "slug": "2026-12-31",
+  "date": "2026-12-31",
+  "kind": "diaria",
+  "title": "Webcomics del día — 31 de diciembre de 2026",
+  "summary": "Edición de Nochevieja, 31 de diciembre, con 16 webcomics: Dilbert destacado a ancho completo (Dogbert vende credibilidad al jefe como si fuera una droga), los 10 favoritos fijos (estrenos de El Roto, «Feliz engaño nuevo», y xkcd, «Full Control»; y de archivo Existential Comics, The Oatmeal, The Perry Bible Fellowship, Oglaf, Mr. Lovenstein, Hark! A Vagrant, War and Peas y Work Chronicles) y 5 recomendaciones sorpresa (Tom Gauld, Dresden Codak, AmazingSuperPowers, Moonbeard y Scandinavia and the World).",
+  "checkedAt": "31 de diciembre de 2026, 08:55 CET",
+  "comics": [
+    {
+      "id": "dilbert-1996-11-04-dogbert-consulting-credibility",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "Dogbert Consulting: Credibility",
+      "titleEs": "Dogbert Consulting: credibilidad",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Consultoría y ego directivo",
+      "originalUrl": "https://dilbert.com/strip/1996-11-04",
+      "originalDate": "4 de noviembre de 1996",
+      "destacado": true,
+      "resumenCard": "Dogbert, vestido de hechicero, ofrece al jefe un servicio que da credibilidad a sus opiniones egoístas e idiotas. Le basta con repetir «duplicado» para que el jefe sienta un hormigueo de placer… y la siguiente dosis se cobra aparte.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/dilbert-1996-11-04.gif",
+          "alt": "Tira de Dilbert en tres viñetas. Dogbert, con un gorro cónico de hechicero, está de pie sobre una silla frente a la mesa del jefe. En la primera viñeta anuncia que su consultora añadirá credibilidad a las opiniones egoístas e idiotas del jefe. En la segunda, el jefe, fuera de plano, empieza a decir que su presupuesto actual debería ser… y susurra «duplicado»; Dogbert lo repite con solemnidad. En la tercera, el jefe se recuesta extasiado en su sillón y pregunta qué es ese hormigueo que siente por todo el cuerpo; Dogbert responde que es credibilidad y que, si quiere otra dosis, le costará.",
+          "caption": "La credibilidad como droga de despacho (Dilbert, 4 de noviembre de 1996)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Dogbert",
+            "original": "The Dogbert Consulting Company will add credibility to your own selfish and idiotic opinions.",
+            "text": "«La consultora Dogbert añadirá credibilidad a sus propias opiniones egoístas e idiotas.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Jefe (fuera de plano)",
+            "original": "For example, your current budget should be… um…",
+            "text": "«Por ejemplo, su presupuesto actual debería ser… eh…»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Jefe (susurrando)",
+            "original": "Doubled",
+            "text": "«Duplicado»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Dogbert",
+            "original": "Doubled. It should be doubled.",
+            "text": "«Duplicado. Debería duplicarse.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Jefe",
+            "original": "Hey, what's that tingle I feel all over my body?!!",
+            "text": "«Eh, ¿qué es este hormigueo que siento por todo el cuerpo?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Dogbert",
+            "original": "Credibility. If you want another hit, it'll cost you.",
+            "text": "«Credibilidad. Si quiere otra dosis, le va a costar.»"
+          }
+        ],
+        "note": "El título en inglés es descriptivo; la tira original no lleva título. Dilbert.com ya no muestra esta página: la imagen y la descripción se han verificado con una copia archivada de la página oficial. «Hit» se traduce como «dosis», con su connotación de droga."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, de Scott Adams, es una tira satírica sobre la vida en las grandes empresas. Dogbert, el perro de Dilbert, aparece a menudo como consultor cínico que explota la vanidad y la incompetencia de los directivos. Esta tira clásica se publicó el 4 de noviembre de 1996.",
+        "miVision": "Es una de las definiciones más afiladas de la consultoría que ha hecho Adams: el consultor no aporta conocimiento, sino un sello externo para lo que el jefe ya quería oír. Me encanta el detalle de que sea el propio jefe quien sopla la respuesta («duplicado») y Dogbert solo la repite con voz de oráculo.",
+        "loQueIntentaPlasmar": "Adams se burla de la costumbre de contratar expertos externos para legitimar decisiones ya tomadas, sobre todo cuando benefician al que paga (aquí, duplicar su propio presupuesto). El gorro de mago subraya que se trata de un acto de magia, no de análisis.",
+        "entreLineas": "La última viñeta convierte la credibilidad en una droga: el «hit» y el «te va a costar» son el vocabulario de un camello. La adicción no es al consejo, sino a la validación. Y el jefe ni siquiera percibe que el mensaje original era suyo: paga por oírse a sí mismo con autoridad.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. La descripción oficial conservada en una copia archivada de Dilbert.com resume la misma escena: Dogbert, con gorro de hechicero, ofrece credibilidad para las opiniones egoístas e idiotas del jefe. Es una tira que se cita a menudo en conversaciones sobre consultoras, aunque no he podido verificar comentarios concretos sobre esta fecha."
+      }
+    },
+    {
+      "id": "el-roto-2026-12-31-engano-nuevo",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Engaño nuevo",
+      "titleEs": "Feliz engaño nuevo",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "estreno",
+      "tematica": "Fin de año",
+      "originalUrl": "https://elpais.com/opinion/2026-12-31/el-roto-engano-nuevo.html",
+      "originalDate": "31 de diciembre de 2026",
+      "resumenCard": "Una pareja brinda bajo los fuegos artificiales de Nochevieja. El rótulo no dice «Feliz Año Nuevo», sino «Feliz engaño nuevo»: las letras «AÑO NUEVO» van en rojo y el «ENG» en negro.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/el-roto-engano-nuevo.jpg",
+          "alt": "Viñeta de El Roto en tinta negra y gris con toques rojos. Un hombre con chaqueta oscura levanta una copa de vino tinto hacia unos fuegos artificiales dibujados con trazos radiales; a su lado, una mujer de pelo corto y vestido negro sostiene otra copa. Arriba se lee «FELIZ ENGAÑO NUEVO», con «FELIZ ENG» en negro y «AÑO NUEVO» en rojo.",
+          "caption": "Feliz engaño nuevo (El Roto, 31 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Rótulo",
+            "original": "FELIZ ENGAÑO NUEVO",
+            "text": "(Texto original en castellano: «FELIZ ENGAÑO NUEVO». Las letras «AÑO NUEVO» están en rojo, de modo que también se lee «FELIZ AÑO NUEVO».)"
+          }
+        ],
+        "intro": "Viñeta original en castellano. No hay diálogos: el único texto es el rótulo superior, que juega con «Feliz Año Nuevo» y «Feliz engaño nuevo»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto (Andrés Rábago) publica a diario en El País viñetas de una sola imagen, secas y sombrías, que condensan una crítica social o política en una frase. Esta es la viñeta del 31 de diciembre de 2026, la última del año.",
+        "miVision": "Es El Roto en estado puro: tres letras bastan para convertir la felicitación más gastada del calendario en una sospecha. El brindis es eufórico, pero el color rojo de «AÑO NUEVO» parece el de la celebración y el negro de «ENG» el de la letra pequeña.",
+        "loQueIntentaPlasmar": "El autor apunta al ritual de los buenos propósitos y a las promesas de cada cambio de año (políticas, económicas, personales), que se renuevan cada 31 de diciembre sabiendo que no se cumplirán. El año nuevo sería, sobre todo, un engaño nuevo.",
+        "entreLineas": "La pareja mira hacia arriba, hacia los fuegos, y no ve el rótulo: el engaño funciona precisamente porque todos queremos creer en él. También puede leerse como autoengaño: no nos engañan solo los demás, nos engañamos nosotros mismos con cada brindis.",
+        "quePiensaLaGente": "Es la viñeta del día y aún no he encontrado comentarios públicos verificables sobre ella. El juego de palabras «engaño/en-año» es el tipo de hallazgo por el que los lectores de El Roto suelen compartir sus viñetas de fin de año."
+      }
+    },
+    {
+      "id": "xkcd-3344-full-control",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Full Control",
+      "titleEs": "Control total",
+      "author": "Randall Munroe",
+      "type": "estreno",
+      "tematica": "Estadística",
+      "originalUrl": "https://xkcd.com/3344/",
+      "originalDate": "30 de diciembre de 2026",
+      "resumenCard": "Por fin los estadísticos han controlado todas las variables. El resultado: un gráfico plano en el que no queda nada que estudiar.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/xkcd-3344.png",
+          "alt": "Viñeta de xkcd en blanco y negro. Un monigote señala una gran pantalla de proyección; al otro lado, una monigote con coleta la mira. En la pantalla hay un gráfico de dispersión con todos los puntos alineados en una recta horizontal y un recuadro que dice «r=1». Debajo, el texto: «Buenas noticias: los estadísticos por fin han completado su gran proyecto de controlar todas las variables».",
+          "caption": "Cuando lo controlas todo, no queda nada que explicar (xkcd #3344, 30 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Pantalla",
+            "speaker": "Recuadro del gráfico",
+            "original": "r=1",
+            "text": "«r=1»"
+          },
+          {
+            "panel": "Pie de viñeta",
+            "speaker": "Narrador",
+            "original": "Good news: statisticians have finally completed their grand project to control for every variable.",
+            "text": "«Buenas noticias: los estadísticos por fin han completado su gran proyecto de controlar todas las variables.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
+          "text": "«Por desgracia, la correlación era exactamente cero; el mundo de la estadística está asimilando la noticia de que, al final, la hipótesis nula era correcta.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es un webcómic sobre ciencia, tecnología, matemáticas y lenguaje, dibujado con monigotes. Esta es la tira #3344, publicada el miércoles 30 de diciembre de 2026, después de la edición de ayer.",
+        "miVision": "Es un chiste de estadística muy limpio: «controlar por» una variable significa neutralizar su efecto para aislar otra. Si controlas todas, el gráfico se vuelve una línea plana: lo has explicado todo y, a la vez, ya no explica nada.",
+        "loQueIntentaPlasmar": "Munroe se ríe de la obsesión metodológica por ajustar los modelos con más y más covariables, como si el ideal fuese un control perfecto. Llevado al extremo, el método se come la pregunta.",
+        "entreLineas": "El recuadro «r=1» es parte del chiste: en una recta horizontal la correlación es indefinida o nula, no 1, y el texto alternativo lo remata diciendo que la correlación era exactamente cero y que la hipótesis nula era cierta. Es también un guiño a su antigua tira #892, donde la hipótesis nula quedaba «refutada».",
+        "quePiensaLaGente": "En Explain xkcd la explicación aún está marcada como incompleta, pero ya señala el juego con el término «control» y la contradicción con la tira #892. En su página de discusión, un lector pregunta por qué el gráfico pone r=1 si una recta horizontal tendría r=0, lo que muestra que el detalle no ha pasado desapercibido."
+      }
+    },
+    {
+      "id": "existential-comics-685-words-of-the-prophet",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "The Words of the Prophet",
+      "titleEs": "Las palabras del profeta",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Tecnología y dependencia",
+      "originalUrl": "https://existentialcomics.com/comic/685",
+      "originalDate": "14 de diciembre de 2026",
+      "resumenCard": "Alguien pinta en las paredes de la ciudad una cita de Frank Herbert contra delegar el pensamiento en las máquinas. Un paseante le pide a Google que se la explique… y aparece el propio Herbert para destrozarle el móvil con una espada.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/existential-685.png",
+          "alt": "Cómic de Existential Comics en catorce viñetas, en dos páginas unidas verticalmente. Un joven con gorro pinta un grafiti rojo en un muro; un policía le grita y lo persigue sin éxito. La cita de Frank Herbert aparece repetida en muros por toda la ciudad mientras la gente pasa mirando el móvil. Un hombre con chaqueta roja le pregunta a Google qué significa la cita y el teléfono se la explica. Entonces un anciano barbudo con espada, Frank Herbert, grita «¡Yihad Butleriana!» y parte el móvil. El hombre protesta que lo necesita para todo, y Herbert le responde que ese es el futuro contra el que advertía.",
+          "caption": "La cita que nadie entiende sin preguntarle a la máquina (Existential Comics #685)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Policía",
+            "original": "Hey, what are you doing?!",
+            "text": "«¡Eh! ¿Qué estás haciendo?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Grafiti",
+            "original": "Once, men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them. — Frank Herbert",
+            "text": "«Hubo un tiempo en que los hombres confiaron su pensamiento a las máquinas con la esperanza de que eso los liberaría. Pero eso solo permitió que otros hombres con máquinas los esclavizaran. — Frank Herbert»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Policía",
+            "original": "Damn kids.",
+            "text": "«Malditos críos.»"
+          },
+          {
+            "panel": "Viñeta 11",
+            "speaker": "Hombre de chaqueta roja",
+            "original": "Google, what does this quote mean?",
+            "text": "«Google, ¿qué significa esta cita?»"
+          },
+          {
+            "panel": "Viñeta 12",
+            "speaker": "Respuesta de Google en el móvil",
+            "original": "Herbert is warning that technology intended to liberate people from labor and responsibility can instead make them dependent on machines—and empower those who control the machines to control everyone else.",
+            "text": "«Herbert advierte de que una tecnología pensada para liberar a la gente del trabajo y de la responsabilidad puede, en cambio, hacerla dependiente de las máquinas, y dar a quienes controlan esas máquinas el poder de controlar a todos los demás.»"
+          },
+          {
+            "panel": "Viñeta 13",
+            "speaker": "Frank Herbert",
+            "original": "Butlerian Jihad!",
+            "text": "«¡Yihad Butleriana!»"
+          },
+          {
+            "panel": "Viñeta 14",
+            "speaker": "Hombre de chaqueta roja",
+            "original": "Hey! I need that for literally ever facet of my existence.",
+            "text": "«¡Eh! Lo necesito literalmente para cada faceta de mi existencia.»"
+          },
+          {
+            "panel": "Viñeta 14",
+            "speaker": "Frank Herbert",
+            "original": "This is the future I was warning against! Also, look out for giant worms, and space Hitler.",
+            "text": "«¡Este es el futuro contra el que advertía! Y, además, cuidado con los gusanos gigantes y con el Hitler espacial.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto al pasar el cursor (title)",
+          "original": "\"When an animal is trapped in a bear trap, it chews off its own leg, do you know what a human does?\" \"Sure one sec. Google what does a human do?\" \"Good god...\"",
+          "text": "«—Cuando un animal queda atrapado en un cepo, se arranca la pata a mordiscos. ¿Sabes qué hace un humano? —Claro, un segundo. Google, ¿qué hace un humano? —Dios mío…»"
+        },
+        "note": "El original dice «ever facet» (errata por «every facet»). La tira original está repartida en dos imágenes; aquí se han unido verticalmente sin modificarlas."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, es un webcómic sobre filosofía e historia de las ideas, con filósofos y escritores como personajes. «The Words of the Prophet» (#685) se publicó el 14 de diciembre de 2026.",
+        "miVision": "Me parece una de las tiras recientes más redondas de Mohler: la ironía está en que la gente necesita una máquina para entender una advertencia contra depender de las máquinas, y la explicación de Google es impecable. La aparición de Herbert con espada es puro slapstick filosófico.",
+        "loQueIntentaPlasmar": "Mohler usa la cita de «Dune» sobre la Yihad Butleriana (la rebelión que prohibió las máquinas pensantes en ese universo) para hablar de la dependencia actual de los buscadores y asistentes de IA, y de quién controla esas herramientas.",
+        "entreLineas": "El título juega con «las palabras del profeta están escritas en las paredes del metro», como en la canción «The Sound of Silence»; aquí el profeta es Herbert. El remate sobre «gusanos gigantes y Hitler espacial» desinfla la solemnidad: reduce «Dune» a sus elementos pulp y, de paso, recuerda que el propio Herbert desconfiaba de los mesías carismáticos.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. El tema conecta con el debate actual sobre la IA y la «Yihad Butleriana», muy citada en foros y artículos sobre los riesgos de delegar el juicio en las máquinas."
+      }
+    },
+    {
+      "id": "the-oatmeal-tunashamed",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "Tunashamed",
+      "titleEs": "Atúnvergonzado",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Juegos de palabras",
+      "originalUrl": "https://theoatmeal.com/comics/tunashamed",
+      "originalDate": "Archivo de The Oatmeal",
+      "resumenCard": "Una pegatina cristiana de «Unashamed» con una cruz que parece una T acaba diciendo «Tunashamed». The Oatmeal imagina la escena: unos tipos gritan «¡Qué vergüenza!» a Russ por andar otra vez con los atunes.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/oatmeal-tunashamed.png",
+          "alt": "Arriba, una foto real de la luna trasera de un coche blanco con una pegatina que dice «Unashamed» precedida de una cruz cristiana; la cruz parece una T y se lee «TUNASHAMED». Debajo, una viñeta de The Oatmeal: en una ladera junto al agua, tres hombres señalan y gritan a un hombre con gorra que se baña rodeado de grandes atunes sonrientes.",
+          "caption": "El poder del interletraje (The Oatmeal)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Foto",
+            "speaker": "Pegatina del coche",
+            "original": "✝UNASHAMED (read as TUNASHAMED)",
+            "text": "(Pegatina: «Unashamed», «sin vergüenza», con una cruz que se lee como una T: «Tunashamed», algo así como «atúnvergonzado».)"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombres en la orilla",
+            "original": "Look! Russ is hanging with those tuna again. Shame on you, Russ!",
+            "text": "«¡Mirad! Russ vuelve a andar con esos atunes. ¡Qué vergüenza, Russ!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombres en la orilla",
+            "original": "Shame! Shame!",
+            "text": "«¡Vergüenza! ¡Vergüenza!»"
+          }
+        ],
+        "note": "«Unashamed» significa «sin vergüenza» y es un lema cristiano habitual. Al leer la cruz como una T resulta «Tunashamed»: «tuna» (atún) + «shamed» (avergonzado). He traducido el título como «Atúnvergonzado» para conservar el juego."
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal es el webcómic de Matthew Inman, conocido por sus tiras largas sobre ciencia, animales y vida cotidiana, y también por chistes breves como este. «Tunashamed» pertenece a su archivo.",
+        "miVision": "Es una tontería gloriosa: parte de una foto real y construye a partir de ella todo un universo en el que «tuna-shamed» significa ser avergonzado por relacionarse con atunes. La descripción oficial lo resume como «una lección de interletraje y peces grandes».",
+        "loQueIntentaPlasmar": "Inman se ríe de cómo un pequeño fallo de diseño (la separación entre letras, el «kerning») puede convertir un mensaje solemne de fe en algo absurdo, y lo lleva hasta el final con su dibujo.",
+        "entreLineas": "Hay un guiño amable a los mensajes religiosos en los coches: el «Unashamed» pretende proclamar orgullo sin vergüenza, y el chiste lo invierte en un linchamiento ridículo. La pareja de Russ con los atunes parece feliz: los avergonzados no son ellos.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. La imagen de la pegatina circula desde hace años como ejemplo de mal interletraje."
+      }
+    },
+    {
+      "id": "pbf-deeply-held-beliefs",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Deeply-Held Beliefs",
+      "titleEs": "Creencias profundamente arraigadas",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Polarización",
+      "originalUrl": "https://pbfcomics.com/comics/deeply-held-beliefs/",
+      "originalDate": "Archivo de PBF (2020)",
+      "resumenCard": "Las cabezas de los personajes son gráficos circulares de creencias. Alguien descubre que otro tiene un pequeño sector morado y lo llama «mala persona»; cuanto más lo reprende, más crece el morado… y hasta contagia al que estaba al lado.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/pbf-deeply-held-beliefs.png",
+          "alt": "Tira de The Perry Bible Fellowship en tres escenas verticales. Arriba, una leyenda titulada «Deeply-held beliefs» con tres colores (naranja, amarillo y morado rayado) cuyos textos son garabatos ilegibles. Tres personajes tienen gráficos circulares en lugar de cabeza. En la primera escena, el del centro señala al de la derecha, que tiene un pequeño sector morado, y le dice: «¿[morado]? Eres una persona terrible…». En la segunda, sigue reprendiéndolo y el sector morado del otro ha crecido. En la tercera, la cabeza del reprendido es casi toda morada y al personaje de la izquierda le ha aparecido también un sector morado.",
+          "caption": "Cómo agrandar lo que quieres combatir (The Perry Bible Fellowship)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Leyenda",
+            "speaker": "Rótulo",
+            "original": "Deeply-held beliefs",
+            "text": "«Creencias profundamente arraigadas»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje del centro",
+            "original": "[purple]? You're a terrible person…",
+            "text": "«¿[morado]? Eres una persona terrible…»"
+          }
+        ],
+        "note": "En el original, la palabra de la pregunta es sustituida por el recuadro morado de la leyenda; la traducción lo indica como [morado]. Los textos de la leyenda son garabatos intencionadamente ilegibles."
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship, de Nicholas Gurewitch, es un webcómic de humor negro y absurdo, famoso por sus giros finales inesperados y su variedad de estilos. «Deeply-Held Beliefs» es una tira de su archivo, subida en 2020.",
+        "miVision": "Me parece de las tiras más inteligentes de PBF por lo poco que necesita: tres colores y una frase. Nunca sabemos qué significa el morado, y eso hace que el chiste valga para cualquier debate.",
+        "loQueIntentaPlasmar": "Gurewitch muestra cómo la condena moral puede producir el efecto contrario al buscado: el señalado se atrinchera y su postura minoritaria crece, mientras los que observan empiezan a simpatizar con ella.",
+        "entreLineas": "Que las etiquetas de la leyenda sean ilegibles es una decisión deliberada: lo importante no es el contenido de la creencia, sino la dinámica de polarización. También sugiere que juzgamos a alguien por una porción mínima de lo que piensa, ignorando el resto del gráfico.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. La tira circula en redes como ilustración del «efecto contraproducente» (backfire effect) en las discusiones políticas."
+      }
+    },
+    {
+      "id": "oglaf-the-society",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "The Society",
+      "titleEs": "La sociedad",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Hermandades secretas",
+      "originalUrl": "https://www.oglaf.com/society/",
+      "originalDate": "13 de diciembre de 2026",
+      "warning": "Contenido para adultos: referencias sexuales y lenguaje malsonante, propios de Oglaf.",
+      "resumenCard": "Los miembros encapuchados de una fraternidad secreta descubren que casi todos se unieron pensando que era algo sexual. Pero uno solo quiere estar de pie, así que, por respeto a él, siguen de pie… hasta la hora de irse.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/oglaf-society.jpg",
+          "alt": "Tira de Oglaf en nueve viñetas. Un grupo de personas con capas moradas y máscaras de búho está de pie en una sala con columnas. Una dice que en esta fraternidad secreta se pasan mucho tiempo de pie y pregunta si alguien más vino pensando que era algo sexual. Varias manos se levantan con entusiasmo. Una figura responde que ella no, que está ahí para estar de pie. Los demás concluyen que no sería justo empezar una orgía y siguen de pie en silencio durante tres viñetas. Al final, alguien pregunta a qué hora terminan y todos se marchan aliviados.",
+          "caption": "La fraternidad del aburrimiento compartido (Oglaf, 13 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Miembro",
+            "original": "We seem to stand around a lot in this secret fraternity.",
+            "text": "«Parece que en esta fraternidad secreta nos pasamos mucho tiempo de pie sin hacer nada.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Miembro",
+            "original": "Is anyone else here because they thought it was a sex thing? But they're embarrassed to say?",
+            "text": "«¿Alguien más está aquí porque creía que esto iba de sexo? ¿Pero le da vergüenza decirlo?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Miembros",
+            "original": "Oh my god! I am! / Me too! / And me!",
+            "text": "«¡Dios mío! ¡Yo sí! / ¡Yo también! / ¡Y yo!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Miembro solitario",
+            "original": "Well not me. I'm here to stand around.",
+            "text": "«Pues yo no. Yo estoy aquí para estar de pie.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Miembros",
+            "original": "Oh / Well I guess it wouldn't be fair on that guy if we started fucking.",
+            "text": "«Oh. / Bueno, supongo que no sería justo para ese tío que nos pusiéramos a follar.»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Miembros",
+            "original": "What time do we finish? / Oh, right now / We're late already / Yawn / Definitely home time",
+            "text": "«¿A qué hora terminamos? / Ah, ahora mismo. / Ya vamos tarde. / (Bostezo) / Sin duda, hora de irse a casa.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo y título de la imagen",
+          "original": "Alt: Sex club downgraded to an innuendo club / Title: Remember to choose an easy-to-clean sex mask",
+          "text": "«Texto alternativo: Club sexual rebajado a club de insinuaciones / Título al pasar el cursor: Acuérdate de elegir una máscara sexual fácil de limpiar»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf es el webcómic para adultos de Trudy Cooper y Doug Bayne, ambientado en un mundo de fantasía y conocido por su humor sexual explícito. «The Society» se publicó el 13 de diciembre de 2026.",
+        "miVision": "Es Oglaf en su versión más suave y más británica: la tensión sexual se resuelve por pura cortesía. Las tres viñetas de silencio son lo mejor de la tira; el ritmo hace el chiste.",
+        "loQueIntentaPlasmar": "Los autores se burlan de las sociedades secretas y sus rituales vacíos, y de cómo un grupo puede mantener una costumbre que nadie quiere solo porque nadie se atreve a romperla.",
+        "entreLineas": "Es una parábola sobre la ignorancia pluralista: todos desean lo mismo, pero cada uno cree que es el único. Y cuando por fin lo dicen, una sola objeción basta para que la mayoría renuncie. El texto alternativo lo remata: el club sexual ha sido «rebajado» a club de insinuaciones.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "mr-lovenstein-4009786-book-vs-phone-round-2",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "Book vs Phone: Round 2",
+      "titleEs": "Libro contra móvil: segundo asalto",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Atención y pantallas",
+      "originalUrl": "https://tapas.io/episode/4009786",
+      "originalDate": "13 de octubre de 2026",
+      "warning": "Contiene una referencia sexual.",
+      "resumenCard": "Un personaje duda entre un libro y un móvil. El libro presume de estar lleno de cómics, sin algoritmos, sin anuncios y sin basura generada por IA. El móvil solo tiene un argumento: tiene porno. El libro acaba hundido en un agujero.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/mrlovenstein-book-vs-phone-2.png",
+          "alt": "Tira de Mr. Lovenstein en cuatro viñetas con fondo rosa y mesa morada. Un personaje azul se pregunta «¿Libro o móvil?» frente a un libro amarillo con patas, titulado «FUN», y un móvil con cara inexpresiva. El libro enumera sus ventajas: lleno de cómics, sin algoritmos, sin anuncios, sin basura de IA. El móvil, impasible, tiene una sola línea: «Tiene porno». En la última viñeta el personaje azul sonríe mirando el móvil mientras el libro llora y se hunde en un agujero.",
+          "caption": "El argumento imbatible del móvil (Mr. Lovenstein, 13 de octubre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje azul",
+            "original": "Book or phone?",
+            "text": "«¿Libro o móvil?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Lista del libro",
+            "original": "• Full of comics • No algos • No ads • No AI slop",
+            "text": "«• Lleno de cómics • Sin algoritmos • Sin anuncios • Sin basura de IA»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Lista del móvil",
+            "original": "• Has porn",
+            "text": "«• Tiene porno»"
+          },
+          {
+            "panel": "Pie",
+            "speaker": "Pie de la tira",
+            "original": "Get the Fun book! / mrlovensteinpresents.com",
+            "text": "«¡Hazte con el libro «Fun»! / mrlovensteinpresents.com»"
+          }
+        ],
+        "note": "«AI slop» es la expresión inglesa para el contenido de baja calidad generado en masa con IA; la he traducido como «basura de IA». La entrega en Tapas incluye también una imagen promocional del Kickstarter, que no forma parte de la tira."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein es el webcómic de J. L. Westover, con personajes redondeados de colores y un humor que mezcla ternura, cinismo y temas adultos. «Book vs Phone: Round 2» se publicó el 13 de octubre de 2026, durante la campaña de su libro «Mr. Lovenstein Presents: Fun».",
+        "miVision": "Es autopromoción, y lo sabe: el autor anuncia su libro y, al mismo tiempo, reconoce con humor que ninguna virtud del papel compite con la dopamina del móvil. Esa honestidad la hace más graciosa que un anuncio normal.",
+        "loQueIntentaPlasmar": "Westover contrapone el discurso virtuoso sobre la lectura (sin algoritmos, sin anuncios, sin IA) a la realidad de la economía de la atención: el móvil gana con el más primario de los argumentos.",
+        "entreLineas": "El móvil no necesita esforzarse; su cara inexpresiva y su lista de una sola línea dicen que no tiene que convencer a nadie. El libro, en cambio, tiene que venderse, como el propio autor. La tira es una pequeña confesión sobre lo difícil que es competir por la atención en 2026.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. Es la segunda parte de «Book vs Phone», publicada una semana antes, y ambas formaron parte de la campaña de Kickstarter del libro."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-320-napoleons-height",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Napoleon's height",
+      "titleEs": "La estatura de Napoleón",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Historia y caricatura",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=320",
+      "originalDate": "Archivo de Hark! A Vagrant (#320)",
+      "resumenCard": "Napoleón explica a un soldado que su fama de bajito se debe a la diferencia entre las unidades francesas e inglesas, y a los caricaturistas. Al final, el soldado ya no quiere luchar contra Wellington: le han dicho que mide unos treinta metros.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/hark-320.png",
+          "alt": "Tira de Hark! A Vagrant en seis viñetas en blanco y negro. Un soldado británico saluda burlón a Napoleón llamándolo «mi pequeño amigo». Napoleón, indignado, le explica con los dedos en alto que la unidad francesa de altura era más larga que el pie inglés y que en realidad medía cinco pies y siete pulgadas, la media inglesa, y que los caricaturistas difundieron el mito. Un rótulo señala que la autora también lo ha dibujado cómicamente pequeño todo este tiempo, y en esa viñeta aparece diminuto junto al soldado. En la última, otros soldados le dicen que ya no quieren luchar contra Wellington porque alguien les ha dicho que mide treinta metros.",
+          "caption": "La propaganda también mide (Hark! A Vagrant #320)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Soldado",
+            "original": "Salut Bonaparte my little friend",
+            "text": "«Salut, Bonaparte, mi pequeño amigo.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Napoleón",
+            "original": "Now see here",
+            "text": "«A ver, escucha.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Napoleón",
+            "original": "Listen: the French unit of measure for height is a bit longer than the English foot",
+            "text": "«Escucha: la unidad francesa de medida de la altura es un poco más larga que el pie inglés.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Napoleón",
+            "original": "So you see, when people heard 5'2\" they did not know this was actually 5'7\" in English height — average!",
+            "text": "«Así que, cuando la gente oía «cinco pies y dos pulgadas», no sabía que en realidad eran cinco pies y siete pulgadas en medida inglesa. ¡La media!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Soldado",
+            "original": "I see",
+            "text": "«Ya veo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Napoleón",
+            "original": "Caricaturists went wild with the idea and it became popular, but not true",
+            "text": "«Los caricaturistas se volvieron locos con la idea y se hizo popular, pero no es verdad.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Soldado",
+            "original": "Mes excuses General Bonaparte but",
+            "text": "«Mes excuses, general Bonaparte, pero…»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Rótulo",
+            "original": "Someone has also drawn you comically small during this whole time",
+            "text": "«Además, alguien te ha dibujado cómicamente pequeño todo este tiempo.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Napoleón",
+            "original": "WHAT",
+            "text": "«¿QUÉ?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Soldado",
+            "original": "But say, if the English thought you were rather small because of those measurements, then-",
+            "text": "«Pero oye, si los ingleses creían que eras más bien bajito por esas medidas, entonces…»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Napoleón",
+            "original": "Nuts",
+            "text": "«Vaya, hombre.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Soldado",
+            "original": "Excusez moi Napoleon but I don't want to fight Wellington anymore someone told me he's like a hundred feet tall",
+            "text": "«Excusez-moi, Napoleón, pero ya no quiero luchar contra Wellington. Alguien me ha dicho que mide como treinta metros.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Napoleón",
+            "original": "Hmph",
+            "text": "«Hmpf.»"
+          }
+        ],
+        "note": "Las medidas originales están en pies y pulgadas: 5'2\" en pies franceses equivalen aproximadamente a 5'7\" ingleses (unos 1,68 m). «A hundred feet» (cien pies) se ha adaptado como «treinta metros». «Nuts» expresa fastidio; se ha traducido como «Vaya, hombre»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant es el webcómic de la canadiense Kate Beaton sobre historia y literatura, con un humor irreverente que humaniza a figuras históricas. Napoleón es uno de sus personajes recurrentes. Es la entrega #320 de su archivo.",
+        "miVision": "Me gusta mucho porque es divulgación con chiste: desmonta un mito real (Napoleón medía en torno a 1,68 m, una estatura media para su época) y, a la vez, Beaton se incluye entre los culpables al dibujarlo diminuto.",
+        "loQueIntentaPlasmar": "Beaton muestra el poder de las caricaturas para fijar una imagen pública, por falsa que sea. En su comentario cita a James Gillray, el caricaturista británico que más explotó la supuesta baja estatura de Napoleón.",
+        "entreLineas": "El giro final invierte la propaganda: si los números inflan o encogen a los personajes, Wellington también puede convertirse en un gigante. Es una reflexión ligera sobre cómo las percepciones (no los hechos) deciden batallas y reputaciones.",
+        "quePiensaLaGente": "En el texto que acompaña la tira, Kate Beaton comenta que Napoleón es casi una mascota no oficial de su cómic, que ella misma mide cinco pies y dos pulgadas y le diría que «aquí abajo no se está tan mal», y recomienda las caricaturas de Gillray, «terriblemente crueles e ingeniosas». No he encontrado otros comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "war-and-peas-bringing-gifts",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "Bringing Gifts",
+      "titleEs": "Llevando regalos",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Navidad",
+      "originalUrl": "https://warandpeas.com/2026/12/20/witch-santa-christmas-eve-comic/",
+      "originalDate": "20 de diciembre de 2026",
+      "resumenCard": "Una bruja en escoba se cruza con Papá Noel en Nochebuena. Él le pregunta si ella también va a llevar regalos; ella le explica que acaba de recibir una llamada urgente para echar un polvo. Ambos se despiden con el mismo lema: ¡a hacer feliz a la gente!",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/warandpeas-bringing-gifts.jpg",
+          "alt": "Tira de War and Peas en cuatro viñetas sobre un cielo nocturno. Una bruja pelirroja con sombrero puntiagudo vuela en escoba y saluda a Papá Noel, que conduce su trineo. Papá Noel le pregunta si ella también lleva regalos. La bruja responde que acaba de recibir una llamada urgente para un encuentro sexual. En la última viñeta, ambos se alejan diciendo que van a hacer feliz a la gente.",
+          "caption": "Cada uno reparte felicidad a su manera (War and Peas, 20 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Bruja",
+            "original": "Ahoy, Santa!",
+            "text": "«¡Ahoy, Papá Noel!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Papá Noel",
+            "original": "Are you bringing gifts, too?",
+            "text": "«¿Tú también vas a llevar regalos?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Bruja",
+            "original": "I just received an urgent booty call. So, yeah!",
+            "text": "«Me acaba de llegar una llamada urgente para echar un polvo. Así que… ¡sí!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Papá Noel",
+            "original": "Let's make the people happy!",
+            "text": "«¡Vamos a hacer feliz a la gente!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Bruja",
+            "original": "Let's make 'em happy!",
+            "text": "«¡A hacerlos felices!»"
+          }
+        ],
+        "note": "«Booty call» es una llamada o mensaje para quedar con alguien solo para tener sexo."
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas es el webcómic de los alemanes Elizabeth Pich y Jonathan Kunz, con humor negro, absurdo y a menudo picante; la bruja es uno de sus personajes fijos. «Bringing Gifts» se publicó el 20 de diciembre de 2026.",
+        "miVision": "Es una tira navideña muy de War and Peas: tierna en la forma y gamberra en el fondo. Me hace gracia la complicidad final, sin juicio: Papá Noel no se escandaliza, se alegra.",
+        "loQueIntentaPlasmar": "Los autores juegan con la idea de que la Navidad es dar alegría, pero amplían qué cuenta como «regalo». La bruja es un personaje libre, sin culpa, y la tira celebra esa naturalidad.",
+        "entreLineas": "Hay un paralelismo implícito entre los dos repartidores nocturnos que entran en casas ajenas para hacer felices a otros. El brindis común desactiva la jerarquía moral entre el santo y la bruja.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "work-chronicles-unread-email-plan",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Unread email plan",
+      "titleEs": "El plan para los correos sin leer",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Correo electrónico",
+      "originalUrl": "https://www.workchronicles.com/p/comic-unread-email-plan",
+      "originalDate": "8 de diciembre de 2026",
+      "resumenCard": "Un empleado confiesa que tiene la bandeja llena de correos sin leer. Su compañera le pregunta si piensa ir del más antiguo al más reciente. Tras una pausa, él revela su plan: pulsar «Marcar todo como leído».",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/workchronicles-unread-email-plan.png",
+          "alt": "Tira de Work Chronicles en cuatro viñetas. Dos compañeros están sentados frente a sus ordenadores. Él dice que tiene la bandeja de entrada llena de correos sin leer; ella le pregunta si piensa ir del más antiguo al más nuevo. Tras una viñeta de silencio, él dice que va a usar el botón «Marcar todo como leído», y ella lo mira con desaprobación.",
+          "caption": "La solución radical para la bandeja de entrada (Work Chronicles, 8 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Empleado",
+            "original": "My inbox is full of unread emails.",
+            "text": "«Tengo la bandeja de entrada llena de correos sin leer.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Compañera",
+            "original": "What's your plan? Are you going to go from oldest to newest?",
+            "text": "«¿Y qué plan tienes? ¿Vas a ir del más antiguo al más reciente?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Empleado",
+            "original": "I'm going to use the 'read all' button.",
+            "text": "«Voy a usar el botón de «Marcar todo como leído».»"
+          },
+          {
+            "panel": "Pie",
+            "speaker": "Pie de la tira",
+            "original": "Comics about work. Made with ♥ & lots of coffee. Get the comics straight to your Inbox. Join the Newsletter.",
+            "text": "«Cómics sobre el trabajo. Hechos con ♥ y mucho café. Recibe los cómics directamente en tu bandeja de entrada. Suscríbete al boletín.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles es un webcómic sobre la vida en la oficina, el trabajo remoto y la cultura empresarial, con personajes minimalistas. «Unread email plan» se publicó el 8 de diciembre de 2026.",
+        "miVision": "Muy apropiada para el 31 de diciembre: es el plan que muchos aplicaremos al volver de vacaciones. La viñeta muda en la que ambos se miran es la que vende el chiste.",
+        "loQueIntentaPlasmar": "La tira retrata la sobrecarga de correo y la solución desesperada (y secretamente liberadora) de declararlo todo leído sin leer nada.",
+        "entreLineas": "Hay una pequeña verdad incómoda: si nadie notará que no los has leído, quizá la mayoría de esos correos no eran tan importantes. Y una ironía final: el pie de la tira invita a recibir más correos, el boletín del propio autor.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "tom-gauld-military-history-dads-holiday-reading",
+      "number": 12,
+      "series": "Tom Gauld",
+      "seriesSlug": "tom-gauld",
+      "title": "Military History Dad's Holiday Reading",
+      "titleEs": "Las lecturas de vacaciones del padre aficionado a la historia militar",
+      "author": "Tom Gauld",
+      "type": "sorpresa",
+      "tematica": "Lectura y vacaciones",
+      "originalUrl": "https://www.theguardian.com/books/picture/2026/aug/09/tom-gauld-on-the-military-history-dads-holiday-reading-cartoon",
+      "originalDate": "9 de agosto de 2026",
+      "resumenCard": "Su cuerpo descansa junto a la piscina de una villa siciliana, pero la mente del «padre de historia militar» está en la estepa con un libro sobre Stalingrado. Solo un mensaje urgente lo devuelve al presente: «¿Otro Aperol, cariño?».",
+      "surpriseNote": "Recomendación sorpresa: Tom Gauld, el dibujante más literario de The Guardian y New Scientist. Si te gustan El Roto y Hark! A Vagrant, su humor seco sobre libros, ciencia y cultura encaja de lleno.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/tomgauld-military-history-dad.jpg",
+          "alt": "Viñeta de Tom Gauld en tres paneles con tonos anaranjados de atardecer. En el primero, un hombre lee tumbado en una hamaca bajo una sombrilla junto a una piscina en la que se refleja el sol. En el segundo, un primer plano de su cabeza calva con gafas de sol muestra que lee «Stalingrado», de Antony Beevor. En el tercero, una voz le pregunta si quiere otro Aperol y él responde que sí, por favor.",
+          "caption": "De la estepa a la piscina (Tom Gauld, The Guardian, 9 de agosto de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Narrador",
+            "original": "His body may be lounging contentedly by the pool of a Sicilian villa in the warmth of the afternoon sun…",
+            "text": "«Puede que su cuerpo esté tumbado plácidamente junto a la piscina de una villa siciliana, al calor del sol de la tarde…»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Narrador",
+            "original": "But, as on every holiday, the military history dad's mind is far away, on some blasted steppe, amongst brave, doomed comrades on yet another gruelling campaign.",
+            "text": "«pero, como en todas las vacaciones, la mente del padre aficionado a la historia militar está muy lejos: en alguna estepa arrasada, entre valientes camaradas condenados, en otra agotadora campaña.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Portada del libro",
+            "original": "Stalingrad — Antony Beevor",
+            "text": "«Stalingrado — Antony Beevor»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Narrador",
+            "original": "Awestruck by the dreadful power of mechanised warfare, he is lost to all but the most urgent missives.",
+            "text": "«Sobrecogido por el terrible poder de la guerra mecanizada, permanece ajeno a todo salvo a los mensajes más urgentes.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Voz de su pareja",
+            "original": "Would you like another Aperol, darling?",
+            "text": "«¿Quieres otro Aperol, cariño?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Padre",
+            "original": "Yes please!",
+            "text": "«¡Sí, por favor!»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Tom Gauld es un dibujante escocés que publica viñetas semanales sobre libros y cultura en The Guardian y sobre ciencia en New Scientist; su estilo es minimalista y su humor, seco y literario. Esta viñeta se publicó en The Guardian el 9 de agosto de 2026.",
+        "miVision": "Es una observación muy precisa de un tipo humano reconocible: el lector de historia militar que se toma las vacaciones como una campaña en el frente oriental. El contraste entre la prosa épica del narrador y el Aperol final es delicioso.",
+        "loQueIntentaPlasmar": "Gauld se ríe con cariño de las lecturas de evasión «serias» y del tono grandilocuente de la historia bélica divulgativa, en concreto del popular «Stalingrado» de Antony Beevor.",
+        "entreLineas": "Los «mensajes más urgentes» son, por supuesto, la oferta de otro cóctel: la épica tiene sus límites cuando hay comodidad a mano. También hay un apunte sobre el privilegio de leer horrores bélicos desde una hamaca.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. Varias webs de noticias culturales del Reino Unido se hicieron eco de la viñeta como la «lectura de vacaciones del padre de historia militar», y fue compartida en redes por lectores que se reconocían en ella."
+      }
+    },
+    {
+      "id": "dresden-codak-dc-minis-37-mage-day-2026",
+      "number": 13,
+      "series": "Dresden Codak",
+      "seriesSlug": "dresden-codak",
+      "title": "DC Minis #37 – M.A.G.E. Day 2026",
+      "titleEs": "DC Minis n.º 37 – Día de M.A.G.E. 2026",
+      "author": "Aaron Diaz",
+      "type": "sorpresa",
+      "tematica": "Regalos y rituales",
+      "originalUrl": "https://dresdencodak.com/2026/12/21/dc-minis-37-m-a-g-e-day-2026/",
+      "originalDate": "21 de diciembre de 2026",
+      "resumenCard": "En el Día del Intercambio Obligatorio Anual de Regalos, una persona se disfraza del Demonio de la Generosidad para aporrear a quien regale una tarjeta regalo. Alguien intenta provocarla a propósito… pero resulta que su regalo es un juego de mesa bien pensado.",
+      "surpriseNote": "Recomendación sorpresa: Dresden Codak, de Aaron Diaz, mezcla ciencia ficción, filosofía y humor con un dibujo espectacular. Ideal si te gustan Existential Comics y xkcd.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/dresdencodak-dc-minis-37.jpg",
+          "alt": "Mini cómic vertical de Dresden Codak en rojo y verde. Una gran viñeta roja muestra a una demonio alada que desciende con un regalo; el texto explica la leyenda del Demonio de la Generosidad, que juzga la consideración de cada regalo. En las siguientes viñetas, en una fiesta de oficina, una mujer con diadema de cuernos y alas, con una placa que dice «Devil Cat», sostiene una taza y un enorme mazo. Un joven con chaleco le ofrece con picardía una tarjeta regalo de «Poetry Barn». Ella levanta el mazo, pero una voz le dice que en realidad le han regalado un juego de mesa, y el joven, decepcionado, dice «Ah, vaya».",
+          "caption": "El demonio que castiga las tarjetas regalo (Dresden Codak, 21 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Narración",
+            "original": "On the winter solstice, the Demon of Generosity descends from the summit of Mount Yuletide, using her Dark Eye of Jollity to judge the thoughtfulness of each gift.",
+            "text": "«En el solsticio de invierno, el Demonio de la Generosidad desciende de la cumbre del monte Yuletide y usa su Ojo Oscuro de la Jovialidad para juzgar lo bien pensado que está cada regalo.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Mujer disfrazada de demonio",
+            "original": "And that's why on Mandatory Annual Gift Exchange day, one person dresses up as the demon to pummel anyone who gives you a gift card.",
+            "text": "«Y por eso, en el Día del Intercambio Obligatorio Anual de Regalos (M.A.G.E.), una persona se disfraza de demonio para aporrear a cualquiera que te regale una tarjeta regalo.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Compañero",
+            "original": "Pummeled, wow!",
+            "text": "«¡Aporreado, hala!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Joven del chaleco",
+            "original": "Here, Devil Cat, I got you this…",
+            "text": "«Toma, Devil Cat, te he traído esto…»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Joven del chaleco",
+            "original": "Poetry Barn gift card…",
+            "text": "«Una tarjeta regalo de Poetry Barn…»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Voz",
+            "original": "You got her a board game, Kim.",
+            "text": "«Le has regalado un juego de mesa, Kim.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Kim",
+            "original": "Ah nuts",
+            "text": "«Ah, vaya.»"
+          }
+        ],
+        "note": "La tira original es vertical y larga. La identidad de algunos hablantes se deduce del dibujo; «Kim» es el nombre que aparece en el texto. «Poetry Barn» es una tienda ficticia."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dresden Codak es el webcómic de Aaron Diaz, conocido por su dibujo detallado y sus historias de ciencia ficción, transhumanismo y filosofía (su saga principal es «Dark Science»). Los «DC Minis» son tiras breves que alternan con los capítulos largos. Esta se publicó el 21 de diciembre de 2026.",
+        "miVision": "Es una tira navideña con mitología inventada y oficina incluida: un «Krampus» para los regalos sin esfuerzo. Me gusta el giro final: el que quería provocar el castigo descubre que, sin querer, ha hecho un buen regalo.",
+        "loQueIntentaPlasmar": "Diaz satiriza los intercambios de regalos obligatorios (el amigo invisible de empresa) y la tarjeta regalo como símbolo del mínimo esfuerzo, convirtiendo la crítica en un ritual festivo.",
+        "entreLineas": "El acrónimo M.A.G.E. (Mandatory Annual Gift Exchange) delata lo forzado de la tradición. La pista está en el «¡Aporreado, hala!»: hay quien desea el castigo, y por eso el «Ah, vaya» final es de decepción. Hay que haber leído las tiras anteriores de M.A.G.E. Day para reconocer a los personajes, pero el chiste se entiende solo.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. El autor la presenta como una tradición anual («Part 1, Part 2» en años anteriores), lo que indica que los lectores habituales esperan esta tira cada diciembre."
+      }
+    },
+    {
+      "id": "amazingsuperpowers-cover-letters",
+      "number": 14,
+      "series": "AmazingSuperPowers",
+      "seriesSlug": "amazingsuperpowers",
+      "title": "Cover Letters",
+      "titleEs": "Cartas de presentación",
+      "author": "Wes & Tony",
+      "type": "sorpresa",
+      "tematica": "Búsqueda de empleo",
+      "originalUrl": "https://www.amazingsuperpowers.com/2015/07/cover-letters/",
+      "originalDate": "7 de julio de 2015",
+      "resumenCard": "Un chico, convencido de que nadie lee las cartas de presentación, escribe una absurda: «Soy un calamar gigante con cuernos al que le encantan las gorras». En la última viñeta, el calamar gigante con cuernos y gorra trabaja en una oficina.",
+      "surpriseNote": "Recomendación sorpresa: AmazingSuperPowers, un clásico del humor absurdo de los 2010 con giros finales que no ves venir. Encaja con The Perry Bible Fellowship y Mr. Lovenstein.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/asp-cover-letters.jpg",
+          "alt": "Tira de AmazingSuperPowers en tres viñetas. Un joven rubio, ceñudo ante un formulario de solicitud en el ordenador, dice que odia escribir cartas de presentación y que seguro que nadie las lee. Luego teclea con entusiasmo una carta que dice que es un calamar gigante con cuernos al que le encantan las gorras de béisbol. En la última viñeta, un calamar gigante con astas y gorra roja y blanca está sentado en una oficina ante un ordenador con una taza de café.",
+          "caption": "Nadie lee las cartas de presentación… ¿o sí? (AmazingSuperPowers, 7 de julio de 2015)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Joven",
+            "original": "I hate writing cover letters, I bet that no one even reads these.",
+            "text": "«Odio escribir cartas de presentación. Seguro que nadie las lee.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Joven (escribiendo)",
+            "original": "\"Whooey! I am a giant squid with antlers who loves baseball caps, give me a job in your office!\"",
+            "text": "«¡Yujuuu! Soy un calamar gigante con cuernos al que le encantan las gorras de béisbol, ¡dadme trabajo en vuestra oficina!»"
+          }
+        ],
+        "altText": {
+          "label": "Texto al pasar el cursor (title)",
+          "original": "''Must be comfortable being exposed to high amounts of radiation.''",
+          "text": "««Debe sentirse cómodo expuesto a altas dosis de radiación.»»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "AmazingSuperPowers es un webcómic de humor absurdo y negro creado por Wes y Tony, muy popular en la década de 2010 por sus giros finales surrealistas. «Cover Letters» se publicó el 7 de julio de 2015.",
+        "miVision": "Lo que me encanta es que el chiste no está donde lo esperas: no vemos al chico contratado, sino al calamar. La carta no describía al candidato; lo invocaba. Es un remate surrealista de manual.",
+        "loQueIntentaPlasmar": "Los autores se burlan de los procesos de selección y de la sensación de que las cartas de presentación son un trámite que nadie lee. La tira lo lleva al absurdo: alguien sí las leyó, y al pie de la letra.",
+        "entreLineas": "La lectura más negra es que las empresas contratan lo que pone en el papel, no a la persona real. El texto oculto de la imagen añade el requisito de la oferta: «debe sentirse cómodo expuesto a altas dosis de radiación», lo que explica quizá de dónde salió el calamar.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta. En su web, la tira va acompañada de un texto en el que los autores proponen sustituir las cartas de presentación por cosas como tu receta favorita."
+      }
+    },
+    {
+      "id": "moonbeard-ghost-house",
+      "number": 15,
+      "series": "Moonbeard",
+      "seriesSlug": "moonbeard",
+      "title": "Ghost House",
+      "titleEs": "La casa de los fantasmas",
+      "author": "James Squires",
+      "type": "sorpresa",
+      "tematica": "Vivienda",
+      "originalUrl": "https://squires.nz/comic/ghost-house/",
+      "originalDate": "5 de diciembre de 2026",
+      "resumenCard": "Una pareja de fantasmas visita una casa con un agente inmobiliario, también fantasma. Él les advierte de que la propiedad está «un poco encantada»: hay al menos otros once fantasmas atrapados allí para siempre. Los compradores, encantados: «¡Nos la quedamos!».",
+      "surpriseNote": "Recomendación sorpresa: Moonbeard, de James Squires, humor absurdo con un punto melancólico, en la línea de War and Peas y Mr. Lovenstein.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/moonbeard-ghost-house.jpg",
+          "alt": "Cómic de Moonbeard en cuatro viñetas en blanco y negro, dispuestas en cuadrícula de dos por dos. Dos fantasmas con sábana y cara triste visitan una casa con un tercer fantasma con corbata, el agente inmobiliario. Dicen que la casa es preciosa y que se la quedan. El agente advierte que está un poco encantada, mientras otros fantasmas asoman al fondo. Luego explica que hay al menos once fantasmas más atrapados allí para siempre, y aparecen muchos más. En la última viñeta, todos los fantasmas sonríen y los compradores repiten: «¡Nos la quedamos!».",
+          "caption": "Por fin, compañía para la eternidad (Moonbeard, 5 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Fantasma comprador",
+            "original": "This house is beautiful. We'll take it!",
+            "text": "«Esta casa es preciosa. ¡Nos la quedamos!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Agente inmobiliario",
+            "original": "Great! Now, I do have to disclose that the property is a little haunted.",
+            "text": "«¡Estupendo! Ahora bien, tengo que informarles de que la propiedad está un poco encantada.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Agente inmobiliario",
+            "original": "While you'd be the full owners, there's at least eleven other ghosts trapped here forever",
+            "text": "«Aunque ustedes serían los propietarios de pleno derecho, hay al menos otros once fantasmas atrapados aquí para siempre.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Fantasmas compradores",
+            "original": "We'll take it!",
+            "text": "«¡Nos la quedamos!»"
+          }
+        ],
+        "note": "La tira original se publica en cuatro imágenes sucesivas; aquí se han reunido en una cuadrícula de dos por dos sin modificar los dibujos. En inglés, «haunted» (encantada) permite el juego con el uso inmobiliario de «encantados»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Moonbeard es el webcómic del neozelandés James Squires, con humor absurdo y algo melancólico; lo publica en su web squires.nz. «Ghost House» se publicó el 5 de diciembre de 2026, dentro de su colección de tiras de fantasmas.",
+        "miVision": "Es una tira tierna con estructura de chiste clásico: lo que sería una pega para un vivo es la mejor noticia para un fantasma. Me encanta que todas las caras pasen de la tristeza a la sonrisa en la última viñeta.",
+        "loQueIntentaPlasmar": "Squires parodia el lenguaje de los agentes inmobiliarios (la obligación de «informar» de defectos) y, de fondo, el mercado de la vivienda, donde cualquier pega se acepta si la casa es bonita.",
+        "entreLineas": "Entre líneas hay una pequeña historia sobre la soledad: los fantasmas de cara triste no buscan una casa, buscan compañía. Once desconocidos atrapados para siempre se convierten, de golpe, en una familia.",
+        "quePiensaLaGente": "En la página de la tira hay solo un par de comentarios de lectores: uno celebra el juego de palabras «Souled!» (vendida/con alma) y otro deja corazones. No he encontrado más reacciones públicas verificables."
+      }
+    },
+    {
+      "id": "scandinavia-and-the-world-awesome-boots",
+      "number": 16,
+      "series": "Scandinavia and the World",
+      "seriesSlug": "scandinavia-and-the-world",
+      "title": "Awesome Boots",
+      "titleEs": "Unas botas geniales",
+      "author": "Humon",
+      "type": "sorpresa",
+      "tematica": "Geografía",
+      "originalUrl": "https://satwcomic.com/awesome-boots",
+      "originalDate": "22 de julio de 2026",
+      "resumenCard": "Italia presume de botas geniales y Nueva Zelanda, una oveja azul, dice que ella también. La prueba: si reflejas Italia a través del centro de la Tierra, su silueta casi coincide con la de Nueva Zelanda. ¡Gemelas!",
+      "surpriseNote": "Recomendación sorpresa: Scandinavia and the World, de Humon, personifica países para reírse de estereotipos, historia y geografía. Sátira amable con mucho dato curioso.",
+      "images": [
+        {
+          "src": "/comics/2026-12-31/satw-awesome-boots.png",
+          "alt": "Tira de Scandinavia and the World. Arriba, Italia, personificada como una mujer con vestido verde, blanco y rojo y botas negras, dice que tiene unas botas geniales; Nueva Zelanda, una oveja azul con la cruz del sur y botas negras, responde que ella también. Abajo, entre confeti, las siluetas de Italia (verde) y de Nueva Zelanda (azul) sonríen una junto a otra con formas muy parecidas y gritan «¡Gemelas!».",
+          "caption": "Las antípodas en botas (Scandinavia and the World)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Italia",
+            "original": "I have these awesome boots.",
+            "text": "«Tengo estas botas geniales.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Nueva Zelanda",
+            "original": "No way. Same here!",
+            "text": "«¡No puede ser! ¡Yo también!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Italia y Nueva Zelanda",
+            "original": "Twins!",
+            "text": "«¡Gemelas!»"
+          }
+        ],
+        "note": "La web de la tira añade, junto a mapas de comparación: «Si reflejas Italia a través del centro de la Tierra, obtienes casi exactamente Nueva Zelanda, en posición, tamaño y forma»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Scandinavia and the World (SatW), de la danesa Humon, es un webcómic que personifica países para reírse de estereotipos nacionales, geografía e historia. «Awesome Boots» presenta a la nueva «hermana Italia», diseñada por un lector.",
+        "miVision": "Es una tira pequeña y luminosa que convierte un dato geográfico real en un encuentro entre dos países. Funciona incluso sin conocer la serie, y el confeti final la hace muy de celebración de fin de año.",
+        "loQueIntentaPlasmar": "La autora se basa en una curiosidad: Italia y Nueva Zelanda son casi antípodas, y si se refleja Italia a través del centro de la Tierra su forma, tamaño y posición se parecen mucho a las de Nueva Zelanda. El texto de la web lo explica con mapas.",
+        "entreLineas": "El humor de SatW casi siempre trata de identidad nacional: aquí, dos países que no podrían estar más lejos descubren que son gemelos. Es un pequeño mensaje de hermanamiento, además de un chiste de mapas.",
+        "quePiensaLaGente": "La página oficial muestra más de un centenar de comentarios de lectores, y los créditos indican que la idea fue de un lector y que el diseño de la hermana Italia lo hizo otro, lo que refleja la participación de la comunidad en la serie."
+      }
+    }
+  ]
+}
