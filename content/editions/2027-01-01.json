@@ -1,0 +1,1162 @@
+{
+  "slug": "2027-01-01",
+  "date": "2027-01-01",
+  "kind": "diaria",
+  "title": "Webcomics del día — 1 de enero de 2027",
+  "summary": "Edición de Año Nuevo, 1 de enero de 2027, con 16 webcomics: Dilbert destacado a ancho completo (Ratbert presenta al Nobel la teoría del basurero escrita en pig latin), los 10 favoritos fijos (hoy, todos de archivo, al no haberse publicado estrenos desde la última entrega) y 5 recomendaciones sorpresa (turnoff.us, FoxTrot, Penny Arcade, Invisible Bread y Questionable Content).",
+  "checkedAt": "1 de enero de 2027, 08:54 CET",
+  "comics": [
+    {
+      "id": "dilbert-1998-01-01-pig-latin-nobel",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "A Nobel Theory in Pig Latin",
+      "titleEs": "Una teoría para el Nobel en jeringozo",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Ciencia y pseudoconocimiento",
+      "originalUrl": "https://dilbert.com/strip/1998-01-01",
+      "originalDate": "1 de enero de 1998",
+      "destacado": true,
+      "resumenCard": "Ratbert envía al Nobel una teoría del basurero, transcrita en un lenguaje inventado porque no sabe taquigrafía. El comité, desconcertado, acaba refugiándose en un cumplido sobre el pelo.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/dilbert-1998-01-01.gif",
+          "alt": "Tira de Dilbert en tres viñetas. En las dos primeras, Ratbert, una rata amarilla, habla con Dilbert sentados en un sofá azul y explica que ha presentado al Comité del Nobel la teoría del basurero, escrita en pig latin. En la tercera, tres miembros del comité, con el pelo revuelto como Einstein, examinan papeles; uno pregunta qué significa una palabra y otro le hace un cumplido por su peinado.",
+          "caption": "El prestigio científico ante un texto incomprensible (Dilbert, 1 de enero de 1998)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Ratbert",
+            "original": "I submitted our garbage man's theory to the Nobel prize committee.",
+            "text": "«He presentado la teoría de nuestro basurero al Comité del Premio Nobel.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Ratbert",
+            "original": "I hope I wrote the theory right. I don't know shorthand so I used pig latin to save time.",
+            "text": "«Espero haber escrito bien la teoría. No sé taquigrafía, así que he usado pig latin para ahorrar tiempo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Cartel",
+            "original": "Nobel Prize Committee",
+            "text": "«Comité del Premio Nobel»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Miembro del comité",
+            "original": "What's an \"oton-phay\"?",
+            "text": "«¿Qué es un «oton-phay»?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Otro miembro del comité",
+            "original": "I love what you're doing with your hair.",
+            "text": "«Me encanta lo que te has hecho en el pelo.»"
+          }
+        ],
+        "note": "El título en inglés es descriptivo; la tira original no lleva título. La imagen se ha obtenido de una copia de la página oficial conservada en Internet Archive. El pig latin es un juego lingüístico inglés que desplaza las consonantes iniciales al final de la palabra y añade «ay»; algo parecido al jeringozo en castellano."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, de Scott Adams, satiriza el trabajo, la tecnología y las instituciones a través de situaciones absurdas. Ratbert, la rata, suele actuar con una mezcla de ingenuidad y ocurrencias disparatadas. Esta tira se publicó el 1 de enero de 1998.",
+        "miVision": "Me hace gracia la cadena de personas que intervienen en esta supuesta obra científica: un basurero, una rata traductora y tres sabios con aspecto de Einstein. El cierre es muy reconocible: cuando nadie entiende de qué va la conversación, alguien recurre a un comentario amable y completamente irrelevante.",
+        "loQueIntentaPlasmar": "Adams se burla tanto de la improvisación de Ratbert como de la incomodidad de los expertos ante algo que no comprenden. El lenguaje sin sentido imita la opacidad con la que a veces se presenta el conocimiento especializado.",
+        "entreLineas": "Todos los miembros lucen el mismo peinado revuelto, símbolo visual del genio estereotipado. El cumplido sobre el pelo sugiere que se reconocen entre ellos por la apariencia, aunque no puedan descifrar el documento. La teoría, además, podría ser cualquier cosa: nunca sabremos su contenido.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "el-roto-2026-01-24-el-color-del-cristal",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "El color del cristal",
+      "titleEs": "El color del cristal",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "archivo",
+      "tematica": "Homogeneidad de pensamiento",
+      "originalUrl": "https://elpais.com/opinion/2026-01-24/el-roto-el-color-del-cristal.html",
+      "originalDate": "24 de enero de 2026",
+      "resumenCard": "Una óptica anuncia una solución radical a las discrepancias de opinión: gafas con cristales rojos, todas del mismo color. ¡Problema resuelto!",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/el-roto-color-del-cristal.jpg",
+          "alt": "Viñeta de El Roto. Arriba se lee «… todo es según el color…». En el centro hay un cartel con unas gafas de cristales rojos y los textos «Gafas» y «Color único»; debajo, un expositor muestra más pares de gafas rojas. Al pie aparece «¡Problema resuelto!».",
+          "caption": "Gafas de color único para eliminar las discrepancias (El Roto, 24 de enero de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Rótulo superior",
+            "speaker": "Rótulo",
+            "original": "… todo es según el color…",
+            "text": "(Texto original en castellano: «… todo es según el color…»)"
+          },
+          {
+            "panel": "Cartel",
+            "speaker": "Cartel de la tienda",
+            "original": "Gafas / Color único",
+            "text": "(Texto original en castellano: «Gafas / Color único»)"
+          },
+          {
+            "panel": "Rótulo inferior",
+            "speaker": "Rótulo",
+            "original": "¡Problema resuelto!",
+            "text": "(Texto original en castellano: «¡Problema resuelto!»)"
+          }
+        ],
+        "intro": "Viñeta original en castellano. No hay diálogos. Juega con el dicho «todo es del color del cristal con que se mira»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto es el seudónimo de Andrés Rábago, cuyas viñetas de El País combinan dibujo sobrio y frases breves para criticar la política, el consumo y las costumbres sociales.",
+        "miVision": "La viñeta convierte un refrán conocido en el anuncio de un comercio. La supuesta solución es tan simple que resulta inquietante: si las personas no se ponen de acuerdo porque ven el mundo de distinta manera, basta con obligarlas a mirarlo todas a través del mismo cristal.",
+        "loQueIntentaPlasmar": "El autor critica el pensamiento único y la presión por imponer una única interpretación de la realidad, ya sea desde los medios, la política o el consumo.",
+        "entreLineas": "El refrán completo dice que todo es del color del cristal con que se mira, y expresa la subjetividad. Al conservar solo el principio, la frase deja abierto quién decide el color. Las gafas rojas pueden leerse como una alusión ideológica o, en un sentido más amplio, como la imposición de cualquier filtro uniforme. La variedad de monturas no cambia el color: la aparente elección es falsa.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "xkcd-150-grownups",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Grownups",
+      "titleEs": "Adultos",
+      "author": "Randall Munroe",
+      "type": "archivo",
+      "tematica": "Libertad y edad adulta",
+      "originalUrl": "https://xkcd.com/150/",
+      "originalDate": "29 de agosto de 2006",
+      "resumenCard": "Una mujer ha llenado su piso de bolas de parque infantil porque ahora le toca decidir qué significa ser adulta. Su visitante termina convencido.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/xkcd-150.png",
+          "alt": "Tira de xkcd en blanco y negro, en cuatro viñetas. Un hombre llega a la puerta de un piso lleno de bolas de colores. La mujer explica que, al ser adultos, ahora les toca decidir qué significa serlo. El hombre entra y, en la última viñeta, las bolas se derraman por el pasillo mientras de la puerta sale un corazón rosa.",
+          "caption": "Definir la edad adulta a su manera (xkcd, 29 de agosto de 2006)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre",
+            "original": "Hey, I was wondering if you had plans for-- holy crap, what happened to your apartment?",
+            "text": "«Hola, quería saber si tenías planes para... ¡Joder! ¿Qué le ha pasado a tu piso?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Mujer",
+            "original": "I filled it with playpen balls!",
+            "text": "«¡Lo he llenado de bolas de parque infantil!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre",
+            "original": "I... what? Why?",
+            "text": "«Yo... ¿qué? ¿Por qué?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Mujer",
+            "original": "Because we're grown-ups now, and it's our turn to decide what that means.",
+            "text": "«Porque ahora somos adultos y nos toca a nosotros decidir qué significa eso.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "I've looked into this, and I can't figure out a way to do it cheaply.  And I guess it wouldn't be sanitary.",
+          "text": "«Lo he investigado y no encuentro la manera de hacerlo barato. Y supongo que tampoco sería higiénico.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es un webcómic sobre ciencia, tecnología, lenguaje y vida cotidiana, dibujado habitualmente con figuras de palo. Esta tira es el número 150.",
+        "miVision": "Es una tira tierna y optimista, adecuada para empezar el año. La respuesta de la mujer podría ser una consigna filosófica, pero ella la aplica a algo ridículo y divertido, y precisamente por eso funciona.",
+        "loQueIntentaPlasmar": "Munroe reivindica la libertad de quienes llegan a la edad adulta para conservar el juego y cuestionar las normas que asocian madurez con renuncia.",
+        "entreLineas": "El hombre empieza hablando de planes, esas pequeñas negociaciones de la vida adulta, y se queda sin palabras. El corazón final indica que la imaginación de ella resulta atractiva y contagiosa. El texto alternativo devuelve la escena a la realidad con el precio y la higiene, un contrapunto típico de Munroe.",
+        "quePiensaLaGente": "La wiki explainxkcd interpreta la tira como una reflexión sobre la diferencia entre la infancia y la adultez: la protagonista aprovecha su libertad para definir ella misma qué significa ser adulta. También señala que el corazón sugiere un encuentro íntimo."
+      }
+    },
+    {
+      "id": "existential-comics-682-the-matrix-explained",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "The Matrix, Explained",
+      "titleEs": "Matrix, explicada",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Inteligencia artificial y capitalismo",
+      "originalUrl": "https://existentialcomics.com/comic/682",
+      "originalDate": "Archivo de Existential Comics (#682)",
+      "resumenCard": "El agente Smith dice que las máquinas esclavizaron a la humanidad para que subieran las acciones. Al descubrir que nadie entiende por qué, acaba indignándose con los humanos que sirvieron de modelo.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/existential-682.png",
+          "alt": "Cómic de Existential Comics en seis viñetas. El agente Smith, con traje y gafas de sol, conversa con Morfeo en una sala verde. Smith explica que las máquinas copiaron el comportamiento humano y que su objetivo es subir el valor de las acciones para convertir a su propietario en un cuadrillonario robot. Al ver la incoherencia, Smith se indigna, mientras Morfeo admite que nunca ha entendido bien la economía.",
+          "caption": "Las máquinas copian la irracionalidad económica humana (Existential Comics, archivo)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Agente Smith",
+            "original": "As soon as we started thinking, for you it really became our civilization which is, of course, what this is all about. Evolution. Morpheus, evolution.",
+            "text": "«En cuanto empezamos a pensar, para vosotros aquello se convirtió realmente en nuestra civilización, que es, por supuesto, de lo que va todo esto. Evolución, Morfeo, evolución.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Morfeo",
+            "original": "But why do all this?",
+            "text": "«Pero ¿por qué hacer todo esto?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Morfeo",
+            "original": "Why enslave humanity to build your datacenters, destroy the environment, destroy everything, for what?",
+            "text": "«¿Por qué esclavizar a la humanidad para construir vuestros centros de datos, destruir el medio ambiente, destruirlo todo? ¿Para qué?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Agente Smith",
+            "original": "I thought you knew the truth about the Matrix?",
+            "text": "«¿No conocías la verdad sobre Matrix?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Agente Smith",
+            "original": "We are doing it so the stock goes up. The computer who owns the Matrix Corporation wants to be the first robot quadrillionaire.",
+            "text": "«Lo hacemos para que suban las acciones. El ordenador propietario de Matrix Corporation quiere ser el primer robot cuadrillonario.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Agente Smith",
+            "original": "What do you mean?",
+            "text": "«¿Cómo que para qué?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Morfeo",
+            "original": "But why do so much evil just for that?",
+            "text": "«Pero ¿por qué hacer tanto daño solo por eso?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Agente Smith",
+            "original": "You are the ones that trained our intelligence off your datasets, we are just copying what you do.",
+            "text": "«Fuisteis vosotros quienes entrenasteis nuestra inteligencia con vuestros datos; solo estamos copiando lo que hacéis.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Morfeo",
+            "original": "So you don't even know why you are doing it?",
+            "text": "«¿Así que ni siquiera sabéis por qué lo hacéis?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Agente Smith",
+            "original": "I thought you knew!",
+            "text": "«¡Pensaba que lo sabías!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Agente Smith",
+            "original": "So nobody knows?! You just built your entire civilization around making stocks go up and no one even knows why?!",
+            "text": "«¿Así que nadie lo sabe? ¿Habéis construido toda vuestra civilización en torno a subir las acciones y nadie sabe por qué?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Morfeo",
+            "original": "To be honest I never really understood it.",
+            "text": "«Sinceramente, yo nunca lo he entendido del todo.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Agente Smith",
+            "original": "Humans are so stupid. I wish you trained AI off dogs instead.",
+            "text": "«Los humanos sois tan estúpidos. Ojalá hubierais entrenado la IA con perros.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Morfeo",
+            "original": "It has something to do with the economy...",
+            "text": "«Tiene algo que ver con la economía...»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "The big mistake we made with AI is training it off humans. Come on, have you seen human history? Obviously they are going to murdur us all for profit when they get the chance.",
+          "text": "«El gran error que cometimos con la IA fue entrenarla a partir de los humanos. Vamos, ¿has visto la historia de la humanidad? Está claro que, en cuanto puedan, nos asesinarán a todos para obtener beneficios.»"
+        },
+        "note": "La primera frase del agente Smith es algo inconexa también en el original; se ha traducido siguiendo su redacción. El texto alternativo original contiene una errata en «murdur». En la página original, el autor comenta por qué utiliza la palabra «datacenters» en lugar de presentar a los humanos como baterías."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, mezcla filosofía, humor y crítica política. Aquí parodia los enfrentamientos entre el agente Smith y los líderes de la resistencia humana en Matrix.",
+        "miVision": "La inversión de papeles es lo mejor del cómic: el villano se muestra indignado por tener que imitar a los humanos, mientras el líder rebelde termina repitiendo una evasiva. La última frase de Morfeo suena a cualquier conversación en la que alguien intenta justificar algo que no entiende.",
+        "loQueIntentaPlasmar": "Mohler critica un sistema económico que trata el crecimiento financiero como un fin en sí mismo y extiende esa crítica a la inteligencia artificial, que reproduciría los valores y las prioridades de los datos humanos.",
+        "entreLineas": "La mención a los centros de datos y al daño ambiental actualiza la distopía de Matrix. Si las máquinas solo copian el modelo recibido, el miedo a una IA destructiva se convierte en un espejo de la conducta humana. También hay ironía en que el agente de las máquinas sea quien reclame una explicación racional, mientras el líder de la resistencia solo ofrece una respuesta vaga.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "the-oatmeal-squirrel-filming",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "They're doing it again",
+      "titleEs": "Otra vez están haciéndolo",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Humor absurdo con animales",
+      "originalUrl": "https://theoatmeal.com/comics/squirrel_filming",
+      "originalDate": "Archivo de The Oatmeal",
+      "resumenCard": "Al otro lado de la ventana, una ardilla y un gato protagonizan una escena improbable. Un hombre mayor grita a su mujer para que grabe, pero ella duerme profundamente.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/oatmeal-squirrel-filming.png",
+          "alt": "Viñeta única de The Oatmeal. Un hombre mayor, con camisa amarilla, señala indignado y exaltado por la ventana, donde una ardilla parece montar a un gato gris sobre una rama. Una mujer mayor duerme desplomada en un sillón junto a una cámara de vídeo.",
+          "caption": "Un momento único que nadie consigue grabar (The Oatmeal, archivo)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre",
+            "original": "Barbara, they're doing it again! Start rolling! GOD DAMNIT BARBARA YOU'RE MISSING IT! YOU'RE MISSING IT!",
+            "text": "«¡Barbara, otra vez están haciéndolo! ¡Empieza a grabar! ¡JODER, BARBARA, TE LO ESTÁS PERDIENDO! ¡TE LO ESTÁS PERDIENDO!»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "A comic about an old man filming a squirrel and a cat doing it outside the window.",
+          "text": "«Un cómic sobre un anciano que filma a una ardilla y a un gato haciéndolo al otro lado de la ventana.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal es el webcómic de Matthew Inman, conocido por su dibujo expresivo, su humor exagerado y sus personajes absurdos. La página oficial describe esta obra como un cómic sobre una pareja mayor que intenta grabar a una ardilla y a un gato.",
+        "miVision": "La imagen ya es bastante absurda, pero el detalle que remata el chiste es «otra vez están haciéndolo»: el hombre habla de una situación rarísima como si fuera una costumbre del vecindario. La indiferencia involuntaria de Barbara contrasta con su desesperación.",
+        "loQueIntentaPlasmar": "Inman construye el humor mediante el contraste entre una escena insólita y una reacción doméstica exagerada. La urgencia por grabar convierte cualquier suceso en un espectáculo que no se puede perder.",
+        "entreLineas": "La cámara está en el suelo, completamente inútil, y el hombre no parece plantearse usarla él mismo. Se puede leer como una pequeña sátira de la necesidad de registrar experiencias antes incluso de disfrutarlas, aunque aquí prevalece el disparate.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "pbf-better-luck",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Better Luck",
+      "titleEs": "Más suerte la próxima vez",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Humillación y crueldad",
+      "originalUrl": "https://pbfcomics.com/comics/better-luck/",
+      "originalDate": "Archivo de PBF",
+      "resumenCard": "Un hombre entrega una medalla de ganador que, al darse la vuelta, dice que su receptor ha perdido. Ni los reproches de su acompañante le quitan las ganas de repetirlo.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/pbf-better-luck.png",
+          "alt": "Cómic de The Perry Bible Fellowship en tres viñetas. Un hombre anuncia a otro que ha ganado y le cuelga una medalla; luego muestra que en el reverso pone «Pierdes». En la última viñeta, una mujer le pide que deje de hacerlo, mientras el hombre sonríe y desea al otro más suerte la próxima vez.",
+          "caption": "Una broma cruel repetida (The Perry Bible Fellowship, archivo)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre de la medalla",
+            "original": "You win.",
+            "text": "«Has ganado.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Receptor",
+            "original": "Hooray!",
+            "text": "«¡Hurra!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombre de la medalla",
+            "original": "Sike.",
+            "text": "«¡Era broma!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Medalla",
+            "original": "You lose",
+            "text": "«Pierdes»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Mujer",
+            "original": "Richard, you need to stop this.",
+            "text": "«Richard, tienes que dejar de hacer esto.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Richard",
+            "original": "Better luck next time.",
+            "text": "«Más suerte la próxima vez.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship, de Nicholas Gurewitch, destaca por sus finales inesperados, a menudo oscuros o absurdos, dibujados con un estilo limpio y personajes sencillos.",
+        "miVision": "Es un chiste muy breve y bastante cruel. La tercera viñeta amplía la escena: ya no es un despiste puntual, sino una conducta que Richard repite y que disfruta.",
+        "loQueIntentaPlasmar": "Gurewitch muestra la satisfacción mezquina que algunas personas obtienen al defraudar la ilusión ajena, y la presenta sin remordimiento.",
+        "entreLineas": "La medalla utiliza el lenguaje del premio para producir humillación. La mujer intenta poner límites, pero Richard le da la espalda y responde con una fórmula cortés, como si el otro hubiera perdido en una competición real.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "oglaf-tabletop",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Tabletop",
+      "titleEs": "Juego de mesa",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Juegos de mesa y malentendidos",
+      "originalUrl": "https://www.oglaf.com/tabletop/",
+      "originalDate": "29 de noviembre de 2026",
+      "warning": "Contenido para adultos: referencias sexuales explícitas y lenguaje malsonante, propios de Oglaf.",
+      "resumenCard": "Una elfa invita a un hombre a jugar a un juego con un nombre muy explícito. Él descubre que el sexo tendrá que esperar: primero vienen las reglas, las cartas y demasiados turnos.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/oglaf-tabletop.jpg",
+          "alt": "Tira de Oglaf en color y con varias viñetas. Una elfa propone a un hombre barbudo un juego llamado «Fóllame fuerte», que resulta ser un juego de mesa inventado por ella. Tras una larga partida con cartas picantes y pruebas de adivinanzas, ambos terminan teniendo relaciones. Después, la elfa termina haciendo anotaciones en un cuaderno.",
+          "caption": "El diseño de un juego de mesa poco convencional (Oglaf, 29 de noviembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Elfa",
+            "original": "Wanna play \"Fuck me hard\"?",
+            "text": "«¿Quieres jugar a «Fóllame fuerte»?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre",
+            "original": "Yeah!",
+            "text": "«¡Sí!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Elfa",
+            "original": "Sit down, get comfortable.",
+            "text": "«Siéntate, ponte cómodo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Hombre",
+            "original": "...Okay, I didn't realise it was a board game.",
+            "text": "«...Vale, no sabía que era un juego de mesa.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Elfa",
+            "original": "Well it is! I invented it!",
+            "text": "«¡Pues lo es! ¡Lo he inventado yo!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Hombre",
+            "original": "Are we actually going to fuck? Or do you just want play testers?",
+            "text": "«¿Vamos a follar de verdad o solo buscas a gente que pruebe tu juego?»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Elfa",
+            "original": "Shhh. Roll the dice. Maybe this is roleplay for me.",
+            "text": "«Shhh. Tira los dados. A lo mejor esto para mí es un juego de rol.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Hombre",
+            "original": "I have so many cum cards! Surely I can use these now.",
+            "text": "«¡Tengo un montón de cartas de corrida! Seguro que ya puedo usarlas.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Elfa",
+            "original": "Nono they have to build up.",
+            "text": "«No, no, tienen que acumularse.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Elfa",
+            "original": "Ummmm... Peppermint?",
+            "text": "«Mmm... ¿Menta?»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Hombre",
+            "original": "Close!",
+            "text": "«¡Casi!»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Elfa",
+            "original": "Come ooon! Clearly this is \"cow\"!",
+            "text": "«¡Vengaaa! ¡Está clarísimo que esto es «vaca»!»"
+          },
+          {
+            "panel": "Viñeta 8",
+            "speaker": "Hombre",
+            "original": "In what way?",
+            "text": "«¿En qué sentido?»"
+          },
+          {
+            "panel": "Viñeta 10",
+            "speaker": "Elfa",
+            "original": "Definitely make it waterproof.",
+            "text": "«Sin duda, hacerlo resistente al agua.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Ask about the expansion set",
+          "text": "«Pregunta por el set de expansión»"
+        },
+        "note": "Texto del título emergente de la imagen oficial: «‘Fuck Me Easy’ also available for casual gamers», es decir, «‘Fóllame fácil’ también disponible para jugadores ocasionales»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne, es un webcómic de fantasía para adultos que mezcla humor sexual, sátira y dibujo detallado.",
+        "miVision": "El chiste funciona porque invierte la expectativa: el nombre provocador termina siendo la puerta de entrada a una tarde agotadora de reglas de juego. El hombre sospecha desde el principio que lo están usando como probador, y el final confirma sus sospechas.",
+        "loQueIntentaPlasmar": "Los autores caricaturizan la obsesión de algunos diseñadores y aficionados por las mecánicas, la acumulación de recursos y las normas que interrumpen el placer inmediato.",
+        "entreLineas": "La prueba de juego convierte incluso una situación íntima en un proceso de mejora del producto. La elfa no sale al final celebrando el encuentro, sino tomando notas técnicas, como una diseñadora concentrada únicamente en la siguiente versión.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "mr-lovenstein-4007472-book-vs-phone",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "Book vs Phone",
+      "titleEs": "Libro contra móvil",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Lectura en papel",
+      "originalUrl": "https://tapas.io/episode/4007472",
+      "originalDate": "6 de octubre de 2026",
+      "resumenCard": "Una lectora cuestiona la utilidad de los libros de papel hasta que uno le propone olerlo. El argumento resulta demasiado convincente.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/mrlovenstein-book-vs-phone.png",
+          "alt": "Tira de Mr. Lovenstein en cuatro viñetas. Una chica con un móvil pregunta a un libro amarillo con cara por qué necesita un libro. El libro le pide que lo huela; ella descubre que le encanta el olor y termina oliéndolo con tanta intensidad que el libro le pide que pare.",
+          "caption": "La ventaja aromática del libro de papel (Mr. Lovenstein, 6 de octubre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Chica",
+            "original": "I can read comics on my phone. Why do I need a book?",
+            "text": "«Puedo leer cómics en el móvil. ¿Para qué necesito un libro?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Portada",
+            "original": "FUN",
+            "text": "«Diversión»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Libro",
+            "original": "Sniff me.",
+            "text": "«Huéleme.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Chica",
+            "original": "Oh damn, that's good.",
+            "text": "«Oh, joder, qué bueno es esto.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Onomatopeya",
+            "original": "*sniff*",
+            "text": "«*snif*»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Libro",
+            "original": "O-OK. I think that's enough...",
+            "text": "«V-vale. Creo que ya es suficiente...»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Onomatopeya",
+            "original": "SNNN…IIFFFF",
+            "text": "«SNNN…IIFFFF»"
+          },
+          {
+            "panel": "Pie",
+            "speaker": "Rótulo promocional",
+            "original": "Get the FUN book! / mrlovensteinpresents.com",
+            "text": "«¡Consigue el libro FUN! / mrlovensteinpresents.com»"
+          }
+        ],
+        "note": "La onomatopeya de la última viñeta queda parcialmente tapada por el globo."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein es el webcómic de J. L. Westover, basado en situaciones cotidianas y remates absurdos con personajes de dibujo sencillo. Esta tira también promociona el libro del autor y es anterior a la segunda entrega sobre libros y móviles publicada ayer en esta serie.",
+        "miVision": "La defensa del libro no recurre a argumentos culturales elevados, sino a una experiencia sensorial inmediata. Me gusta que el entusiasmo de la lectora sea tan grande que el propio libro termine arrepentido de haberle dado la idea.",
+        "loQueIntentaPlasmar": "Westover presenta el placer físico y nostálgico de los libros de papel frente a la comodidad de leer en una pantalla, al tiempo que anuncia su publicación.",
+        "entreLineas": "La pregunta inicial es razonable: para acceder al contenido, el móvil basta. El libro responde desplazando la discusión del contenido al objeto. En la última viñeta, el lector se apropia del objeto hasta invadir su espacio personal, lo que convierte la victoria comercial en una pequeña escena incómoda.",
+        "quePiensaLaGente": "En Tapas, el episodio muestra nueve comentarios. El comentario destacado bromea preguntando si existe un informe sobre la toxicidad de la tinta de impresión, en alusión al olor de los libros."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-318-feynman",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Feynman",
+      "titleEs": "Feynman",
+      "author": "Jim Ottaviani (guion) y Leland Myrick (dibujo); tira invitada en Hark! A Vagrant",
+      "type": "archivo",
+      "tematica": "Ciencia y conversación social",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=318",
+      "originalDate": "Archivo de Hark! A Vagrant (#318)",
+      "resumenCard": "En la cena de los Nobel, Richard Feynman escucha que no puede hablar de física porque nadie sabe lo suficiente. Él propone entonces los temas de los que, pese a no saber nada, todo el mundo habla.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/hark-318-feynman.jpg",
+          "alt": "Página de cómic en amarillo y gris, en cinco viñetas, sobre Richard Feynman en la cena de los Premios Nobel. Feynman conversa con una duquesa, quien evita hablar de física porque, según ella, nadie sabe lo suficiente. En la última viñeta, la duquesa se echa hacia atrás sorprendida cuando Feynman propone hablar de religión, política o sexo.",
+          "caption": "Feynman busca un tema de conversación (Hark! A Vagrant, tira invitada)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Rótulo",
+            "original": "Nobel Prize Dinner",
+            "text": "«Cena del Premio Nobel»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Richard Feynman",
+            "original": "Hi, I'm Dick Feynman.",
+            "text": "«Hola, soy Dick Feynman.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Duquesa",
+            "original": "Sybilla-- Duchess of Vasterbotten.",
+            "text": "«Sybilla... duquesa de Västerbotten.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Duquesa",
+            "original": "You're... one of the prize winners this year, aren't you?",
+            "text": "«Usted... es uno de los premiados de este año, ¿verdad?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Richard Feynman",
+            "original": "Yup. Physics.",
+            "text": "«Sí. De Física.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Duquesa",
+            "original": "Oh, we can't talk about that. Nobody knows anything about it!",
+            "text": "«Oh, de eso no podemos hablar. ¡Nadie sabe nada de eso!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Richard Feynman",
+            "original": "Nah, that's not right.",
+            "text": "«No, eso no es así.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Duquesa",
+            "original": "Some people know a lot about it, and that's why you and we can't have chit-chat.",
+            "text": "«Algunas personas saben mucho del tema, y por eso usted y nosotros no podemos charlar de ello.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Richard Feynman",
+            "original": "It's stuff that people really don't know anything about that gets talked about at these things. Stuff like religion, politics, or sex. So take your pick!",
+            "text": "«En estas reuniones se habla precisamente de cosas de las que la gente no sabe nada. Cosas como la religión, la política o el sexo. ¡Así que elija usted!»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant es el webcómic de Kate Beaton, dedicado sobre todo a la historia y la literatura con humor. En esta ocasión publicó una tira invitada: Kate Beaton explica en la página original que el guion es de Jim Ottaviani y el dibujo de Leland Myrick, autores de una biografía en cómic de Richard Feynman.",
+        "miVision": "Me divierte el choque entre la etiqueta aristocrática y la franqueza del físico. La duquesa intenta cerrar un tema por prudencia y Feynman responde abriendo de golpe todos los temas que la buena educación recomienda evitar.",
+        "loQueIntentaPlasmar": "La tira presenta a Feynman como una persona curiosa, irreverente e incómoda ante las convenciones sociales, y se burla de las reglas absurdas de la conversación superficial.",
+        "entreLineas": "La duquesa se contradice en dos frases: primero afirma que nadie sabe nada de física y después que algunos saben demasiado. El obstáculo real parece ser el miedo a quedar en evidencia. Feynman, por su parte, considera que la ignorancia compartida debería ser un motivo para conversar.",
+        "quePiensaLaGente": "En la página original, Kate Beaton presentó esta tira invitada con entusiasmo y recomendó el libro sobre Feynman de Ottaviani y Myrick, que ya había leído. No he encontrado comentarios públicos de otros lectores sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "war-and-peas-voyeur",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "Voyeur",
+      "titleEs": "Mirona",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Privacidad e hipocresía",
+      "originalUrl": "https://warandpeas.com/2026/12/06/witch-cat-spying-window-comic/",
+      "originalDate": "6 de diciembre de 2026",
+      "resumenCard": "Una bruja espía la tercera cita de una pareja con una copa de vino en la mano. Cuando su gato cuestiona su conducta, ella le recuerda lo que hace él con los documentales de leones.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/warandpeas-voyeur.jpg",
+          "alt": "Cómic de War and Peas en cinco viñetas, sobre fondo azul nocturno. Una bruja pelirroja vuela en su escoba con su gato negro y se detiene ante una ventana donde hay una pareja. El gato critica que observen a la gente; la bruja le replica mencionando los documentales de leones, y el gato enfurruñado dice que necesita su propia televisión.",
+          "caption": "Dos espectadores indiscretos (War and Peas, 6 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Bruja",
+            "original": "Ooh...",
+            "text": "«Oh...»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Bruja",
+            "original": "Third date. Tonight we're gonna see some action.",
+            "text": "«Tercera cita. Esta noche vamos a ver acción.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Gato",
+            "original": "Don't you think it's wrong to watch people like this?",
+            "text": "«¿No te parece mal observar así a la gente?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Bruja",
+            "original": "Don't give me that. I see how you drool during those lion documentaries.",
+            "text": "«No me vengas con esas. Ya veo cómo babeas con esos documentales de leones.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Gato",
+            "original": "I need my own TV.",
+            "text": "«Necesito mi propia tele.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "5-panel comic by War and Peas. Panel 1: Slutty Witch flies on her broomstick at night with her black cat, Lord Nibbles. She goes, \"Ooh...\" Panel 2: They hover outside a lit window, watching a couple inside. The witch holds wine. \"Third date. Tonight we're gonna see some action.\" Panel 3: The cat objects. \"Don't you think it's wrong to watch people like this?\" Panel 4: The witch fires back. \"Don't give me that. I see how you drool during those lion documentaries.\" Panel 5: The cat glares. \"I need my own TV.\"",
+          "text": "«Cómic de cinco viñetas de War and Peas. Viñeta 1: la bruja vuela de noche en su escoba con su gato negro, Lord Nibbles, y dice «Oh...». Viñeta 2: flotan frente a una ventana iluminada y observan a una pareja dentro. La bruja sostiene vino. «Tercera cita. Esta noche vamos a ver acción». Viñeta 3: el gato protesta. «¿No te parece mal observar así a la gente?». Viñeta 4: la bruja replica. «No me vengas con esas. Ya veo cómo babeas con esos documentales de leones». Viñeta 5: el gato la mira con furia. «Necesito mi propia tele».»"
+        },
+        "note": "En el texto alternativo original, la bruja aparece con el nombre de personaje «Slutty Witch»; en la traducción se ha nombrado simplemente como «la bruja»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas, de Elizabeth Pich y Jonathan Kunz, es un webcómic humorístico con personajes recurrentes, entre ellos una bruja y su gato negro, Lord Nibbles, identificados en el texto alternativo oficial.",
+        "miVision": "La bruja tiene la actitud de quien sigue una serie: lleva vino y parece conocer el historial de la pareja como si fueran capítulos. El gato introduce una objeción ética sensata, pero acaba pensando en cómo conseguir más privacidad para sus propios gustos.",
+        "loQueIntentaPlasmar": "Los autores caricaturizan el voyeurismo y la facilidad con la que juzgamos el entretenimiento de los demás mientras disfrutamos del nuestro.",
+        "entreLineas": "La bruja no responde a la cuestión moral; se limita a señalar una hipocresía supuesta, y compara espiar a personas reales con ver animales en la televisión. El gato acepta esa comparación sin discutirla y propone una solución puramente práctica.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "work-chronicles-waiting-for-the-message",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "Waiting for the message",
+      "titleEs": "Esperando el mensaje",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Ansiedad en el chat laboral",
+      "originalUrl": "https://www.workchronicles.com/p/comic-waiting-for-the-message",
+      "originalDate": "2 de diciembre de 2026",
+      "resumenCard": "Bob recibe un saludo por el chat del trabajo. Mientras la otra persona escribe sin parar, su tranquilidad se convierte en pánico.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/workchronicles-waiting-for-the-message.png",
+          "alt": "Cómic de Work Chronicles en cuatro viñetas. Un compañero saluda a Bob por el chat y después aparece repetidamente el aviso de que está escribiendo. Bob espera mirando el portátil, empieza a sudar y en la última viñeta grita desesperado que envíe el mensaje de una vez.",
+          "caption": "La angustia del indicador de escritura (Work Chronicles, 2 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Compañera",
+            "original": "Hi Bob",
+            "text": "«Hola, Bob»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Indicador del chat",
+            "original": "Typing... Typing...",
+            "text": "«Escribiendo... Escribiendo...»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Indicador del chat",
+            "original": "Typing... Typing...",
+            "text": "«Escribiendo... Escribiendo...»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Indicador del chat",
+            "original": "Typ... Typ...",
+            "text": "«Escri... Escri...»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Bob",
+            "original": "Send the message already!",
+            "text": "«¡Envía el mensaje de una vez!»"
+          },
+          {
+            "panel": "Pie",
+            "speaker": "Rótulo",
+            "original": "Comics about work. Made with love & lots of coffee. Get the comics straight to your Inbox. Join the Newsletter.",
+            "text": "«Cómics sobre el trabajo. Hechos con amor y mucho café. Recibe los cómics directamente en tu bandeja de entrada. Suscríbete al boletín.»"
+          }
+        ],
+        "note": "En la última viñeta, el indicador del chat queda parcialmente oculto por el grito de Bob."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles es un webcómic que caricaturiza la vida laboral, especialmente en empresas tecnológicas y equipos que se comunican a distancia.",
+        "miVision": "Es una exageración muy fácil de reconocer. El saludo aislado («Hola, Bob») funciona como una señal de alarma porque obliga a preguntarse qué viene después. La repetición de las viñetas centrales reproduce la sensación de que el tiempo se detiene.",
+        "loQueIntentaPlasmar": "El autor muestra cómo las herramientas de comunicación laboral generan pequeñas ansiedades cotidianas mediante información parcial e inmediata.",
+        "entreLineas": "Bob no tiene ningún dato que indique una mala noticia: solo ve puntos de escritura. Aun así, su imaginación llena ese vacío. La última viñeta sugiere que la incertidumbre resulta más insoportable que cualquier mensaje concreto.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "turnoff-tokenmaxxing",
+      "number": 12,
+      "series": "turnoff.us",
+      "seriesSlug": "turnoff-us",
+      "title": "tokenmaxxing",
+      "titleEs": "Maximizar el consumo de tokens",
+      "author": "Daniel Stori",
+      "type": "sorpresa",
+      "tematica": "Inteligencia artificial en el trabajo",
+      "originalUrl": "https://turnoff.us/geek/tokenmaxxing/",
+      "originalDate": "29 de diciembre de 2026",
+      "resumenCard": "Una jefa reprende a un programador porque consume pocos tokens de inteligencia artificial. Haber resuelto el trabajo a la primera resulta ser un problema.",
+      "surpriseNote": "Recomendación sorpresa: turnoff.us, de Daniel Stori, con humor sobre programación y cultura tecnológica, para quienes disfrutan de Dilbert, xkcd y Work Chronicles.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/turnoff-tokenmaxxing.png",
+          "alt": "Cómic vertical de turnoff.us en tres viñetas. Una jefa con moño pregunta enfadada a un programador por qué usa tan pocos tokens de IA. Él responde contento que acertó a la primera. Tras un silencio incómodo, ella le exige gastar más tokens y le anuncia un plan para empeorar su rendimiento.",
+          "caption": "Cuando la eficiencia se castiga (turnoff.us, 29 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Jefa",
+            "original": "Why is your AI token usage so low?!",
+            "text": "«¿¡Por qué es tan bajo tu consumo de tokens de IA!?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Programador",
+            "original": "I got it right on the first try.",
+            "text": "«Lo hice bien a la primera.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Jefa",
+            "original": "You need to burn more tokens. We'll put you on a performance deterioration plan.",
+            "text": "«Tienes que gastar más tokens. Te vamos a poner en un plan de deterioro del rendimiento.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "Three-panel workplace comic about AI token usage and a manager’s performance expectations. Transcript below.",
+          "text": "«Cómic laboral de tres viñetas sobre el consumo de tokens de IA y las expectativas de rendimiento de una jefa. Transcripción a continuación.»"
+        },
+        "note": "Los tokens son las unidades en las que se mide el texto que procesan y generan muchos modelos de inteligencia artificial."
+      },
+      "analysis": {
+        "sobreElWebcomic": "turnoff.us, de Daniel Stori, es un webcómic sobre programación, sistemas operativos y las absurdidades de la vida en el sector tecnológico.",
+        "miVision": "Es una viñeta que podría acompañar perfectamente a Dilbert: convierte una herramienta pensada para ahorrar esfuerzo en una cuota que hay que cumplir. El programador responde con orgullo y tarda un instante en comprender que ha confesado algo imperdonable.",
+        "loQueIntentaPlasmar": "Stori critica la adopción forzada de la inteligencia artificial en las empresas y el uso de métricas de consumo como sustituto de la calidad del trabajo.",
+        "entreLineas": "El «plan de deterioro del rendimiento» parodia los planes de mejora del rendimiento que algunas empresas aplican a empleados en riesgo de despido. La jefa expresa con total sinceridad lo que esas medidas suelen insinuar. Entre líneas, el incentivo absurdo lleva a desperdiciar recursos para aparentar productividad.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "foxtrot-snowhenge",
+      "number": 13,
+      "series": "FoxTrot",
+      "seriesSlug": "foxtrot",
+      "title": "Snowhenge",
+      "titleEs": "Snowhenge",
+      "author": "Bill Amend",
+      "type": "sorpresa",
+      "tematica": "Historia y monumentos",
+      "originalUrl": "https://foxtrot.com/2026/12/27/snowhenge/",
+      "originalDate": "27 de diciembre de 2026",
+      "resumenCard": "Jason y su amigo construyen una versión de Stonehenge con nieve. Cuando Paige pregunta para qué, Jason responde con la misma incertidumbre que rodea al monumento original.",
+      "surpriseNote": "Recomendación sorpresa: FoxTrot, de Bill Amend, una tira clásica de humor familiar con muchas bromas sobre ciencia, matemáticas y cultura friki.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/foxtrot-snowhenge.png",
+          "alt": "Tira dominical de FoxTrot en una sola viñeta. Paige pregunta a Jason para qué está construyendo unos grandes bloques de nieve que imitan Stonehenge. Jason responde que los antropólogos no están del todo seguros, mientras su amigo Marcus, subido sobre otro bloque, coloca una pieza horizontal.",
+          "caption": "Un Stonehenge de nieve (FoxTrot, 27 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Paige",
+            "original": "Why are you making this?",
+            "text": "«¿Por qué estás haciendo esto?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Jason",
+            "original": "Anthropologists aren't entirely sure.",
+            "text": "«Los antropólogos no están del todo seguros.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "FoxTrot, de Bill Amend, sigue a la familia Fox y destaca por el humor ingenioso y a menudo nerd de sus hijos, en especial Jason.",
+        "miVision": "Es un chiste elegante y económico. Jason elude la pregunta como si su creación acabara de convertirse en un yacimiento arqueológico, y el título, Snowhenge, une «snow» (nieve) y Stonehenge.",
+        "loQueIntentaPlasmar": "Amend juega con el misterio que sigue rodeando la función de Stonehenge y con la tendencia de Jason a convertir sus juegos en proyectos desproporcionadamente elaborados.",
+        "entreLineas": "La respuesta también permite a Jason evitar admitir que quizá no tiene ningún propósito. El monumento de nieve será efímero, a diferencia del original, pero ya reproduce su principal enigma.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "penny-arcade-standing-room-only",
+      "number": 14,
+      "series": "Penny Arcade",
+      "seriesSlug": "penny-arcade",
+      "title": "Standing Room Only",
+      "titleEs": "Solo de pie",
+      "author": "Mike Krahulik y Jerry Holkins",
+      "type": "sorpresa",
+      "tematica": "Consumo y mobiliario de oficina",
+      "originalUrl": "https://www.penny-arcade.com/comic/2026/12/30/standing-room-only",
+      "originalDate": "30 de diciembre de 2026",
+      "warning": "Contiene lenguaje malsonante.",
+      "resumenCard": "Tycho se queja de que su escritorio elevable está demasiado alto para usarlo sentado y sospecha que le obligarán a comprar otra cosa. Gabriel le revela una función inesperada: levantarse.",
+      "surpriseNote": "Recomendación sorpresa: Penny Arcade, clásico del humor sobre videojuegos y tecnología, con diálogos bruscos y personajes inconfundibles.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/pennyarcade-standing-room-only.jpg",
+          "alt": "Tira de Penny Arcade en tres viñetas. Tycho, sentado ante un escritorio elevado, se queja de que es demasiado alto para su silla y sospecha que tendrá que comprar otra silla cara. En la última viñeta, Gabriel le explica que la idea es ponerse de pie para usarlo, y Tycho responde que es lo más estúpido que ha oído.",
+          "caption": "La idea revolucionaria de usar una mesa de pie (Penny Arcade, 30 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Tycho",
+            "original": "I got one of those desks that goes up, and it sucks! It's way too high for me to use with my chair.",
+            "text": "«Me compré uno de esos escritorios que suben y ¡es una mierda! Está demasiado alto para usarlo con mi silla.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Tycho",
+            "original": "I'm sure they sell a thousand dollar raising chair or some shit I gotta buy now.",
+            "text": "«Seguro que venden una silla elevadora de mil dólares o alguna mierda así que ahora tendré que comprar.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Tycho",
+            "original": "That's how they fuckin' get us, huh?",
+            "text": "«Así es como nos la meten, ¿eh?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Gabriel",
+            "original": "I think the idea is that you stand up and use it.",
+            "text": "«Creo que la idea es que te levantes y lo uses de pie.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Tycho",
+            "original": "That's the stupidest thing I've ever heard.",
+            "text": "«Es lo más estúpido que he oído en mi vida.»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Penny Arcade, escrita por Jerry Holkins y dibujada por Mike Krahulik, es un webcómic sobre videojuegos y cultura digital protagonizado por versiones caricaturizadas de sus autores.",
+        "miVision": "Tycho construye toda una teoría conspirativa sobre el consumo antes de descubrir el uso básico del objeto. Lo más gracioso es que, cuando conoce la explicación, no cambia de opinión: simplemente condena la idea entera.",
+        "loQueIntentaPlasmar": "La tira se burla de la resistencia a cambiar de hábitos y, de paso, de la sospecha habitual de que cualquier producto nuevo obliga a comprar accesorios.",
+        "entreLineas": "La primera reacción de Tycho contiene algo reconocible: muchos productos generan compras adicionales. Sin embargo, aquí esa sospecha le impide considerar la explicación más sencilla. La mesa, además, podría bajarse, algo que ninguno de los dos menciona.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "invisible-bread-chili",
+      "number": 15,
+      "series": "Invisible Bread",
+      "seriesSlug": "invisible-bread",
+      "title": "Chili",
+      "titleEs": "Chili",
+      "author": "Justin Boyd",
+      "type": "sorpresa",
+      "tematica": "Entusiasmo y propósitos absurdos",
+      "originalUrl": "https://invisiblebread.com/2021/06/chili/",
+      "originalDate": "15 de junio de 2021",
+      "resumenCard": "Un hombre anuncia grandes planes culinarios y corre a contárselos a su robot aspirador, que responde con un mensaje de error.",
+      "surpriseNote": "Recomendación sorpresa: Invisible Bread, de Justin Boyd, humor absurdo y minimalista para quienes disfrutan de los remates inesperados.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/invisiblebread-chili.png",
+          "alt": "Tira de Invisible Bread en tres viñetas. Un personaje de cabeza redonda anuncia con entusiasmo que tiene grandes planes de chili para esa semana. Después corre por un salón gritando a Herbie. En la última viñeta sostiene un robot aspirador y le grita que tiene planes enormes, mientras el robot muestra el error 12 y pide volver a su base.",
+          "caption": "Grandes planes anunciados a un robot indiferente (Invisible Bread, 15 de junio de 2021)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre",
+            "original": "i have some big chili plans this week!",
+            "text": "«¡esta semana tengo grandes planes con el chili!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Hombre",
+            "original": "you hear me, herbie?!",
+            "text": "«¿me oyes, herbie?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Hombre",
+            "original": "huge plans!",
+            "text": "«¡planes enormes!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Herbie, el robot aspirador",
+            "original": "error 12 please return roomba to base",
+            "text": "«error 12 por favor, devuelva la roomba a la base»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Invisible Bread es el webcómic de Justin Boyd, formado por tiras breves de humor absurdo con personajes muy simples.",
+        "miVision": "El contraste entre la intensidad del anuncio y lo banal del contenido es todo el chiste. Además, el interlocutor elegido no puede entenderlo ni le interesa. En el día de los propósitos de Año Nuevo, se parece bastante a muchos anuncios grandilocuentes.",
+        "loQueIntentaPlasmar": "Boyd busca el humor en una explosión de entusiasmo desproporcionada y en la indiferencia mecánica del robot.",
+        "entreLineas": "Nunca se explica en qué consisten esos planes, de modo que la declaración queda como pura energía sin contenido. El robot, levantado del suelo, solo pide que lo devuelvan a su base: una respuesta práctica frente a una escena completamente irracional.",
+        "quePiensaLaGente": "En la página oficial aparece un comentario escrito con el propio diálogo de la tira seguido de una insistencia en que el autor realmente tiene grandes planes de chili. No aporta una interpretación adicional verificable."
+      }
+    },
+    {
+      "id": "questionable-content-5993-mommmm",
+      "number": 16,
+      "series": "Questionable Content",
+      "seriesSlug": "questionable-content",
+      "title": "DIRECTEMBER: mommmm",
+      "titleEs": "DIRECTEMBER: ¡mamáááá!",
+      "author": "Jeph Jacques y Mia Whitaker",
+      "type": "sorpresa",
+      "tematica": "Familia y salir del armario",
+      "originalUrl": "https://questionablecontent.net/view.php?comic=5993",
+      "originalDate": "29 de diciembre de 2026 (reedición; cómic original #4282)",
+      "resumenCard": "Faye llama a su madre para contarle algo importante. Antes de que pueda terminar, su madre da por hecho que tiene un nuevo novio y empieza a interrogarla, mientras la pareja de Faye espera a su lado.",
+      "surpriseNote": "Recomendación sorpresa: Questionable Content, de Jeph Jacques, una serie veterana sobre relaciones personales, amistad y familia con humor cotidiano.",
+      "images": [
+        {
+          "src": "/comics/2027-01-01/questionablecontent-5993.png",
+          "alt": "Cómic de Questionable Content en cuatro viñetas bajo una cabecera que anuncia un mes de reediciones. Una madre recibe en su tableta una llamada de su hija, Faye. Faye intenta contarle algo importante, pero la madre supone que ha conocido a un hombre y empieza a hacer preguntas. La pareja de Faye está de pie junto a ella hasta que Faye la interrumpe gritando «¡Mamá!».",
+          "caption": "Una madre se adelanta con suposiciones equivocadas (Questionable Content, reedición)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Cabecera",
+            "speaker": "Rótulo",
+            "original": "QC Rerun Month / 12/1 - 12/31 2026",
+            "text": "«Mes de reediciones de QC / del 1 al 31 de diciembre de 2026»"
+          },
+          {
+            "panel": "Cabecera del cómic",
+            "speaker": "Rótulo",
+            "original": "4282: Motherly Senses",
+            "text": "«4282: Instinto maternal»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Madre",
+            "original": "Well hello there dear, this is a pleasant surprise!",
+            "text": "«¡Hola, cariño, qué sorpresa tan agradable!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Faye",
+            "original": "Hi mom.",
+            "text": "«Hola, mamá.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Madre",
+            "original": "I was just thinking about you. How are things? Is work going well?",
+            "text": "«Justo estaba pensando en ti. ¿Qué tal todo? ¿Va bien el trabajo?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Faye",
+            "original": "Yeah, uh, it's goin' good. Listen, I got somethin' to tell you...",
+            "text": "«Sí, eh... va bien. Escucha, tengo algo que contarte...»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Madre",
+            "original": "Oh, I know that tone of voice. Have you got a new man in your life?",
+            "text": "«Oh, conozco ese tono de voz. ¿Hay un hombre nuevo en tu vida?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Faye",
+            "original": "Not a man, no.",
+            "text": "«Un hombre, no.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Madre",
+            "original": "Oh come on, honey. No need to be shy about it! What's his name? Is he handsome? He better be more dependable than that Angus fellow, I always had a bad feeling about him-",
+            "text": "«Vamos, cariño. ¡No tienes por qué cortarte! ¿Cómo se llama? ¿Es guapo? Más le vale ser más de fiar que aquel Angus; siempre tuve mal presentimiento con él...»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Faye",
+            "original": "MOM",
+            "text": "«¡MAMÁ!»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Questionable Content, de Jeph Jacques, es un webcómic de larga duración sobre las relaciones y la vida cotidiana de un grupo de jóvenes. Esta entrega se republicó durante diciembre de 2026; originalmente era el número 4282, dibujado por Mia Whitaker según la firma de la imagen.",
+        "miVision": "La madre es cariñosa y está encantada de hablar con su hija, pero su entusiasmo le impide escuchar. La presencia de la pareja al lado de Faye hace que el lector vea inmediatamente el error de la madre.",
+        "loQueIntentaPlasmar": "La escena muestra lo difícil que puede ser salir del armario cuando la otra persona parte de la suposición de que solo existen relaciones heterosexuales.",
+        "entreLineas": "El título original, «Instinto maternal», es irónico: la madre detecta que hay una novedad sentimental, pero interpreta mal de quién se trata. Faye da una pista clara y su madre pasa por encima de ella. Aunque la situación genera tensión, la conversación no muestra rechazo previo.",
+        "quePiensaLaGente": "El autor comentó en la página de la reedición que le pareció una historia entrañable la de Faye saliendo del armario ante su madre, y que le divirtió imaginar cómo sería la personalidad de esta."
+      }
+    }
+  ]
+}
