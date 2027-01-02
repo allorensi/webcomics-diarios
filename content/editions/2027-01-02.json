@@ -1,0 +1,1229 @@
+{
+  "slug": "2027-01-02",
+  "date": "2027-01-02",
+  "kind": "diaria",
+  "title": "Webcomics del día — 2 de enero de 2027",
+  "summary": "Edición del sábado 2 de enero de 2027, con 16 webcomics: Dilbert destacado a ancho completo (el Comité del Nobel elige la teoría que está encima de la pila), los 10 favoritos fijos (con estrenos de El Roto y xkcd) y 5 recomendaciones sorpresa (Abstruse Goose, Real Life Comics, First Dog On The Moon, Rhymes With Orange y Spiked Math).",
+  "checkedAt": "2 de enero de 2027, 08:51 CET",
+  "comics": [
+    {
+      "id": "dilbert-1998-01-02-simplest-solution",
+      "number": 1,
+      "series": "Dilbert",
+      "seriesSlug": "dilbert",
+      "title": "The Simplest Solution",
+      "titleEs": "La solución más sencilla",
+      "author": "Scott Adams",
+      "type": "archivo",
+      "tematica": "Prestigio científico y azar",
+      "originalUrl": "https://dilbert.com/strip/1998-01-02",
+      "originalDate": "2 de enero de 1998",
+      "destacado": true,
+      "resumenCard": "El Comité del Nobel reduce los candidatos a las teorías que no entiende y aplica el principio de la navaja de Ockham eligiendo la que está encima de la pila.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/dilbert-1998-01-02.gif",
+          "alt": "Tira de Dilbert en tres viñetas. Tres científicos con el pelo revuelto como Einstein, miembros del Comité del Premio Nobel, contemplan una pila de libros. En la última viñeta, uno señala el libro de arriba y otro, bebiendo café, pregunta si de verdad no pueden votarse a sí mismos.",
+          "caption": "La navaja de Ockham según el Comité del Nobel (Dilbert, 2 de enero de 1998)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Rótulo",
+            "original": "NOBEL PRIZE COMMITTEE",
+            "text": "«Comité del Premio Nobel»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Miembro del comité",
+            "original": "OKAY, WE'VE NARROWED IT DOWN TO THE THEORIES WE DON'T UNDERSTAND.",
+            "text": "«Vale, lo hemos reducido a las teorías que no entendemos.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Miembro del comité",
+            "original": "IN SCIENCE, THE SIMPLEST SOLUTION IS USUALLY THE BEST. WHICH OF THESE THEORIES IS THE SIMPLEST SOLUTION?",
+            "text": "«En ciencia, la solución más sencilla suele ser la mejor. ¿Cuál de estas teorías es la solución más sencilla?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Otro miembro del comité",
+            "original": "WELL... THAT WOULD BE WHATEVER IS ON TOP OF THE PILE.",
+            "text": "«Bueno… sería lo que esté encima de la pila.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Tercer miembro del comité",
+            "original": "ARE WE SURE WE CAN'T VOTE FOR OURSELVES?",
+            "text": "«¿Estamos seguros de que no podemos votarnos a nosotros mismos?»"
+          }
+        ],
+        "note": "El título en inglés es descriptivo; la tira original no lleva título. La imagen completa se ha obtenido de una copia de la página oficial conservada en Internet Archive."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Dilbert, creada por Scott Adams en 1989, satiriza la vida corporativa, los jefes absurdos y la incompetencia institucional. Esta tira del 2 de enero de 1998 continúa la del día anterior, incluida en la edición de ayer, en la que Ratbert enviaba al Nobel una teoría escrita en pig latin.",
+        "miVision": "Me hace gracia la coherencia interna del disparate: los tres científicos siguen un procedimiento aparentemente razonable, pero cada decisión demuestra que no tienen ni idea de lo que están evaluando. El último comentario remata la escena con pura vanidad.",
+        "loQueIntentaPlasmar": "La tira ridiculiza la confusión entre complejidad y profundidad, así como la tendencia de algunas instituciones a sustituir el criterio por atajos cómodos cuando deben juzgar algo que no comprenden.",
+        "entreLineas": "La frase de uno de los miembros alude a la navaja de Ockham, pero su compañero convierte el principio filosófico en una instrucción para trabajar lo mínimo posible. Además, si lo incomprensible se considera automáticamente valioso, la oscuridad del discurso acaba premiándose más que el mérito.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "el-roto-2027-01-02-un-ano-mas",
+      "number": 2,
+      "series": "El Roto",
+      "seriesSlug": "el-roto",
+      "title": "Un año más",
+      "titleEs": "Un año más",
+      "author": "Andrés Rábago (El Roto)",
+      "type": "estreno",
+      "tematica": "Paso del tiempo y rutina",
+      "originalUrl": "https://elpais.com/opinion/2027-01-02/el-roto-un-ano-mas.html",
+      "originalDate": "2 de enero de 2027",
+      "resumenCard": "Una multitud celebra bajo la torre del reloj mientras el narrador resume el ciclo de cada año: se recibe con entusiasmo y se despide con alivio.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/el-roto-un-ano-mas.jpg",
+          "alt": "Viñeta de El Roto. En la parte superior se lee la frase «Acogían los años con entusiasmo, y los despedían con alivio.». Debajo aparece una torre blanca con reloj sobre un cielo negro atravesado por trazos amarillos, y una enorme multitud gris, negra y amarilla ocupa la mitad inferior.",
+          "caption": "El ciclo de entusiasmo y alivio de cada año (El Roto, 2 de enero de 2027)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Rótulo superior",
+            "speaker": "Rótulo",
+            "original": "ACOGÍAN LOS AÑOS CON ENTUSIASMO, Y LOS DESPEDÍAN CON ALIVIO.",
+            "text": "(Texto original en castellano: «Acogían los años con entusiasmo, y los despedían con alivio.»)"
+          }
+        ],
+        "intro": "Viñeta original en castellano. No hay diálogos."
+      },
+      "analysis": {
+        "sobreElWebcomic": "El Roto es el seudónimo de Andrés Rábago, cuyas viñetas de opinión se publican en El País. Combina dibujos expresivos con frases breves que suelen reflexionar sobre la sociedad, el poder y la condición humana.",
+        "miVision": "Es una viñeta melancólica y certera para el segundo día del año, cuando la fiesta acaba de terminar. Dos verbos bastan para resumir toda una existencia recorrida por fechas repetidas.",
+        "loQueIntentaPlasmar": "El autor parece señalar hasta qué punto las personas viven atrapadas en un ciclo de expectativas y desgaste: esperan que cada año nuevo traiga algo mejor y terminan deseando que se acabe.",
+        "entreLineas": "El imperfecto describe una costumbre, no un hecho aislado. La torre del reloj preside una multitud en la que apenas se distinguen individuos, lo que sugiere un ritual colectivo compartido sin que nadie se detenga a preguntarse por qué se repite.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "xkcd-3345-cover",
+      "number": 3,
+      "series": "xkcd",
+      "seriesSlug": "xkcd",
+      "title": "Cover",
+      "titleEs": "Portada",
+      "author": "Randall Munroe",
+      "type": "estreno",
+      "tematica": "Apariencias e información",
+      "originalUrl": "https://xkcd.com/3345/",
+      "originalDate": "1 de enero de 2027",
+      "warning": "Contiene referencias a contenidos eróticos.",
+      "resumenCard": "Alguien lleva al extremo el consejo de no juzgar un libro por su portada y convence a su amigo de que una enciclopedia podría estar llena de relatos eróticos de aficionados sobre Sonic.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/xkcd-3345.png",
+          "alt": "Tira de xkcd en cinco viñetas verticales. Un personaje con sombrero blanco le dice a otro de cabeza redonda que no juzgue un libro por su cubierta, frente a un volumen de la Enciclopedia Británica. Al final, el segundo hojea desesperado otro tomo en el suelo.",
+          "caption": "Desconfiar de las portadas hasta el absurdo (xkcd #3345, 1 de enero de 2027)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje del sombrero blanco",
+            "original": "DON'T JUDGE A BOOK BY ITS COVER.",
+            "text": "«No juzgues un libro por su cubierta.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Cabeza Redonda",
+            "original": "THE COVER OF THIS ONE SAYS “ENCYCLOPÆDIA BRITANNICA 9TH EDITION VOL. 7: DEA–ELD.” SHOULD I IGNORE THAT, OR WHAT?",
+            "text": "«La cubierta de este dice «Enciclopedia Británica, 9.ª edición. Vol. 7: DEA–ELD». ¿Lo ignoro o qué?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Personaje del sombrero blanco",
+            "original": "TOTALLY MEANINGLESS!",
+            "text": "«¡No significa absolutamente nada!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Personaje del sombrero blanco",
+            "original": "WITHOUT READING IT, THERE'S NO WAY TO KNOW WHETHER IT'S REALLY AN ENCYCLOPEDIA. IT MIGHT BE FULL OF SONIC THE HEDGEHOG EROTIC FANFICTION.",
+            "text": "«Sin leerlo, es imposible saber si de verdad es una enciclopedia. Podría estar lleno de relatos eróticos de aficionados sobre Sonic el Erizo.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Cabeza Redonda",
+            "original": "NO, SONIC FANFICTION WOULD BE IN VOL. 22: SIB–SZO.",
+            "text": "«No, los relatos de aficionados sobre Sonic estarían en el vol. 22: SIB–SZO.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Personaje del sombrero blanco",
+            "original": "...IF YOU TRUST COVERS.",
+            "text": "«…si es que te fías de las cubiertas.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Cabeza Redonda",
+            "original": "HEY! IT'S NOT HERE! IT JUMPS STRAIGHT FROM “SOMNATH” TO “SONNET”!",
+            "text": "«¡Eh! ¡No está aquí! ¡Salta directamente de «Somnath» a «soneto»!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Personaje del sombrero blanco",
+            "original": "I TOLD YOU!",
+            "text": "«¡Te lo dije!»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Cabeza Redonda",
+            "original": "I'M NEVER LOOKING AT A COVER AGAIN!",
+            "text": "«¡No vuelvo a mirar una cubierta en mi vida!»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.",
+          "text": "«En general SÍ se puede juzgar la cantidad de relatos eróticos de aficionados sobre Sonic el Erizo que contiene un libro por su cubierta, aunque las excepciones a esa regla probablemente sean todas bastante divertidas.»"
+        },
+        "note": "El español dispone de equivalentes como «las apariencias engañan» o «no juzgues a nadie por su aspecto»; se ha conservado la referencia literal al libro y su cubierta porque todo el chiste depende de ella."
+      },
+      "analysis": {
+        "sobreElWebcomic": "xkcd, de Randall Munroe, es un webcómic conocido por su humor sobre ciencia, matemáticas, lenguaje y tecnología. Esta tira se publicó el 1 de enero de 2027 y no se había incluido en la edición de ayer.",
+        "miVision": "El chiste funciona porque convierte un consejo perfectamente sensato en una regla absurda. Lo mejor es que el segundo personaje termina dándole la razón al primero precisamente cuando la portada ha demostrado ser correcta.",
+        "loQueIntentaPlasmar": "Munroe se burla de la aplicación literal e indiscriminada de los refranes y muestra cómo el escepticismo extremo puede acabar destruyendo la capacidad de usar información cotidiana y fiable.",
+        "entreLineas": "La indignación final es ilógica: el personaje usa la portada para localizar el tomo, comprueba que contiene exactamente lo que anunciaba y, aun así, concluye que nunca volverá a confiar en una cubierta. El primero aprovecha ese enfado para atribuirse una victoria que no ha tenido.",
+        "quePiensaLaGente": "En la página de discusión de explainxkcd, los primeros comentarios publicados esta madrugada son bromas de lectores que compiten por ser los primeros en escribir. No he encontrado todavía comentarios públicos más desarrollados sobre la interpretación de esta tira concreta."
+      }
+    },
+    {
+      "id": "existential-comics-200-the-philosophical-duel",
+      "number": 4,
+      "series": "Existential Comics",
+      "seriesSlug": "existential-comics",
+      "title": "The Philosophical Duel",
+      "titleEs": "El duelo filosófico",
+      "author": "Corey Mohler",
+      "type": "archivo",
+      "tematica": "Metafísica y dogmatismo",
+      "originalUrl": "https://existentialcomics.com/comic/200",
+      "originalDate": "Archivo de Existential Comics (#200)",
+      "resumenCard": "Leibniz y Parménides se baten en duelo, cada uno convencido de que su teoría metafísica lo hace inmune a las balas.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/existential-200.png",
+          "alt": "Cómic de siete viñetas sobre fondo azul. Leibniz, con peluca, reta a Parménides a un duelo porque este se ha burlado de su peluca. Ambos aseguran que la bala del otro no les alcanzará. Disparan, los dos caen muertos y el árbitro concluye que las dos ideas eran bastante estúpidas.",
+          "caption": "Dos filósofos ponen a prueba sus teorías en un duelo (Existential Comics #200)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Parménides",
+            "original": "HEY LEIBNIZ.",
+            "text": "«Eh, Leibniz.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Leibniz",
+            "original": "HEY PARMENIDES.",
+            "text": "«Eh, Parménides.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Parménides",
+            "original": "STUPID WIG.",
+            "text": "«Menuda peluca estúpida.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Leibniz",
+            "original": "YOU SCOUNDREL, I CHALLENGE YOU TO A DUEL!",
+            "text": "«¡Canalla, te reto a un duelo!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Parménides",
+            "original": "YOU FOOL! YOUR BULLET WILL NEVER REACH ME, BECAUSE TIME AND MOTION ARE NAUGHT BUT ILLUSIONS.",
+            "text": "«¡Necio! Tu bala jamás me alcanzará, porque el tiempo y el movimiento no son más que ilusiones.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Leibniz",
+            "original": "'TIS YOU WHO ARE THE FOOL! YOUR BULLET WILL NEVER REACH ME, BECAUSE THIS IS THE BEST OF ALL POSSIBLE WORLDS, AND GOD WOULDN'T ALLOW A WIG BESMIRCHER TO WIN!",
+            "text": "«¡El necio eres tú! Tu bala jamás me alcanzará, porque este es el mejor de los mundos posibles y Dios no permitiría que ganase alguien que difama pelucas.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Árbitro",
+            "original": "TAKE YOUR POSITIONS, GENTLEMEN. LET THE BEST METAPHYSICAL IDEA WIN.",
+            "text": "«Ocupen sus posiciones, caballeros. Que gane la mejor idea metafísica.»"
+          },
+          {
+            "panel": "Viñeta 7",
+            "speaker": "Árbitro",
+            "original": "HUH. WELL I GUESS THOSE WERE BOTH PRETTY STUPID IDEAS.",
+            "text": "«Vaya. Pues supongo que las dos ideas eran bastante estúpidas.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto emergente oficial de la imagen",
+          "original": "Ironically, it is the best of all possible worlds where most people think The Monadology is stupid.",
+          "text": "«Irónicamente, el mejor de todos los mundos posibles es aquel en el que la mayoría de la gente piensa que la Monadología es una estupidez.»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "Existential Comics, de Corey Mohler, representa a filósofos históricos y sus ideas con humor irreverente y situaciones absurdas.",
+        "miVision": "Es un chiste sencillo y muy eficaz: la certeza absoluta de los dos filósofos contrasta con el resultado idéntico para ambos. El comentario seco del árbitro cierra el experimento como si acabara de publicar una revisión científica.",
+        "loQueIntentaPlasmar": "El autor ridiculiza la soberbia de convertir una teoría metafísica en una garantía personal, y enfrenta las grandes abstracciones filosóficas con la realidad física más elemental.",
+        "entreLineas": "Parménides sostenía que el cambio es ilusorio y Leibniz afirmaba que vivimos en el mejor de los mundos posibles. Ninguno de los dos considera la posibilidad de equivocarse, y el conflicto nace de algo tan trivial como una peluca, lo que empequeñece todavía más sus grandilocuentes argumentos.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "the-oatmeal-smoke-detector",
+      "number": 5,
+      "series": "The Oatmeal",
+      "seriesSlug": "the-oatmeal",
+      "title": "Smoke detector",
+      "titleEs": "Detector de humos",
+      "author": "Matthew Inman",
+      "type": "archivo",
+      "tematica": "Pequeñas molestias domésticas",
+      "originalUrl": "https://theoatmeal.com/comics/smoke_detector",
+      "originalDate": "Archivo de The Oatmeal",
+      "warning": "Contiene lenguaje malsonante.",
+      "resumenCard": "Un detector de humos espera pacientemente en el techo a que la pareja que duerme bajo él se quede dormida para exigir pilas nuevas.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/oatmeal-smoke-detector.png",
+          "alt": "Viñeta de The Oatmeal en tonos grises. Una pareja está acostada en una cama grande, a punto de dormirse. Desde el techo, un detector de humos con cara maliciosa anuncia que pedirá pilas nuevas en cuanto se duerman.",
+          "caption": "El detector de humos espera el peor momento (The Oatmeal)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Detector de humos",
+            "original": "The second these fuckers fall asleep I'm gonna demand fresh batteries.",
+            "text": "«En cuanto estos cabrones se duerman, voy a exigir pilas nuevas.»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "A comic about a smoke detector going off as you fall asleep",
+          "text": "«Un cómic sobre un detector de humos que se pone a sonar cuando te estás quedando dormido»"
+        }
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Oatmeal es el webcómic de Matthew Inman, conocido por su humor exagerado sobre animales, tecnología, relaciones y pequeñas frustraciones de la vida cotidiana.",
+        "miVision": "Es una viñeta muy reconocible para cualquiera que haya sufrido el pitido de pila baja de madrugada. La quietud de la habitación hace todavía más amenazante la frase del detector.",
+        "loQueIntentaPlasmar": "Inman convierte una molestia doméstica en una conspiración malévola, expresando la sensación de que los objetos eligen deliberadamente el momento más inoportuno para estropearse.",
+        "entreLineas": "El detector es, en realidad, un aparato que nos protege, pero nuestra percepción cambia por completo cuando interrumpe el sueño. El humor nace de atribuirle intención y desprecio a algo que solo está cumpliendo su función.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "pbf-doomsday-news",
+      "number": 6,
+      "series": "The Perry Bible Fellowship",
+      "seriesSlug": "the-perry-bible-fellowship",
+      "title": "Doomsday News",
+      "titleEs": "Noticias del fin del mundo",
+      "author": "Nicholas Gurewitch",
+      "type": "archivo",
+      "tematica": "Indiferencia ante las noticias",
+      "originalUrl": "https://pbfcomics.com/comics/doomsday-news/",
+      "originalDate": "Archivo de PBF",
+      "resumenCard": "Un hombre desayuna leyendo que el mundo acabará mañana y, con toda tranquilidad, pasa a la sección de cómics.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/pbf-doomsday-news.png",
+          "alt": "Cómic de tres viñetas. Un hombre con jersey amarillo desayuna leyendo un periódico cuya portada anuncia el día del juicio final y que el mundo se acaba mañana. Sigue leyendo sentado junto a un teléfono de pared y, en la última viñeta, sonríe ante la página de cómics.",
+          "caption": "El fin del mundo no interrumpe el desayuno (The Perry Bible Fellowship)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Titular del periódico",
+            "original": "DOOMSDAY world to end tomorrow",
+            "text": "«Juicio final: el mundo se acabará mañana»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Sección del periódico",
+            "original": "COMICS",
+            "text": "«Cómics»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "The Perry Bible Fellowship, de Nicholas Gurewitch, destaca por sus dibujos amables y sus finales inesperados, a menudo oscuros o absurdos. En la página oficial se indica que esta tira fue escrita con Evan Keogh.",
+        "miVision": "La calma del personaje es lo que hace funcionar la tira. No hay diálogo, y el pequeño placer de encontrar la sección de humor resulta a la vez tierno y perturbador.",
+        "loQueIntentaPlasmar": "La tira muestra cómo la rutina y el entretenimiento pueden amortiguar incluso la noticia más terrible, y hasta qué punto las personas buscan refugio en cosas pequeñas para no enfrentarse a la angustia.",
+        "entreLineas": "El teléfono de la pared queda sin usar: el hombre no avisa a nadie ni cambia sus planes. También hay un guiño autorreferencial, porque el lector está leyendo un cómic sobre alguien que se refugia en los cómics.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "oglaf-good-ideas",
+      "number": 7,
+      "series": "Oglaf",
+      "seriesSlug": "oglaf",
+      "title": "Good Ideas",
+      "titleEs": "Buenas ideas",
+      "author": "Trudy Cooper y Doug Bayne",
+      "type": "archivo",
+      "tematica": "Comunicación y juegos de rol",
+      "originalUrl": "https://www.oglaf.com/goodideas/",
+      "originalDate": "20 de septiembre de 2026",
+      "warning": "Webcómic para adultos: contiene escenas de violencia y lenguaje malsonante.",
+      "resumenCard": "Un rey propone dialogar con el tirano que arrasa su reino, pero su corte prefiere enviar a los peores soldados a una misión suicida.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/oglaf-goodideas.jpg",
+          "alt": "Cómic de Oglaf en dos filas. Arriba, un rey duda si sugerir que se hable con el Señor Oscuro Carmesí, mientras su corte rechaza la idea. Abajo, cuatro aventureros atraviesan peligros hasta llegar a la torre oscura, donde un elfo verde les informa de que quizá se han equivocado de torre.",
+          "caption": "Una misión heroica que nadie necesitaba (Oglaf, 20 de septiembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Rey",
+            "original": "OKAY. THIS MIGHT BE REALLY DUMB",
+            "text": "«Vale. Puede que esto sea una verdadera tontería»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Rey",
+            "original": "BUT HAS ANYONE ASKED THE CRIMSON OVERLORD TO STOP?",
+            "text": "«pero ¿alguien le ha pedido al Señor Oscuro Carmesí que pare?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Rey",
+            "original": "HE'S CONQUERING AND SLAYING",
+            "text": "«Está conquistando y matando»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Rey",
+            "original": "BUT MAYBE HE THINKS WE WANT THAT",
+            "text": "«pero quizá crea que queremos eso»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Consejera",
+            "original": "WHY WOULD HE THINK WE WANT THAT?",
+            "text": "«¿Por qué iba a creer que queremos eso?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Rey",
+            "original": "PROBABLY HE DOESN'T",
+            "text": "«Probablemente no lo crea»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Rey",
+            "original": "BUT A SMALL GROUP OF HEROES MIGHT MAKE IT UP THE DARK TOWER",
+            "text": "«Pero un pequeño grupo de héroes podría llegar a lo alto de la torre oscura»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Rey",
+            "original": "AND TELL HIM WE DON'T LIKE IT",
+            "text": "«y decirle que no nos gusta»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Consejera",
+            "original": "YOU WOULD SEND THOSE HEROES TO THEIR DEATHS",
+            "text": "«Enviarías a esos héroes a la muerte»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Rey",
+            "original": "AW COME OOOON– SEND THE WORST FOUR PEOPLE IN YOUR ARMY",
+            "text": "«Venga yaaaa… Envía a las cuatro peores personas de tu ejército»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Aventurera",
+            "original": "COOL. SECRET MISSION",
+            "text": "«Guay. Una misión secreta»"
+          },
+          {
+            "panel": "Viñeta 9",
+            "speaker": "Aventurera",
+            "original": "CRIMSON OVERLORD! PEOPLE DON'T LIKE GETTING SLAIN!",
+            "text": "«¡Señor Oscuro Carmesí! ¡A la gente no le gusta que la maten!»"
+          },
+          {
+            "panel": "Viñeta 10",
+            "speaker": "Elfo verde",
+            "original": "YOU MIGHT HAVE THE WRONG DARK TOWER",
+            "text": "«Puede que esta no sea la torre oscura que buscáis»"
+          },
+          {
+            "panel": "Viñeta 10",
+            "speaker": "Aventurera",
+            "original": "SHIT",
+            "text": "«Mierda»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "forlorn hope",
+          "text": "«esperanza perdida»"
+        },
+        "note": "Texto del título emergente de la imagen oficial: «Special forces as in ‘’on special””», es decir, «Fuerzas especiales, en el sentido de que estaban de oferta». En inglés, «forlorn hope» designaba también a un destacamento enviado a un ataque muy peligroso."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Oglaf, de Trudy Cooper y Doug Bayne, es un webcómic australiano para adultos conocido por su fantasía satírica, su humor sexual y sus parodias de los juegos de rol.",
+        "miVision": "Me divierte que la diplomacia se presente como la idea más absurda de la corte y que, aun así, los personajes conviertan una conversación sencilla en toda una epopeya. El remate final invalida de golpe todos los esfuerzos.",
+        "loQueIntentaPlasmar": "La tira parodia las convenciones de la fantasía heroica, donde casi cualquier conflicto se resuelve enviando a un grupo de aventureros a atravesar mazmorras y derrotar monstruos.",
+        "entreLineas": "El rey duda de una propuesta razonable, envía a los soldados menos valiosos porque los considera prescindibles y ni siquiera consigue identificar al enemigo correcto. La escena satiriza a los gobernantes que toman decisiones sobre la vida de otros sin información suficiente.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "mr-lovenstein-3848799-stendhal-syndrome",
+      "number": 8,
+      "series": "Mr. Lovenstein",
+      "seriesSlug": "mr-lovenstein",
+      "title": "Stendhal Syndrome",
+      "titleEs": "El síndrome de Stendhal",
+      "author": "J. L. Westover",
+      "type": "archivo",
+      "tematica": "Arte y emoción estética",
+      "originalUrl": "https://tapas.io/episode/3848799",
+      "originalDate": "31 de marzo de 2026",
+      "warning": "Contiene lenguaje malsonante.",
+      "resumenCard": "Un visitante despectivo se burla del síndrome de Stendhal en un museo, hasta que contempla un cuadro de Sonic abrazando a un Minion.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/mrlovenstein-stendhal-syndrome.png",
+          "alt": "Cómic de Mr. Lovenstein en cuatro viñetas. En un museo, un personaje azul explica el síndrome de Stendhal a un personaje amarillo, que responde con desprecio. El amarillo ve entonces un cuadro en el que Sonic abraza a un Minion y cae al suelo llorando desconsoladamente.",
+          "caption": "Una emoción artística inesperada (Mr. Lovenstein, 31 de marzo de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje azul",
+            "original": "EVER EXPERIENCE “STENDHAL SYNDROME?”",
+            "text": "«¿Has experimentado alguna vez el «síndrome de Stendhal»?»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Personaje amarillo",
+            "original": "WHAT'S THAT?",
+            "text": "«¿Qué es eso?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Personaje azul",
+            "original": "BEING OVERWHELMED BY THE BEAUTY OF GREAT ART, MENTALLY AND PHYSICALLY",
+            "text": "«Quedarse abrumado, mental y físicamente, por la belleza del gran arte»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Personaje amarillo",
+            "original": "BULLSHI-",
+            "text": "«Chorrad-»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Personaje amarillo",
+            "original": "(Llanto desconsolado, sin palabras)",
+            "text": "(Llanto desconsolado, sin palabras)"
+          },
+          {
+            "panel": "Al pie",
+            "speaker": "Rótulo",
+            "original": "COMIC SPONSORED BY DAN PAPPAS",
+            "text": "«Cómic patrocinado por Dan Pappas»"
+          },
+          {
+            "panel": "Al pie",
+            "speaker": "Rótulo",
+            "original": "THANKS FOR LIKING AND SHARING",
+            "text": "«Gracias por dar «me gusta» y compartir»"
+          }
+        ],
+        "note": "La pequeña placa situada bajo el cuadro de la tercera viñeta no se distingue con claridad. El personaje amarillo interrumpe la palabra «Bullshit» («gilipolleces» o «chorradas») antes de terminarla."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Mr. Lovenstein, de J. L. Westover, es un webcómic de personajes redondeados y de colores vivos que retrata con humor absurdo situaciones cotidianas, relaciones y cultura popular.",
+        "miVision": "El contraste entre los retratos clásicos del museo y el cuadro que provoca el llanto es excelente. Cuanto más seguro de sí mismo empieza el personaje amarillo, mayor es su caída.",
+        "loQueIntentaPlasmar": "Westover juega con la idea de que la emoción artística es muy personal: lo que conmueve a alguien puede no coincidir con lo que la cultura considera gran arte.",
+        "entreLineas": "El escéptico ni siquiera termina de decir que todo es mentira cuando la experiencia le contradice. Su reacción no distingue entre alta cultura y cultura comercial; la nostalgia y el afecto por personajes populares pueden resultar igual de intensos.",
+        "quePiensaLaGente": "En Tapas, el episodio muestra cuatro comentarios. El comentario destacado bromea con que este cómic le provocó al lector un síndrome de Stendhal tan fuerte que tuvo un accidente, o quizá fue culpa del café. El propio autor presenta la tira advirtiendo, en tono humorístico, del riesgo de sufrir ese síndrome al contemplarla."
+      }
+    },
+    {
+      "id": "hark-a-vagrant-316-tycho",
+      "number": 9,
+      "series": "Hark! A Vagrant",
+      "seriesSlug": "hark-a-vagrant",
+      "title": "Tycho redone",
+      "titleEs": "Tycho, nueva versión",
+      "author": "Kate Beaton",
+      "type": "archivo",
+      "tematica": "Historia de la astronomía",
+      "originalUrl": "http://www.harkavagrant.com/index.php?id=316",
+      "originalDate": "Archivo de Hark! A Vagrant (#316)",
+      "warning": "Contiene lenguaje obsceno.",
+      "resumenCard": "Tycho Brahe responde a la hipótesis de Kepler de que la Tierra gira alrededor del Sol con un insulto grosero y una defensa muy poco científica.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/hark-316-tycho.png",
+          "alt": "Cómic de Hark! A Vagrant titulado «Tycho». Tycho Brahe, sentado ante un telescopio, dice que el Sol gira alrededor de la Tierra. Kepler, de pie detrás de él, plantea lo contrario. Tycho le responde con un insulto obsceno y concluye que solo está diciendo que tiene razón.",
+          "caption": "Tycho Brahe y Kepler discuten sobre astronomía (Hark! A Vagrant #316)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "TYCHO",
+            "text": "«Tycho»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Tycho Brahe",
+            "original": "KEPLER, THE SUN ORBITS THE EARTH",
+            "text": "«Kepler, el Sol gira alrededor de la Tierra»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Kepler",
+            "original": "WHAT IF THE EARTH ORBITS THE SUN",
+            "text": "«¿Y si la Tierra gira alrededor del Sol?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Tycho Brahe",
+            "original": "WHAT IF YOUR WIFE ORBITS MY DICK",
+            "text": "«¿Y si tu mujer gira alrededor de mi polla?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Tycho Brahe",
+            "original": "I'M JUST SAYIN'. I'M RIGHT",
+            "text": "«Solo digo que… tengo razón»"
+          }
+        ]
+      },
+      "analysis": {
+        "sobreElWebcomic": "Hark! A Vagrant es el webcómic de Kate Beaton, que recrea episodios históricos y literarios con un humor anacrónico. Su sitio web funciona actualmente como archivo, según explicó la propia autora.",
+        "miVision": "Es un chiste breve y bestia. La segunda réplica funciona porque repite la estructura de la pregunta de Kepler, convirtiendo una hipótesis científica en una ordinariez.",
+        "loQueIntentaPlasmar": "Beaton caricaturiza la arrogancia y las rivalidades personales que también forman parte de la historia de la ciencia, enfrentando la curiosidad de un discípulo con la negativa del maestro a cambiar de opinión.",
+        "entreLineas": "En la historia real, Tycho Brahe defendió un modelo en el que el Sol giraba alrededor de la Tierra, mientras que Kepler, que trabajó con sus datos, desarrolló el modelo heliocéntrico. La tira reduce el debate a una actitud reconocible: cuando faltan argumentos, se recurre al insulto y a repetir que uno tiene razón.",
+        "quePiensaLaGente": "En la página original, Kate Beaton explicó que había vuelto a dibujar esta tira, que era bastante popular, y que nunca le había parecido correcta sin la nariz de oro, plata, cobre o lo que fuera. No he encontrado comentarios públicos de otros lectores sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "war-and-peas-lord-and-saviour",
+      "number": 10,
+      "series": "War and Peas",
+      "seriesSlug": "war-and-peas",
+      "title": "Lord and Saviour",
+      "titleEs": "Señor y Salvador",
+      "author": "Elizabeth Pich y Jonathan Kunz",
+      "type": "archivo",
+      "tematica": "Religión y demonología",
+      "originalUrl": "https://warandpeas.com/2026/11/15/lord-and-saviour-which-one-comic/",
+      "originalDate": "15 de noviembre de 2026",
+      "resumenCard": "Un misionero llama a la puerta de una bruja para hablarle de su Señor y Salvador, y descubre que entre los invitados de la casa hay alguien que lo conoce.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/warandpeas-lord-and-saviour.jpg",
+          "alt": "Cómic de War and Peas en cuatro viñetas. Un hombre con gafas pregunta a una bruja si tiene un minuto para hablar del Señor y Salvador. Ella pregunta cuál de ellos y mira hacia un grupo de demonios. Un demonio verde alado dice que el hombre es uno de los suyos, y este exclama sorprendido: «¿Lord Pazuzu?».",
+          "caption": "Una visita misionera con un desenlace inesperado (War and Peas, 15 de noviembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Misionero",
+            "original": "Do you have a minute to talk about our Lord and Saviour?",
+            "text": "«¿Tienes un minuto para hablar de nuestro Señor y Salvador?»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Bruja",
+            "original": "Which one?",
+            "text": "«¿Cuál de ellos?»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Pazuzu",
+            "original": "That's one of my guys.",
+            "text": "«Ese es de los míos.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Misionero",
+            "original": "Lord Pazuzu?",
+            "text": "«¿Lord Pazuzu?»"
+          }
+        ],
+        "altText": {
+          "label": "Texto alternativo / Alt-text",
+          "original": "4-panel comic by War and Peas. Panel 1: A missionary approaches Slutty Witch, who sits smoking on her porch steps. \"Do you have a minute to talk about our Lord and Saviour?\" Panel 2: The witch looks unimpressed. \"Which one?\" Panel 3: She glances behind her at a table of demons and creatures socialising over drinks — a horned demon, a ghost, a bearded figure, and others. Panel 4: A green, winged demon stands up and points at the missionary. Pazuzu: \"That's one of my guys.\" The missionary stares up. \"Lord Pazuzu?\"",
+          "text": "«Cómic de cuatro viñetas de War and Peas. Viñeta 1: Un misionero se acerca a la bruja, que está sentada fumando en los escalones de su porche. «¿Tienes un minuto para hablar de nuestro Señor y Salvador?». Viñeta 2: La bruja lo mira sin inmutarse. «¿Cuál de ellos?». Viñeta 3: Mira hacia atrás, a una mesa donde demonios y otras criaturas charlan tomando algo: un demonio con cuernos, un fantasma, una figura barbuda y otros. Viñeta 4: Un demonio verde alado se levanta y señala al misionero. Pazuzu: «Ese es uno de los míos». El misionero levanta la mirada. «¿Lord Pazuzu?».»"
+        },
+        "note": "En el texto alternativo oficial, la bruja aparece con el nombre de personaje «Slutty Witch»; en la traducción se ha nombrado simplemente como «la bruja»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "War and Peas, de Elizabeth Pich y Jonathan Kunz, es un webcómic de humor negro protagonizado habitualmente por una bruja, su gato, la Muerte y otras criaturas sobrenaturales.",
+        "miVision": "El remate cambia por completo el sentido de la primera viñeta. Lo que parecía una predicación religiosa corriente termina revelando que el visitante pertenece al bando contrario al que aparentaba.",
+        "loQueIntentaPlasmar": "La tira se burla del proselitismo puerta a puerta y de la apariencia de virtud, sugiriendo que quien pretende salvar a los demás puede tener motivos bastante menos nobles.",
+        "entreLineas": "Pazuzu es un demonio de origen mesopotámico, popularizado por la película El exorcista. La pregunta de la bruja también cuestiona la idea de que exista un único señor legítimo: desde su punto de vista, hay varios candidatos tomando algo en su jardín.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "work-chronicles-10x-engineers",
+      "number": 11,
+      "series": "Work Chronicles",
+      "seriesSlug": "work-chronicles",
+      "title": "10x engineers",
+      "titleEs": "Ingenieros 10x",
+      "author": "Work Chronicles",
+      "type": "archivo",
+      "tematica": "Contratación y salarios",
+      "originalUrl": "https://www.workchronicles.com/p/comic-10x-engineers-a04",
+      "originalDate": "1 de diciembre de 2026",
+      "resumenCard": "Un jefe quiere contratar a un ingeniero diez veces más productivo; cuando le preguntan si pagará diez veces más, se interesa por los que rinden la mitad.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/workchronicles-10x-engineers.png",
+          "alt": "Cómic de Work Chronicles en cuatro viñetas. Un personaje de azul dice que necesitan contratar a un ingeniero 10x. Otro, de morado, pregunta si pagarán diez veces el salario del mercado. Tras un silencio, el primero pregunta si hay ingenieros 0,5x.",
+          "caption": "La ambición empresarial se ajusta al presupuesto (Work Chronicles, 1 de diciembre de 2026)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Jefe",
+            "original": "WE NEED TO HIRE A 10X ENGINEER.",
+            "text": "«Necesitamos contratar a un ingeniero 10x.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Compañera",
+            "original": "WILL YOU BE PAYING 10X THE MARKET?",
+            "text": "«¿Vais a pagar diez veces el precio del mercado?»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Narración",
+            "original": "(Silencio entre ambos)",
+            "text": "(Silencio entre ambos)"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Jefe",
+            "original": "ARE THERE ANY 0.5X ENGINEERS?",
+            "text": "«¿Hay ingenieros 0,5x?»"
+          },
+          {
+            "panel": "Al pie",
+            "speaker": "Rótulo",
+            "original": "Comics about work. Made with ❤️ & lots of coffee. Get the comics straight to your inbox. Join the Newsletter.",
+            "text": "«Cómics sobre el trabajo. Hechos con ❤️ y mucho café. Recibe los cómics directamente en tu correo. Suscríbete al boletín.»"
+          }
+        ],
+        "note": "En la tercera viñeta no hay texto. La expresión «10x» designa en el sector tecnológico a una persona supuestamente diez veces más productiva de lo normal."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Work Chronicles es un webcómic que satiriza el mundo laboral, especialmente el tecnológico, mediante personajes sencillos y diálogos muy breves.",
+        "miVision": "La viñeta silenciosa es fundamental: muestra el instante en que el jefe se da cuenta de que su exigencia debería tener un coste. Su salida no es negociar, sino buscar exactamente lo contrario.",
+        "loQueIntentaPlasmar": "El autor critica a las empresas que reclaman un rendimiento extraordinario sin estar dispuestas a pagar en consecuencia, y el lenguaje exagerado con el que la industria tecnológica habla del talento.",
+        "entreLineas": "En el sector tecnológico, «10x» se usa para describir a un ingeniero supuestamente diez veces más productivo que la media. La reducción inmediata a 0,5x revela que, para este jefe, el precio del trabajador importa más que la calidad del trabajo.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "abstruse-goose-320-the-flash",
+      "number": 12,
+      "series": "Abstruse Goose",
+      "seriesSlug": "abstruse-goose",
+      "title": "The Flash",
+      "titleEs": "Flash",
+      "author": "Abstruse Goose",
+      "type": "sorpresa",
+      "tematica": "Dilatación del tiempo y vida cotidiana",
+      "originalUrl": "https://abstrusegoose.com/320",
+      "originalDate": "Archivo de Abstruse Goose (#320)",
+      "resumenCard": "Flash decide salir a correr un rato antes del cumpleaños de su mujer, sin contar con lo que ocurre cuando se corre a una velocidad cercana a la de la luz.",
+      "surpriseNote": "Recomendación sorpresa: Abstruse Goose, humor de física, matemáticas y ciencia para quienes disfrutan de xkcd.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/abstruse-goose-320-the-flash.png",
+          "alt": "Cómic de seis viñetas. Flash piensa en llegar a casa para la fiesta del trigésimo cumpleaños de su mujer y decide echarse una carrera. Sale corriendo y deja atrás tres figuras difusas. Al llegar a casa, encuentra una tarta con un 100 y a su mujer, anciana, mirándolo con enfado.",
+          "caption": "La relatividad estropea un cumpleaños (Abstruse Goose #320)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Flash (pensamiento)",
+            "original": "HMMM. I HAVE TO GET BACK HOME FOR MY WIFE'S 30th BIRTHDAY PARTY.",
+            "text": "«Mmm. Tengo que volver a casa para la fiesta del 30.º cumpleaños de mi mujer.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Flash (pensamiento)",
+            "original": "BUT IT'S NOT FOR ANOTHER COUPLE OF HOURS. MAYBE I CAN GO FOR A QUICK JOG FIRST.",
+            "text": "«Pero faltan un par de horas. Quizá pueda salir a correr un rato antes.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Flash",
+            "original": "HONEY, I'M HOME!",
+            "text": "«¡Cariño, ya estoy en casa!»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Tarta",
+            "original": "100",
+            "text": "«100»"
+          }
+        ],
+        "altText": {
+          "label": "Texto emergente oficial de la imagen",
+          "original": "Comics never follow the laws of physics - unless they do.",
+          "text": "«Los cómics nunca siguen las leyes de la física… salvo cuando las siguen.»"
+        },
+        "note": "La imagen se ha obtenido de una copia de la página original conservada en Internet Archive."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Abstruse Goose es un webcómic de humor científico y matemático, dibujado con trazos sencillos, que solía incorporar chistes adicionales en el texto emergente de sus imágenes. Su sitio original dejó de funcionar y la tira se conserva en Internet Archive.",
+        "miVision": "Me gusta que no haga falta explicar nada: las figuras que va dejando atrás y las velas de la tarta cuentan por sí solas el paso del tiempo. La expresión indignada de la mujer cierra la escena.",
+        "loQueIntentaPlasmar": "El autor convierte la paradoja de los gemelos y la dilatación del tiempo de la relatividad especial en una historia doméstica sobre llegar tarde.",
+        "entreLineas": "Para quien viaja a velocidades cercanas a la de la luz, el tiempo transcurre más despacio que para quien permanece en reposo. Flash cree que solo va a hacer una carrera rápida, igual que cualquiera que pospone un compromiso, pero su superpoder multiplica las consecuencias hasta lo absurdo.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "real-life-comics-2025-12-29-mirror",
+      "number": 13,
+      "series": "Real Life Comics",
+      "seriesSlug": "real-life-comics",
+      "title": "December 29, 2025 (Mirror Universe)",
+      "titleEs": "29 de diciembre de 2025 (Universo espejo)",
+      "author": "Mae Dean",
+      "type": "sorpresa",
+      "tematica": "Universos paralelos y clichés",
+      "originalUrl": "https://www.reallifecomics.com/comic.php?comic=december-29-2025",
+      "originalDate": "29 de diciembre de 2025",
+      "resumenCard": "Mae se encuentra con una versión especular de sí misma y ambas descartan como demasiado absurdo encontrarse con alguien que lleve perilla.",
+      "surpriseNote": "Recomendación sorpresa: Real Life Comics, de Mae Dean, humor autobiográfico y absurdo con referencias a la ciencia ficción.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/reallifecomics-mirror.jpg",
+          "alt": "Cómic de Real Life Comics en cuatro viñetas. Tras un destello, Mae aparece frente a su doble. Descubren que están en un universo espejo y aseguran que no tendrán problemas mientras no se encuentren con alguien con perilla. En la última viñeta aparece una mujer pelirroja con perilla y las dos se miran incómodas.",
+          "caption": "Un universo espejo y el cliché de la perilla (Real Life Comics, 29 de diciembre de 2025)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Mae",
+            "original": "OH, GOD, I HAAAATE THIS.",
+            "text": "«Oh, Dios, cuánto odio esto.»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Efecto",
+            "original": "FWASH",
+            "text": "«¡Fsss!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Doble de Mae",
+            "original": "UGH. YEAH - IT COMPLETELY THROWS OFF MY EQUILIBRIUM.",
+            "text": "«Uf. Sí… me altera por completo el equilibrio.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Mae",
+            "original": "OHMYGOD, MAE! IT'S A LITERAL MIRROR UNIVERSE!",
+            "text": "«¡Oh, Dios mío, Mae! ¡Es literalmente un universo espejo!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Doble de Mae",
+            "original": "HA! THAT'S WILD - NEVER WOULD HAVE THOUGHT THAT'D HAPPEN!",
+            "text": "«¡Ja! ¡Qué fuerte! ¡Nunca habría pensado que pasaría algo así!»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Mae",
+            "original": "AS LONG AS WE DON'T RUN INTO ANYONE WITH A GOATEE, I THINK WE'RE FINE.",
+            "text": "«Mientras no nos encontremos con nadie que lleve perilla, creo que estamos a salvo.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Doble de Mae",
+            "original": "THAT WOULD BE A LITTLE TOO STUPID EVEN FOR THIS COMIC, I THINK.",
+            "text": "«Creo que eso sería un poco demasiado estúpido incluso para este cómic.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Doble de Mae",
+            "original": "WELL NOW YOU'VE GONE AND MADE IT ALL AWKWARD.",
+            "text": "«Pues ahora sí que has hecho que todo sea incómodo.»"
+          }
+        ],
+        "note": "La tira original no lleva más título que la fecha de publicación; se ha añadido una descripción entre paréntesis."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Real Life Comics, de Mae Dean, es un webcómic autobiográfico que combina personajes dibujados con fondos fotográficos para contar situaciones cotidianas y otras mucho más fantásticas.",
+        "miVision": "El chiste se construye anunciando exactamente lo que va a pasar, y aun así funciona gracias a la incomodidad de la última viñeta. La aparición del cliché se convierte en una metacrítica del propio cómic.",
+        "loQueIntentaPlasmar": "Mae Dean parodia el recurso de los universos paralelos de la ciencia ficción, sobre todo la versión maligna con perilla asociada a Spock en Star Trek.",
+        "entreLineas": "En la última viñeta, todas evitan mirarse o se tocan la barbilla. La frase final atribuye la incomodidad a haber mencionado la posibilidad, como si decir en voz alta un cliché obligara a la historia a cumplirlo.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "first-dog-on-the-moon-mars-water",
+      "number": 14,
+      "series": "First Dog On The Moon",
+      "seriesSlug": "first-dog-on-the-moon",
+      "title": "Mars water: will it be contaminated by Earth cooties?",
+      "titleEs": "Agua en Marte: ¿se contaminará con los microbios de la Tierra?",
+      "author": "Andrew Marlton",
+      "type": "sorpresa",
+      "tematica": "Ciencia y acceso al agua",
+      "originalUrl": "https://firstdogonthemoon.com.au/cartoons/2015/10/02/mars-water-will-it-be-contaminated-by-earth-cooties/",
+      "originalDate": "2 de octubre de 2015",
+      "resumenCard": "El descubrimiento de agua en Marte y en un cuásar lejano sirve para recordar, con ironía, que cientos de millones de personas en la Tierra siguen sin acceso a agua potable.",
+      "surpriseNote": "Recomendación sorpresa: First Dog On The Moon, sátira política y social con dibujos disparatados, para quienes disfrutan de El Roto y de la ciencia con humor.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/firstdog-mars-water.jpg",
+          "alt": "Cómic de varias viñetas de First Dog On The Moon sobre fondo morado. Narra el hallazgo de agua en Marte y de una enorme nube de agua alrededor de un cuásar. Después contrapone esas noticias con la falta de agua y saneamiento en la Tierra, y termina con una lista de cosas que los humanos son capaces de hacer y otras que deciden no hacer.",
+          "caption": "Mucha agua en el espacio y poca para millones de personas (First Dog On The Moon, 2 de octubre de 2015)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Introducción",
+            "speaker": "Narrador",
+            "original": "They found running water on Mars! Amazing! Could there be actual life there? Scientists are still speculating about its origin. Does it rise up from underground ice or delicious sounding “salty aquifers”? Perhaps it even condenses out of the meagre Martian atmosphere? So many interesting sciency questions.",
+            "text": "«¡Han encontrado agua corriente en Marte! ¡Increíble! ¿Podría haber vida allí? Los científicos aún especulan sobre su origen. ¿Procede del hielo subterráneo o de unos acuíferos salados que suenan deliciosos? ¿Quizá incluso se condensa en la escasa atmósfera marciana? Cuántas preguntas científicas interesantes.»"
+          },
+          {
+            "panel": "Introducción",
+            "speaker": "Rótulo",
+            "original": "Mars",
+            "text": "«Marte»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Narrador",
+            "original": "It is so exciting but they can't even send the Mars Rover over to look at the water because it is not sterile. The Rover could have EARTH GERMS ON IT!",
+            "text": "«Es emocionantísimo, pero ni siquiera pueden enviar el vehículo de exploración de Marte a observar el agua porque no es estéril. ¡El vehículo podría llevar ENCIMA MICROBIOS DE LA TIERRA!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Marciano verde",
+            "original": "EARTH COOTIES!",
+            "text": "«¡Microbios terrestres!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Marciano morado",
+            "original": "EWWW",
+            "text": "«¡Puaj!»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Rótulos",
+            "original": "martians / possibly racist stereotype / rover",
+            "text": "«marcianos / estereotipo posiblemente racista / vehículo explorador»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Pie",
+            "original": "We all know how bad Earth Cooties can be.",
+            "text": "«Todos sabemos lo malos que pueden ser los microbios terrestres.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Narrador",
+            "original": "If that wasn't enough excitement for outer space water fans, science has also found the largest and oldest mass of water ever detected in the universe.",
+            "text": "«Por si esto no fuera suficiente emoción para los aficionados al agua del espacio exterior, la ciencia también ha encontrado la mayor y más antigua masa de agua jamás detectada en el universo.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Científico",
+            "original": "You won't believe this!",
+            "text": "«¡No te lo vas a creer!»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Segundo científico",
+            "original": "Try me…",
+            "text": "«Ponme a prueba…»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Narrador",
+            "original": "The water is 1.6 billion light years away in a cloud with 140 trillion times more water than all of Earth's oceans combined. It's around a quasar known as APM08279+5255 which contains a black hole 20 billion times more massive than the sun. The mind boggles.",
+            "text": "«El agua está a 1600 millones de años luz, en una nube con 140 billones de veces más agua que todos los océanos de la Tierra juntos. Se encuentra alrededor de un cuásar conocido como APM08279+5255, que contiene un agujero negro 20 000 millones de veces más masivo que el Sol. Es para quedarse alucinado.»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Rótulos del esquema",
+            "original": "Space / water / black hole / our sun / our oceans / a lobster",
+            "text": "«Espacio / agua / agujero negro / nuestro Sol / nuestros océanos / una langosta»"
+          },
+          {
+            "panel": "Viñeta 3",
+            "speaker": "Pie",
+            "original": "Not to actual scale even a bit",
+            "text": "«Ni remotamente a escala real»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Narrador",
+            "original": "Meanwhile, here on earth almost 800 million people have no access to water and nearly 2.5 billion people do not have access to adequate sanitation.",
+            "text": "«Mientras tanto, aquí en la Tierra, casi 800 millones de personas no tienen acceso al agua y cerca de 2500 millones no tienen acceso a un saneamiento adecuado.»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Animales",
+            "original": "EARTH COOTIES! / EWWW",
+            "text": "«¡Microbios terrestres! / ¡Puaj!»"
+          },
+          {
+            "panel": "Viñeta 4",
+            "speaker": "Pie",
+            "original": "For around $200 billion we could give every person on earth clean water and sanitation.",
+            "text": "«Con unos 200 000 millones de dólares podríamos dar agua potable y saneamiento a todas las personas de la Tierra.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Narrador",
+            "original": "Here's a fun fact - the global bottled water industry earns almost $200 billion a year and is pretty much an environmental disaster.",
+            "text": "«Un dato curioso: la industria mundial del agua embotellada ingresa casi 200 000 millones de dólares al año y es prácticamente un desastre medioambiental.»"
+          },
+          {
+            "panel": "Viñeta 5",
+            "speaker": "Primer personaje",
+            "original": "$200 billion! I wonder what else we could get for $200 billion.",
+            "text": "«¡200 000 millones de dólares! Me pregunto qué otra cosa podríamos conseguir con 200 000 millones de dólares.»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Narrador",
+            "original": "Humans are amazing look at what we can do:",
+            "text": "«Los humanos somos increíbles, mirad lo que podemos hacer:»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Lista",
+            "original": "Fly a spaceship to take pictures of water on another planet",
+            "text": "«Enviar una nave espacial a fotografiar agua de otro planeta»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Lista",
+            "original": "Put a non-sterile vehicle on Mars",
+            "text": "«Poner un vehículo sin esterilizar en Marte»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Lista",
+            "original": "Build a telescope that can see right up a quasar's water hole",
+            "text": "«Construir un telescopio capaz de ver el interior del abrevadero de un cuásar»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Lista",
+            "original": "Provide everyone on Earth with clean water*",
+            "text": "«Proporcionar agua potable a todo el mundo en la Tierra*»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Lista",
+            "original": "Give the entire world access to adequate sanitation*",
+            "text": "«Dar a todo el mundo acceso a un saneamiento adecuado*»"
+          },
+          {
+            "panel": "Viñeta 6",
+            "speaker": "Globo de la viñeta pequeña",
+            "original": "Earth?",
+            "text": "«¿La Tierra?»"
+          },
+          {
+            "panel": "Al pie",
+            "speaker": "Nota",
+            "original": "* Choose not to",
+            "text": "«* Decidimos no hacerlo»"
+          }
+        ],
+        "note": "En la traducción se ha seguido el valor numérico del original: «140 trillion» en inglés equivale a 140 billones en castellano, y «billion» equivale a mil millones. Las cifras son las que publicó el autor en 2015. La etiqueta de un pequeño aparato de la segunda viñeta es difícil de leer y no se ha transcrito."
+      },
+      "analysis": {
+        "sobreElWebcomic": "First Dog On The Moon es el seudónimo del dibujante australiano Andrew Marlton, conocido por sus viñetas políticas publicadas en The Guardian, con animales antropomórficos y una sátira muy personal.",
+        "miVision": "La tira empieza con un entusiasmo científico sincero y contagioso, y poco a poco transforma esa fascinación en incomodidad. Me parece eficaz porque no desprecia la ciencia, sino que pregunta por qué otras soluciones reciben menos atención.",
+        "loQueIntentaPlasmar": "El autor contrapone el asombro ante los descubrimientos astronómicos con la falta de acción ante problemas básicos de la Tierra, y señala que garantizar agua y saneamiento es también una cuestión de prioridades económicas y políticas.",
+        "entreLineas": "La comparación entre los ingresos anuales del agua embotellada y el coste estimado de proporcionar agua y saneamiento es el centro del argumento. Las cifras corresponden al contexto de 2015. La última lista distingue visualmente con marcas verdes y cruces rojas entre lo que podemos hacer y lo que elegimos no hacer.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "rhymes-with-orange-the-plague-ground",
+      "number": 15,
+      "series": "Rhymes With Orange",
+      "seriesSlug": "rhymes-with-orange",
+      "title": "The Plague-Ground",
+      "titleEs": "El parque de las plagas",
+      "author": "Hilary Price",
+      "type": "sorpresa",
+      "tematica": "Humor bíblico",
+      "originalUrl": "https://rhymeswithorange.com/new-blog/mo-moses",
+      "originalDate": "25 de abril de 2024",
+      "resumenCard": "Un Moisés todavía joven desata una versión infantil de la plaga de ranas: una lluvia de renacuajos.",
+      "surpriseNote": "Recomendación sorpresa: Rhymes With Orange, de Hilary Price, humor absurdo y juegos de palabras en viñetas breves.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/rhymeswithorange-plague-ground.jpg",
+          "alt": "Viñeta de Rhymes With Orange titulada «The Plague-Ground». Tres hombres se cubren la cabeza bajo una nube de la que llueven renacuajos y uno grita «¡Agg! ¡Renacuajos!». A la derecha, un niño con bastón, identificado como el joven Moisés, levanta el otro brazo.",
+          "caption": "El joven Moisés ensaya una plaga (Rhymes With Orange, 25 de abril de 2024)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Título",
+            "speaker": "Título",
+            "original": "THE PLAGUE-GROUND",
+            "text": "«El parque de las plagas»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Hombre del centro",
+            "original": "ACK! TADPOLES!",
+            "text": "«¡Agg! ¡Renacuajos!»"
+          },
+          {
+            "panel": "Cartela",
+            "speaker": "Cartela",
+            "original": "YOUNG MOSES",
+            "text": "«El joven Moisés»"
+          },
+          {
+            "panel": "Al pie",
+            "speaker": "Rótulo",
+            "original": "HAPPY PASSOVER! Get this cartoon framed at rhymeswithorange.com",
+            "text": "«¡Feliz Pascua judía! Enmarca esta viñeta en rhymeswithorange.com»"
+          },
+          {
+            "panel": "Al pie",
+            "speaker": "Rótulo",
+            "original": "2-26 HILARY B. PRICE 2-26 © 2021 RWO Studios Dist. by King Features Facebook.com/RhymesComic",
+            "text": "«2-26 HILARY B. PRICE 2-26 © 2021 RWO Studios. Distribuido por King Features. Facebook.com/RhymesComic»"
+          }
+        ],
+        "note": "El título original, «The Plague-Ground», juega con la palabra «playground», que significa parque infantil. La viñeta se publicó en el blog de la autora dentro de la entrada «Mo' Moses!»."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Rhymes With Orange, de Hilary Price, es una tira sindicalizada conocida por sus personajes peculiares, sus juegos de palabras y su humor absurdo.",
+        "miVision": "Es un chiste visual muy limpio. Solo cuando uno mira al niño del bastón entiende por qué las ranas de la plaga bíblica todavía son renacuajos.",
+        "loQueIntentaPlasmar": "La autora traslada un episodio bíblico al terreno de la infancia, imaginando que incluso un personaje como Moisés tuvo que practicar antes de dominar sus habilidades.",
+        "entreLineas": "El título original une «plague» (plaga) y «playground» (parque infantil). La viñeta se publicó con motivo de la Pascua judía, fiesta en la que se recuerda el éxodo de Egipto, lo que da contexto al saludo del pie.",
+        "quePiensaLaGente": "No he encontrado comentarios públicos verificables sobre esta tira concreta."
+      }
+    },
+    {
+      "id": "spiked-math-586-i-hate-math",
+      "number": 16,
+      "series": "Spiked Math",
+      "seriesSlug": "spiked-math",
+      "title": "I hate math",
+      "titleEs": "Odio las matemáticas",
+      "author": "Spiked Math",
+      "type": "sorpresa",
+      "tematica": "Matemáticas y pedantería",
+      "originalUrl": "https://spikedmath.com/586.html",
+      "originalDate": "17 de octubre de 2018",
+      "resumenCard": "Un alumno dice que odia el colegio, su profesora lo corrige y otro alumno corrige a su vez a la profesora.",
+      "surpriseNote": "Recomendación sorpresa: Spiked Math, chistes breves sobre matemáticas y educación para los lectores de xkcd.",
+      "images": [
+        {
+          "src": "/comics/2027-01-02/spikedmath-586-i-hate-math.png",
+          "alt": "Cómic de Spiked Math en dos viñetas. Un alumno dice que odia el colegio frente a una pizarra con operaciones que dan 10. La profesora le corrige diciendo que odia las matemáticas. En la segunda viñeta, otro alumno corrige a la profesora: odia la aritmética.",
+          "caption": "Una cadena de correcciones en clase (Spiked Math #586, 17 de octubre de 2018)"
+        }
+      ],
+      "translation": {
+        "lines": [
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Pizarra",
+            "original": "5 + 5 = 10 / 5 x 2 = 10",
+            "text": "«5 + 5 = 10 / 5 × 2 = 10»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Alumno de la gorra",
+            "original": "I hate school",
+            "text": "«Odio el colegio»"
+          },
+          {
+            "panel": "Viñeta 1",
+            "speaker": "Profesora",
+            "original": "Correction, you hate math.",
+            "text": "«Corrección: odias las matemáticas.»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Pizarra",
+            "original": "5 + 5 = 10 / 5 x 2 = 10",
+            "text": "«5 + 5 = 10 / 5 × 2 = 10»"
+          },
+          {
+            "panel": "Viñeta 2",
+            "speaker": "Segundo alumno",
+            "original": "Correction, you hate arithmetic.",
+            "text": "«Corrección: odias la aritmética.»"
+          }
+        ],
+        "note": "La imagen se ha obtenido de una copia de la página original conservada en Internet Archive."
+      },
+      "analysis": {
+        "sobreElWebcomic": "Spiked Math es un webcómic dedicado al humor matemático, con personajes geométricos y chistes sobre clases, profesores y estudiantes.",
+        "miVision": "La gracia está en la escalada: la profesora pretende corregir al alumno y, sin darse cuenta, ofrece a otro la oportunidad de corregirla a ella. El primer alumno ni siquiera llega a recibir atención por su queja.",
+        "loQueIntentaPlasmar": "La tira se burla de la pedantería y de la costumbre de algunos aficionados a las matemáticas de precisar definiciones incluso cuando nadie lo ha pedido.",
+        "entreLineas": "Las dos operaciones de la pizarra son sumas y multiplicaciones básicas, es decir, aritmética, que es solo una parte de las matemáticas. El segundo corrector tiene razón técnicamente, pero también ignora lo que el primer alumno quería expresar.",
+        "quePiensaLaGente": "En la copia archivada de la página original, la tira tenía una valoración de 3,8 sobre 5 con 68 votos. Los tres comentarios conservados no analizan realmente el chiste: uno recuerda al autor como profesor de matemáticas, otro parece irrelevante y el tercero pregunta por el cierre de los juegos de Spiked Math."
+      }
+    }
+  ]
+}
